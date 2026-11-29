@@ -227,6 +227,10 @@ function ReferralPartners() {
             Introduce yourself
           </h2>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+            I’m always glad to connect with local clinicians and providers. If we’re a good fit for
+            each other’s clients, I’m happy to add you to my referral network.
+          </p>
+          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
             Leave your details and I’ll call you to talk about how I work and whether I’m a good fit
             for the people you serve. This form is for professionals only. If you’re looking for
             counseling yourself,{" "}
