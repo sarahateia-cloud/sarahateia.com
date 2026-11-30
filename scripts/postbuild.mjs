@@ -173,9 +173,9 @@ const PAGES = [
   {
     path: "referral-partners",
     graph: crumbs(["For referring professionals", `${SITE}/referral-partners/`]),
-    title: "Counselor Referrals for Attorneys & Surgeons | DFW",
+    title: "Counselor Referrals for Doctors & Clinicians | DFW",
     description:
-      "How attorneys, surgeons and other professionals can refer clients to Sarah Ateia, LPC Associate, for self-pay counseling in DFW and telehealth in Texas.",
+      "How physicians, surgeons and other clinicians can refer clients to Sarah Ateia, LPC Associate, for self-pay counseling in DFW and telehealth in Texas.",
   },
 ];
 
