@@ -112,18 +112,35 @@ function ReferralPartners() {
             </li>
           ))}
         </ul>
+        <p className={P}>A referral is a good fit when someone wants support with:</p>
+        <ul className={UL}>
+          <li>
+            <a href="/depression-counseling-dallas/" className={A}>
+              Low mood
+            </a>
+            , mood swings, or{" "}
+            <a href="/anxiety-therapy-dallas/" className={A}>
+              worry
+            </a>{" "}
+            that’s hard to shake
+          </li>
+          <li>Adjusting to life as a new parent</li>
+          <li>
+            <a href="/resources/life-transitions-counseling/" className={A}>
+              Big life changes
+            </a>
+            , such as a move, a new job or a change in health
+          </li>
+          <li>
+            <a href="/adhd-therapy/" className={A}>
+              Trouble focusing
+            </a>
+            , staying organized or keeping up with daily tasks
+          </li>
+        </ul>
         <p className={P}>
-          People often reach out when they’re{" "}
-          <a href="/depression-counseling-dallas/" className={A}>
-            feeling down or stuck
-          </a>
-          ,{" "}
-          <a href="/anxiety-therapy-dallas/" className={A}>
-            worrying a lot
-          </a>
-          , having trouble focusing or staying on track, adjusting to life with a new baby, or going
-          through a big life change. I can tell you how I work, but not what will change: what
-          someone gets out of counseling is different for everyone.
+          I’m glad to tell you about my training and the approaches I use. Counseling looks
+          different for everyone, so I don’t promise a particular outcome.
         </p>
 
         <h2 className={H2}>What I offer referring professionals</h2>
@@ -358,7 +375,7 @@ function ReferralForm() {
           reason: [
             "Referral partner",
             profession && `Profession: ${profession}`,
-            organization && `Firm or practice: ${organization}`,
+            organization && `Practice or clinic: ${organization}`,
           ]
             .filter(Boolean)
             .join(". "),
@@ -424,7 +441,7 @@ function ReferralForm() {
             className="ds-input"
           />
         </Field>
-        <Field label="Firm or practice" optional>
+        <Field label="Practice or clinic" optional>
           <input
             name="organization"
             type="text"
