@@ -29,26 +29,26 @@ const A = "underline underline-offset-4 hover:text-foreground";
 
 const AUDIENCES = [
   {
-    title: "Family law and divorce attorneys",
-    body: "Clients going through divorce, separation or co-parenting changes often need a steady place to handle stress, grief and big decisions outside the legal process.",
+    title: "Primary care physicians",
+    body: "Patients who mention stress, poor sleep, feeling down or stuck, or “just not feeling like myself” during a visit. They don’t need a clear reason to reach out.",
   },
   {
-    title: "Personal injury attorneys",
-    body: "After an accident or injury, clients may be dealing with anxiety, low mood, poor sleep or a hard adjustment to daily life while their case moves forward.",
+    title: "OB-GYNs",
+    body: "Patients adjusting to pregnancy, a new baby, or the changes that come with becoming a parent, including those who want someone who understands their culture or faith.",
   },
   {
     title: "Plastic and cosmetic surgeons",
     body: "Some patients want support with body image, nerves before a procedure, or adjusting to how they look and feel during recovery.",
   },
   {
-    title: "Physicians, financial advisors and other professionals",
-    body: "Anyone whose clients are under stress, facing a life transition, or asking for a counselor who can see them soon and in a format that fits their schedule.",
+    title: "Other physicians and health professionals",
+    body: "Patients going through a big life change, or who say they have trouble focusing, staying organized or keeping up with daily life.",
   },
 ];
 
 const STEPS = [
   {
-    title: "Your client reaches out",
+    title: "Your patient reaches out",
     body: `The simplest way: give them my number, ${PHONE_DISPLAY}, or this website. They book a free 15-minute call themselves, so they stay in control of what they share and when.`,
   },
   {
@@ -57,18 +57,20 @@ const STEPS = [
   },
   {
     title: "Counseling begins",
-    body: "Sessions are self-pay, in person outdoors in Dallas–Fort Worth or by telehealth anywhere in Texas. Your client receives a Good Faith Estimate before services start.",
+    body: "Sessions are self-pay, in person outdoors in Dallas–Fort Worth or by telehealth anywhere in Texas. Your patient receives a Good Faith Estimate before services start.",
   },
 ];
 
 /**
- * For attorneys, surgeons and other professionals who refer private-pay clients. What Sarah can
- * and can't do is stated plainly here, because referrers need to know before they send someone:
- * talk therapy only, no evaluations, letters for court or surgery, or testing.
+ * For physicians, OB-GYNs and surgeons who refer private-pay patients. What Sarah can and can't
+ * do is stated plainly here, because referrers need to know before they send someone: talk
+ * therapy only, no evaluations, letters for court or surgery, or testing. Referral reasons are
+ * described as everyday struggles, never diagnostic labels, and nothing implies an outcome.
+ * Sarah doesn't take referrals from attorneys or financial advisors (Nov 30, 2026).
  */
 function ReferralPartners() {
   useEffect(() => {
-    document.title = "Counselor Referrals for Attorneys & Surgeons | DFW";
+    document.title = "Counselor Referrals for Physicians & Surgeons | DFW";
   }, []);
 
   return (
@@ -87,9 +89,9 @@ function ReferralPartners() {
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
           I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S. I offer self-pay talk
           therapy for adults: walk and talk sessions outdoors in Irving and across Dallas–Fort
-          Worth, and telehealth anywhere in Texas, in English or Arabic. If you work with clients or
-          patients who could use counseling, this page explains how referrals work and what I can
-          and can’t do.
+          Worth, and telehealth anywhere in Texas, in English or Arabic. If you work with patients
+          who could use someone to talk to, this page explains how referrals work and what I can and
+          can’t do.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <a href="#referral-form" className={BUTTON.cta}>
@@ -111,15 +113,17 @@ function ReferralPartners() {
           ))}
         </ul>
         <p className={P}>
-          Common reasons people come to counseling include{" "}
-          <a href="/anxiety-therapy-dallas/" className={A}>
-            anxiety
+          People often reach out when they’re{" "}
+          <a href="/depression-counseling-dallas/" className={A}>
+            feeling down or stuck
           </a>
           ,{" "}
-          <a href="/depression-counseling-dallas/" className={A}>
-            low mood
+          <a href="/anxiety-therapy-dallas/" className={A}>
+            worrying a lot
           </a>
-          , stress, grief, relationship changes and life transitions.
+          , having trouble focusing or staying on track, adjusting to life with a new baby, or going
+          through a big life change. I can tell you how I work, but not what will change: what
+          someone gets out of counseling is different for everyone.
         </p>
 
         <h2 className={H2}>What I offer referring professionals</h2>
@@ -155,7 +159,7 @@ function ReferralPartners() {
             .
           </li>
           <li>
-            With your client’s written permission, I can confirm they’ve connected with me and
+            With your patient’s written permission, I can confirm they’ve connected with me and
             coordinate with you. Without it, I can’t confirm whether someone is a client.
           </li>
         </ul>
@@ -188,18 +192,15 @@ function ReferralPartners() {
           offer:
         </p>
         <ul className={UL}>
-          <li>
-            Custody evaluations, forensic evaluations, or reports or recommendations for court
-          </li>
-          <li>Expert witness services</li>
+          <li>Evaluations, reports or letters for court, legal or disability matters</li>
           <li>Psychological testing, assessments or evaluations</li>
           <li>Surgical clearance or “psychological readiness” letters</li>
           <li>Diagnosis, medication or prescriptions</li>
         </ul>
         <p className={P}>
-          If a matter or procedure needs one of these, a psychologist, psychiatrist or forensic
-          specialist is the right referral. Counseling records are confidential and are released
-          only with the client’s written authorization or when the law requires it.
+          If a patient needs one of these, a psychologist or psychiatrist is the right referral.
+          Counseling records are confidential and are released only with the client’s written
+          authorization or when the law requires it.
         </p>
         <p className={P}>
           I don’t pay or accept referral fees or anything of value for referrals, and I don’t make
@@ -227,13 +228,12 @@ function ReferralPartners() {
             Introduce yourself
           </h2>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-            I’m always glad to connect with local clinicians and providers. If we’re a good fit for
-            each other’s clients, I’m happy to add you to my referral network.
+            I’m always glad to connect with local physicians and their office teams.
           </p>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
             Leave your details and I’ll call you to talk about how I work and whether I’m a good fit
-            for the people you serve. This form is for professionals only. If you’re looking for
-            counseling yourself,{" "}
+            for your patients. This form is for professionals only. If you’re looking for counseling
+            yourself,{" "}
             <a href="/" className={A}>
               start here
             </a>
@@ -270,7 +270,7 @@ function ReferralPartners() {
   );
 }
 
-const PROFESSIONS = ["Attorney", "Medical", "Other"] as const;
+const PROFESSIONS = ["Primary care", "OB-GYN", "Plastic surgery", "Other"] as const;
 
 const CHOICE_CLASS =
   "flex min-h-12 cursor-pointer items-center justify-center rounded-xl border border-input bg-card px-2 text-center text-[1rem] leading-tight text-foreground transition-colors hover:border-foreground has-[:checked]:border-cta has-[:checked]:bg-primary has-[:checked]:font-semibold has-[:checked]:text-primary-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cta/40";
@@ -436,7 +436,7 @@ function ReferralForm() {
       </div>
       <fieldset>
         <legend className="mb-1.5 text-sm font-medium text-foreground">Your field</legend>
-        <div className="grid grid-cols-3 gap-2">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           {PROFESSIONS.map((profession) => (
             <label key={profession} className={CHOICE_CLASS}>
               <input

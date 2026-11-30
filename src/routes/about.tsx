@@ -233,9 +233,9 @@ function About() {
           <a href="/blog/" className={A}>
             blog
           </a>
-          . Attorneys, surgeons and other professionals can read{" "}
+          . Physicians and surgeons can read{" "}
           <a href="/referral-partners/" className={A}>
-            how to refer a client
+            how to refer a patient
           </a>
           .
         </p>
