@@ -252,6 +252,10 @@ const LINK = {
     label: "How to find an Arabic-speaking therapist in Texas",
     href: "/resources/arabic-speaking-therapist-online/",
   },
+  peoplePleasing: {
+    label: "How do I stop being a people pleaser?",
+    href: "/resources/how-to-stop-people-pleasing/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -5405,6 +5409,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.consultation,
       LINK.narcissisticAbuse,
       LINK.holidayStress,
+      LINK.peoplePleasing,
     ],
     title: title("Setting Boundaries With Family"),
     description:
@@ -6502,7 +6507,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/high-functioning-anxiety",
     published: "2026-11-27",
-    related: [LINK.anxiety, LINK.anxietyOrStress, LINK.overthinking, LINK.burnout],
+    related: [
+      LINK.anxiety,
+      LINK.anxietyOrStress,
+      LINK.overthinking,
+      LINK.burnout,
+      LINK.peoplePleasing,
+    ],
     title: title("High-Functioning Anxiety"),
     description:
       "What high-functioning anxiety means, common signs behind a calm, capable surface, why it isn’t a formal diagnosis, and what helps.",
@@ -7003,6 +7014,120 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I mix Arabic and English in sessions?",
         a: "Yes. Many bilingual clients switch between languages depending on the topic.",
+      },
+    ],
+  },
+  {
+    path: "resources/how-to-stop-people-pleasing",
+    published: "2026-11-30",
+    related: [LINK.familyBoundaries, LINK.highFunctioning, LINK.attachment, LINK.regulation],
+    title: title("How to Stop People-Pleasing"),
+    description:
+      "How to stop being a people pleaser: why it happens, how it shows up in your body, small ways to say no, handling guilt, and when counseling helps.",
+    eyebrow: "Relationships",
+    heading: "How do I stop being a people pleaser?",
+    intro:
+      "You stop being a people pleaser by slowing down before you say yes, noticing what you actually want, and practicing small, kind “no”s until they feel less scary. It isn’t about becoming cold or selfish. It’s about making room for your own needs alongside everyone else’s, so your kindness is a choice and not a reflex.",
+    takeaways: [
+      "People-pleasing is an everyday phrase, not a diagnosis. It describes putting others’ wants ahead of your own needs again and again.",
+      "It often starts as a way to keep the peace or stay safe, so it makes sense that it’s hard to drop.",
+      "Your body often feels the pressure to say yes before your mind decides. A pause and a slow breath can help.",
+      "Start small: one low-stakes “no” or “let me get back to you” at a time.",
+      "Guilt after saying no is common, and for many people it eases with practice.",
+    ],
+    blocks: [
+      {
+        heading: "What is people-pleasing?",
+        paragraphs: [
+          "People-pleasing means regularly putting what others want ahead of what you need, often to avoid conflict, disappointment, or rejection. Most people want to be liked. It becomes a problem when you can’t say no without feeling anxious or guilty, or when you keep giving until you’re worn out.",
+          "It isn’t a mental health diagnosis. Some therapists also use the word “fawning” for a pattern of calming others down to feel safe. These are descriptive words, not labels anyone needs to wear.",
+        ],
+      },
+      {
+        heading: "What are the signs of a people pleaser?",
+        paragraphs: ["People who relate to the term often notice some of these:"],
+        list: [
+          "Saying yes before you’ve thought about whether you want to",
+          "Apologizing for things that aren’t your fault",
+          "Feeling responsible for other people’s moods",
+          "Agreeing out loud while disagreeing inside",
+          "Feeling resentful or drained after helping",
+          "Struggling to name your own preferences, even small ones like where to eat",
+          "Replaying conversations and worrying someone is upset with you",
+        ],
+      },
+      {
+        heading: "Why do I people-please?",
+        paragraphs: [
+          "People-pleasing usually starts for a good reason. Maybe keeping others happy kept things calm at home. Maybe you were praised for being easy, helpful, or mature. Some people learn it in workplaces or cultures where speaking up felt risky.",
+          "It can also connect to anxiety, low self-worth, past hurtful relationships, or worry about being left. If that last one sounds familiar, [how attachment styles affect relationships](/resources/attachment-styles-in-relationships/) may help you make sense of it. You don’t have to know the exact reason to start changing the habit.",
+        ],
+      },
+      {
+        heading: "How does people-pleasing show up in the body?",
+        paragraphs: [
+          "For many people, the urge to say yes feels physical: a tight chest, a quick “sure” before you’ve thought, or a knot in your stomach when someone seems unhappy. The National Institute of Mental Health describes stress as a response that can show up as tense muscles, poor sleep, irritability, or trouble focusing ([NIMH](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet)).",
+          "That’s why a body-first pause can help. Slow, paced breathing has been linked with a calmer nervous system and less anxiety ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). A few slow breaths give you a moment to choose instead of react. You’ll find more simple practices in [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/).",
+        ],
+      },
+      {
+        heading: "How can I stop people-pleasing, one step at a time?",
+        paragraphs: [
+          "Small steps are easier to keep up than big ones. Try one or two of these this week, not all at once:",
+        ],
+        list: [
+          "Pause before answering. “Let me check and get back to you” buys time without a no.",
+          "Ask yourself, “If I knew no one would be upset, what would I say?”",
+          "Practice a small no in a low-stakes moment, like turning down an extra task or choosing the restaurant.",
+          "Keep it short. A brief, kind answer usually works better than a long explanation.",
+          "Notice how you feel afterward, in your body and your mood, without judging it.",
+          "Protect basics like sleep, movement, and time outside, since it’s harder to hold a limit when you’re exhausted.",
+        ],
+      },
+      {
+        heading: "What can I say instead of yes?",
+        paragraphs: [
+          "Mental Health America suggests using short “I” statements and practicing with someone you trust before you need them ([MHA](https://screening.mhanational.org/content/how-can-i-set-boundaries-my-family/)). A few examples:",
+        ],
+        list: [
+          "“Thanks for thinking of me. I can’t take that on right now.”",
+          "“I can help for an hour on Saturday, but not the whole day.”",
+          "“I see it differently, and that’s okay.”",
+          "“I need to think about it. I’ll let you know tomorrow.”",
+        ],
+      },
+      {
+        heading: "Why do I feel guilty when I say no?",
+        paragraphs: [
+          "Guilt after saying no is very common, especially if you’ve been the helper, the peacekeeper, or the one who never complains. Feeling guilty doesn’t mean you did something wrong. It often means you did something new.",
+          "Some people will be surprised when you change, and a few may push back. You can stay warm and still hold your answer. [How to set boundaries with family](/resources/setting-boundaries-with-family/) covers handling pushback in more detail. In many families and cultures, closeness and respect matter deeply, and a limit can be said gently while still honoring those values.",
+        ],
+      },
+      {
+        heading: "Can counseling help with people-pleasing?",
+        paragraphs: [
+          "Counseling can help you understand where the pattern came from, notice what you need, and practice speaking up in a space where no one needs you to be agreeable. Many people find it easier to try new words with someone first.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers person-centered, practical talk therapy that pays attention to both thoughts and the body. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is people-pleasing a mental illness?",
+        a: "No. People-pleasing is an everyday description of a habit, not a diagnosis. It can show up alongside anxiety or low mood, which a qualified health care provider can assess.",
+      },
+      {
+        q: "Is people-pleasing the same as being kind?",
+        a: "Not quite. Kindness is a choice you can make freely. People-pleasing often feels like you don’t have a choice, and it can leave you resentful or worn out.",
+      },
+      {
+        q: "How long does it take to stop people-pleasing?",
+        a: "It varies from person to person. For many people, it gets easier with small, repeated practice rather than one big change.",
+      },
+      {
+        q: "What if saying no doesn’t feel safe?",
+        a: "If someone is threatening or hurting you, your safety comes first. Call 911 in an emergency, or reach the National Domestic Violence Hotline at 1-800-799-7233 or by texting START to 88788. You can also call or text 988, or see [local crisis resources](/crisis/).",
       },
     ],
   },
