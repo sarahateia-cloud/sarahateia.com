@@ -29,20 +29,16 @@ const A = "underline underline-offset-4 hover:text-foreground";
 
 const AUDIENCES = [
   {
-    title: "Family law and divorce attorneys",
-    body: "Clients going through divorce, separation or co-parenting changes often need a steady place to handle stress, grief and big decisions outside the legal process.",
-  },
-  {
-    title: "Personal injury attorneys",
-    body: "After an accident or injury, clients may be dealing with anxiety, low mood, poor sleep or a hard adjustment to daily life while their case moves forward.",
-  },
-  {
     title: "Plastic and cosmetic surgeons",
     body: "Some patients want support with body image, nerves before a procedure, or adjusting to how they look and feel during recovery.",
   },
   {
-    title: "Physicians, financial advisors and other professionals",
-    body: "Anyone whose clients are under stress, facing a life transition, or asking for a counselor who can see them soon and in a format that fits their schedule.",
+    title: "Physicians and other healthcare providers",
+    body: "Patients who are under stress, facing a health change or life transition, or asking for a counselor who can see them soon and in a format that fits their schedule.",
+  },
+  {
+    title: "Therapists and other clinicians",
+    body: "Clients who would like walk and talk sessions outdoors, telehealth anywhere in Texas, or counseling in Arabic, or who need someone while your schedule is full.",
   },
 ];
 
@@ -62,13 +58,13 @@ const STEPS = [
 ];
 
 /**
- * For attorneys, surgeons and other professionals who refer private-pay clients. What Sarah can
+ * For physicians, surgeons, clinicians and other healthcare providers who refer private-pay clients. What Sarah can
  * and can't do is stated plainly here, because referrers need to know before they send someone:
  * talk therapy only, no evaluations, letters for court or surgery, or testing.
  */
 function ReferralPartners() {
   useEffect(() => {
-    document.title = "Counselor Referrals for Attorneys & Surgeons | DFW";
+    document.title = "Counselor Referrals for Doctors & Clinicians | DFW";
   }, []);
 
   return (
@@ -270,7 +266,7 @@ function ReferralPartners() {
   );
 }
 
-const PROFESSIONS = ["Attorney", "Medical", "Other"] as const;
+const PROFESSIONS = ["Medical", "Clinician", "Other"] as const;
 
 const CHOICE_CLASS =
   "flex min-h-12 cursor-pointer items-center justify-center rounded-xl border border-input bg-card px-2 text-center text-[1rem] leading-tight text-foreground transition-colors hover:border-foreground has-[:checked]:border-cta has-[:checked]:bg-primary has-[:checked]:font-semibold has-[:checked]:text-primary-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cta/40";
@@ -358,7 +354,7 @@ function ReferralForm() {
           reason: [
             "Referral partner",
             profession && `Profession: ${profession}`,
-            organization && `Firm or practice: ${organization}`,
+            organization && `Practice or clinic: ${organization}`,
           ]
             .filter(Boolean)
             .join(". "),
@@ -424,7 +420,7 @@ function ReferralForm() {
             className="ds-input"
           />
         </Field>
-        <Field label="Firm or practice" optional>
+        <Field label="Practice or clinic" optional>
           <input
             name="organization"
             type="text"
