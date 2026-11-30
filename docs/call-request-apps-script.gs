@@ -32,6 +32,7 @@ const COLUMNS = [
   { header: "Reach by", aliases: ["contactmethod", "bestway"], value: (d) => d.contact_method },
   { header: "Session type", aliases: ["sessiontype"], value: (d) => d.session_type },
   { header: "Best times", aliases: ["besttime", "besttimes"], value: (d) => d.best_time },
+  { header: "Heard about me", aliases: ["heardabout", "source", "referralsource"], value: (d) => d.heard_about },
   { header: "Notes", aliases: ["reason"], value: (d) => d.reason },
 ];
 

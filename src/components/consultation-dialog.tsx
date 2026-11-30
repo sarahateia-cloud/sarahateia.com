@@ -30,6 +30,17 @@ const METHOD_ERROR = "Please choose how you’d like me to reach you.";
 
 const CONTACT_METHODS = ["Call", "Text", "Email"] as const;
 const SESSION_TYPES = ["In person", "Telehealth", "Walk and talk"] as const;
+// Where people found Sarah, so she can see which outreach actually brings inquiries.
+const HEARD_ABOUT = [
+  "Google search",
+  "Psychology Today",
+  "TherapyDen",
+  "My doctor or another provider",
+  "Friend or family",
+  "Instagram or Facebook",
+  "Masjid or community group",
+  "Other",
+] as const;
 
 const CHOICE_CLASS =
   "flex min-h-12 cursor-pointer items-center justify-center rounded-xl border border-input bg-card px-2 text-center text-[1rem] leading-tight text-foreground transition-colors hover:border-foreground has-[:checked]:border-cta has-[:checked]:bg-primary has-[:checked]:font-semibold has-[:checked]:text-primary-foreground has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-cta/40";
@@ -90,6 +101,7 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
     const phone = String(formData.get("phone") ?? "").trim();
     const contactMethod = String(formData.get("contact_method") ?? "");
     const sessionType = String(formData.get("session_type") ?? "");
+    const heardAbout = String(formData.get("heard_about") ?? "");
     setPhoneError(null);
     setEmailError(null);
     setMethodError(null);
@@ -151,9 +163,14 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
           contact_method: contactMethod,
           session_type: sessionType,
           best_time: formData.get("best_time"),
+          heard_about: heardAbout,
           // The Sheet's old "reason" column gets the two choices, so they show up even before
           // the script saves contact_method and session_type in columns of their own.
-          reason: [`Reach by: ${contactMethod}`, sessionType && `Session type: ${sessionType}`]
+          reason: [
+            `Reach by: ${contactMethod}`,
+            sessionType && `Session type: ${sessionType}`,
+            heardAbout && `Heard about me: ${heardAbout}`,
+          ]
             .filter(Boolean)
             .join(". "),
           _gotcha: formData.get("_gotcha"),
@@ -344,6 +361,16 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
           required
           className={INPUT_CLASS}
         />
+      </Field>
+      <Field label="How did you hear about me?" optional>
+        <select name="heard_about" defaultValue="" className={INPUT_CLASS}>
+          <option value="">Choose one</option>
+          {HEARD_ABOUT.map((source) => (
+            <option key={source} value={source}>
+              {source}
+            </option>
+          ))}
+        </select>
       </Field>
       {/* Hidden from people. The Sheet script discards anything a bot fills in here. */}
       <input
