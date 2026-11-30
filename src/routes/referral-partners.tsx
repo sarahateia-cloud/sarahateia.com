@@ -109,28 +109,27 @@ function ReferralPartners() {
         <p className={P}>A referral is a good fit when someone wants support with:</p>
         <ul className={UL}>
           <li>
-            Mood concerns, such as{" "}
             <a href="/depression-counseling-dallas/" className={A}>
-              depression and low mood
-            </a>{" "}
-            or{" "}
-            <a href="/anxiety-therapy-dallas/" className={A}>
-              anxiety
+              Low mood
             </a>
+            , mood swings, or{" "}
+            <a href="/anxiety-therapy-dallas/" className={A}>
+              worry
+            </a>{" "}
+            that’s hard to shake
           </li>
-          <li>The transition to becoming a new parent</li>
+          <li>Adjusting to life as a new parent</li>
           <li>
             <a href="/resources/life-transitions-counseling/" className={A}>
-              Life transitions
-            </a>{" "}
-            in general, such as a move, a new job or a change in health
+              Big life changes
+            </a>
+            , such as a move, a new job or a change in health
           </li>
           <li>
-            Living with{" "}
             <a href="/adhd-therapy/" className={A}>
-              ADHD
-            </a>{" "}
-            as an adult (I don’t diagnose or evaluate ADHD)
+              Trouble focusing
+            </a>
+            , staying organized or keeping up with daily tasks
           </li>
         </ul>
         <p className={P}>
