@@ -106,16 +106,36 @@ function ReferralPartners() {
             </li>
           ))}
         </ul>
+        <p className={P}>A referral is a good fit when someone wants support with:</p>
+        <ul className={UL}>
+          <li>
+            Mood concerns, such as{" "}
+            <a href="/depression-counseling-dallas/" className={A}>
+              depression and low mood
+            </a>{" "}
+            or{" "}
+            <a href="/anxiety-therapy-dallas/" className={A}>
+              anxiety
+            </a>
+          </li>
+          <li>The transition to becoming a new parent</li>
+          <li>
+            <a href="/resources/life-transitions-counseling/" className={A}>
+              Life transitions
+            </a>{" "}
+            in general, such as a move, a new job or a change in health
+          </li>
+          <li>
+            Living with{" "}
+            <a href="/adhd-therapy/" className={A}>
+              ADHD
+            </a>{" "}
+            as an adult (I don’t diagnose or evaluate ADHD)
+          </li>
+        </ul>
         <p className={P}>
-          Common reasons people come to counseling include{" "}
-          <a href="/anxiety-therapy-dallas/" className={A}>
-            anxiety
-          </a>
-          ,{" "}
-          <a href="/depression-counseling-dallas/" className={A}>
-            low mood
-          </a>
-          , stress, grief, relationship changes and life transitions.
+          I’m glad to tell you about my training and the approaches I use. Counseling looks
+          different for everyone, so I don’t promise a particular outcome.
         </p>
 
         <h2 className={H2}>What I offer referring professionals</h2>
