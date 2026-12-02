@@ -24,7 +24,10 @@ anxious and reading on a phone, so pages should feel calm, plain and trustworthy
   (per-page titles, meta, canonical, JSON-LD, sitemap and indexing checks).
 - Live site: GitHub Pages via `.github/workflows/deploy.yml` on push to `main`
   (www.sarahateia.com). GitHub Pages can't send custom headers or real 301s; `vercel.json`
-  only applies to Vercel previews.
+  only applies to Vercel previews. It sends `X-Robots-Tag: noindex, nofollow` so previews never
+  show up in search. Remove that header if the live site ever moves to Vercel.
+- `public/robots.txt`: named AI bots ignore the `*` group, so keep every `Disallow` line in both
+  groups.
 - Service pages and articles live in `src/content/pages.ts`; services list for nav/footer in
   `src/content/services.ts`.
 - After deploy, `scripts/indexnow-submit.mjs` submits every sitemap URL to IndexNow (key file

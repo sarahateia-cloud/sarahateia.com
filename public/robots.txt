@@ -1,10 +1,28 @@
+# robots.txt for www.sarahateia.com
+#
+# This is a static site with no client data on it: no logins, no stored forms, no client
+# records. The call-request form sends to Google Apps Script and booking runs on Calendly, both
+# off this domain. robots.txt is public and only asks crawlers to stay out; it isn't a lock.
+#
+# Blocked below: admin, API and Vercel-internal paths. None exist on the live site today; they're
+# listed so nothing added later gets crawled by accident. Vercel preview deployments are kept out
+# of search by an "X-Robots-Tag: noindex" header in vercel.json, not by this file.
+#
+# Not blocked on purpose:
+# - /forms/ holds public, blank client form PDFs. Blocking them only made audit tools flag them.
+# - Draft pages (/ar/...) carry a noindex tag. Crawlers must be allowed in to see it.
+#
+# A bot that matches a named group below ignores the "*" group, so every Disallow line appears
+# in both groups. Keep them in sync.
+
 User-agent: *
 Allow: /
-# Blank client forms (/forms/) are open to crawlers on purpose: they're public blank PDFs, and
-# blocking them only made audit tools flag them. Nothing private lives on this site.
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_vercel/
+Disallow: /.well-known/vercel/
 
-# AI search and answer engines are welcome to read and cite the site (same rules as above).
-# Named here so it's clear they are allowed, not just not blocked.
+# AI search and answer engines are welcome to read and cite the site, with the same limits.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -17,5 +35,10 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: Bingbot
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_vercel/
+Disallow: /.well-known/vercel/
 
 Sitemap: https://www.sarahateia.com/sitemap.xml
+# Plain-language site guide for AI answer engines: https://www.sarahateia.com/llms.txt
