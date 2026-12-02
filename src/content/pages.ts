@@ -3274,7 +3274,7 @@ export const ARTICLES: ContentPage[] = [
       {
         heading: "Is cost a common reason people don’t get therapy?",
         paragraphs: [
-          "Yes, cost is one of the most common reasons adults go without mental health care they feel they need. In SAMHSA’s [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-report.pdf), 61.4 percent of adults with a mental illness who felt they needed treatment but didn’t get it said they thought treatment would cost too much.",
+          "Yes, cost is one of the most common reasons adults go without mental health care they feel they need. In SAMHSA’s [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/report/2025-nsduh-annual-national-report), 61.4 percent of adults with a mental illness who felt they needed treatment but didn’t get it said they thought treatment would cost too much.",
           "It was the second most common reason people gave in that survey.",
           "Knowing the lower-cost options below can make that barrier smaller, so it’s worth reading through them before deciding therapy isn’t affordable.",
         ],
@@ -3459,7 +3459,7 @@ export const ARTICLES: ContentPage[] = [
       {
         heading: "Why do therapists offer a sliding scale?",
         paragraphs: [
-          "Therapists offer a sliding scale so that cost is less likely to keep someone from counseling they want. In SAMHSA’s [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-report.pdf), 61.4 percent of adults with a mental illness who felt they needed treatment but didn’t get it said they thought treatment would cost too much.",
+          "Therapists offer a sliding scale so that cost is less likely to keep someone from counseling they want. In SAMHSA’s [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/report/2025-nsduh-annual-national-report), 61.4 percent of adults with a mental illness who felt they needed treatment but didn’t get it said they thought treatment would cost too much.",
           "Cost was the second most common reason people gave in that survey. A sliding scale is one practical way to make that barrier smaller.",
         ],
       },
