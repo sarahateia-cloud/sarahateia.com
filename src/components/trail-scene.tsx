@@ -62,7 +62,10 @@ function grassBlades(seed: number, count: number, y0: number, y1: number) {
     const y = y0 + rand() * (y1 - y0);
     const h = 10 + rand() * 30 * ((y - y0) / (y1 - y0) + 0.4);
     const lean = (rand() - 0.5) * 26;
-    d += `M${x.toFixed(1)} ${y.toFixed(1)} q${(lean / 2).toFixed(1)} ${(-h / 2).toFixed(1)} ${lean.toFixed(1)} ${(-h).toFixed(1)} `;
+    // Each blade is a straight stroke (a quadratic with its control point at the midpoint draws
+    // the same line). Whole-number coordinates keep the page's HTML light: this scene is inlined
+    // into the prerendered page, and ~900 blades at one decimal made it most of the file.
+    d += `M${Math.round(x)} ${Math.round(y)}l${Math.round(lean)} ${Math.round(-h)}`;
   }
   return d;
 }
