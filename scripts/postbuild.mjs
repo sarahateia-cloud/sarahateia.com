@@ -551,16 +551,17 @@ writeFileSync("dist/llms-full.txt", `${fullParts.join("\n\n")}\n`);
 
 // Old addresses. GitHub Pages can't send a real 301, so each old address gets a tiny page that
 // sends people on at once and tells search engines which page is the real one.
+// Each stub gets its own title so audits don't flag them as duplicate titles.
 const REDIRECTS = {
-  "telehealth-counseling": "telehealth-counseling-texas",
-  "outdoor-counseling": "walk-and-talk-therapy-dallas",
+  "telehealth-counseling": ["telehealth-counseling-texas", "Moved: Telehealth Counseling in Texas"],
+  "outdoor-counseling": ["walk-and-talk-therapy-dallas", "Moved: Walk and Talk Therapy in Dallas"],
 };
-for (const [from, to] of Object.entries(REDIRECTS)) {
+for (const [from, [to, title]] of Object.entries(REDIRECTS)) {
   const target = `${SITE}/${to}/`;
   mkdirSync(`dist/${from}`, { recursive: true });
   writeFileSync(
     `dist/${from}/index.html`,
-    `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><p>This page moved to <a href="${target}">${target}</a>.</p></body></html>`,
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${title}</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><p>This page moved to <a href="${target}">${target}</a>.</p></body></html>`,
   );
 }
 rmSync("dist-ssr", { recursive: true, force: true });
