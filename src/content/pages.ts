@@ -6834,6 +6834,7 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/online-therapy-cost",
     published: "2026-11-27",
+    updated: "2026-12-03",
     related: [LINK.telehealth, LINK.cost, LINK.slidingScale, LINK.affordable],
     title: title("Online Therapy Cost in Texas"),
     description:
@@ -6876,6 +6877,39 @@ export const ARTICLES: ContentPage[] = [
         ],
       },
       {
+        heading: "What does an online therapy fee usually cover?",
+        paragraphs: [
+          "Two prices that look the same can cover different things. Before you compare, ask what one session or one month actually includes:",
+        ],
+        list: [
+          "How long each session is, and whether it’s live video, phone, or text",
+          "How many live sessions you get each month on a subscription plan",
+          "Whether messaging between sessions is included, extra, or not offered",
+          "Whether the first session costs more or less than the ones after it",
+          "Whether you keep the same counselor if you take a break and come back",
+        ],
+      },
+      {
+        heading: "Costs to ask about before you start online therapy",
+        paragraphs: [
+          "The session fee is only part of the picture. These are worth asking about up front, so the monthly cost doesn’t surprise you:",
+        ],
+        list: [
+          "Late cancellation or missed-session fees, and how much notice you need to give",
+          "Subscriptions that renew on their own, and how to cancel",
+          "Introductory or trial prices that go up after the first month",
+          "Fees for letters, forms, or records",
+          "How and when you pay: per session, ahead of time, or with a card on file",
+        ],
+      },
+      {
+        heading: "What do you need for an online therapy session?",
+        paragraphs: [
+          "Online therapy doesn’t need special equipment. Most people use what they already have: a phone, tablet, or computer with a camera, a steady internet connection, and a private spot where they won’t be overheard. Headphones help if others are home. Some people sit in a parked car or take a walk outside with a phone to get privacy.",
+          "With Sarah, online sessions are by video, and you need to be in Texas at the time of each session. [Telehealth counseling in Texas](/telehealth-counseling-texas/) explains how it works.",
+        ],
+      },
+      {
         heading: "What does online therapy with Sarah cost?",
         paragraphs: [
           "Sessions are $100 each. Packages lower the price of each session: 6 sessions for $540 or 8 sessions for $640. A sliding scale based on household income is available, and we agree on your fee before the first session. Sarah is self-pay only and doesn’t bill insurance; see [affordable therapy in Dallas](/affordable-therapy-dallas/) and [what is sliding scale therapy?](/resources/what-is-sliding-scale-therapy/).",
@@ -6913,6 +6947,10 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I do online therapy in Texas if I live in another state?",
         a: "Sarah can only see clients who are located in Texas at the time of each session.",
+      },
+      {
+        q: "Are there extra fees with online therapy?",
+        a: "There can be. Ask about late cancellation fees, messaging charges, and subscriptions that renew on their own, and get the full cost in writing before you start.",
       },
       {
         q: "Does online therapy cost less than in person?",
