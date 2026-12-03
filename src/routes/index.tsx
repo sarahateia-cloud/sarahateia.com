@@ -35,10 +35,10 @@ export const Route = createFileRoute("/")({
 });
 
 const SUPPORT_AREAS = [
-  "ADHD / focus",
+  "Trouble focusing",
   "Trauma / PTSD",
   "Anxiety / stress",
-  "Depression / low mood",
+  "Feeling down or stuck",
   "Chronic and autoimmune illness",
   "BPD / intense emotions",
   "Narcissistic abuse recovery",
@@ -496,7 +496,7 @@ function Index() {
         <section id="support" className="ds-section border-t border-border/60 bg-secondary/50">
           <div className="reveal mx-auto max-w-4xl px-6 text-center">
             <SectionHeading title="Who I support" center>
-              <p>Some of the areas I focus on, with ADHD and trauma at the core.</p>
+              <p>Some of the areas I focus on, with focus struggles and trauma at the core.</p>
             </SectionHeading>
             <ul data-stagger className="mt-8 flex flex-wrap justify-center gap-2">
               {SUPPORT_AREAS.map((item) => (

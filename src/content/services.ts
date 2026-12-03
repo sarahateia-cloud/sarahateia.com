@@ -1,10 +1,10 @@
 // Kept apart from pages.ts so the header and footer don't pull in every page's text.
-/** The services, grouped for the header menu. ADHD and trauma are the core focus areas, so they come first. */
+/** The services, grouped for the header menu. Focus and attention struggles and trauma are the core focus areas, so they come first. */
 export const SERVICE_GROUPS = [
   {
     label: "Core focus",
     items: [
-      { label: "Adult ADHD counseling", href: "/adhd-therapy/" },
+      { label: "Focus and attention", href: "/adhd-therapy/" },
       { label: "Trauma counseling", href: "/trauma-therapy-dallas/" },
     ],
   },
@@ -12,7 +12,7 @@ export const SERVICE_GROUPS = [
     label: "Also helping with",
     items: [
       { label: "Anxiety therapy", href: "/anxiety-therapy-dallas/" },
-      { label: "Depression counseling", href: "/depression-counseling-dallas/" },
+      { label: "Feeling down or stuck", href: "/depression-counseling-dallas/" },
       { label: "Chronic and autoimmune illness", href: "/chronic-illness-counseling/" },
       { label: "BPD and intense emotions", href: "/bpd-counseling/" },
       { label: "Narcissistic abuse recovery", href: "/narcissistic-abuse-recovery/" },
