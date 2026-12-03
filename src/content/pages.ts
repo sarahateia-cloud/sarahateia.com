@@ -256,6 +256,10 @@ const LINK = {
     label: "How do I stop being a people pleaser?",
     href: "/resources/how-to-stop-people-pleasing/",
   },
+  codependency: {
+    label: "What is codependency in a relationship?",
+    href: "/resources/what-is-codependency/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -2866,6 +2870,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.familyBoundaries,
       LINK.bpd,
       LINK.narcissisticAbuse,
+      LINK.codependency,
     ],
     title: title("Attachment Styles Explained"),
     description:
@@ -7040,7 +7045,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/how-to-stop-people-pleasing",
     published: "2026-11-30",
-    related: [LINK.familyBoundaries, LINK.highFunctioning, LINK.attachment, LINK.regulation],
+    related: [
+      LINK.familyBoundaries,
+      LINK.highFunctioning,
+      LINK.attachment,
+      LINK.regulation,
+      LINK.codependency,
+    ],
     title: title("How to Stop People-Pleasing"),
     description:
       "How to stop being a people pleaser: why it happens, how it shows up in your body, small ways to say no, handling guilt, and when counseling helps.",
@@ -7148,6 +7159,117 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What if saying no doesn’t feel safe?",
         a: "If someone is threatening or hurting you, your safety comes first. Call 911 in an emergency, or reach the National Domestic Violence Hotline at 1-800-799-7233 or by texting START to 88788. You can also call or text 988, or see [local crisis resources](/crisis/).",
+      },
+    ],
+  },
+  {
+    path: "resources/what-is-codependency",
+    published: "2026-12-03",
+    related: [LINK.peoplePleasing, LINK.attachment, LINK.familyBoundaries, LINK.abuseRecovery],
+    title: title("What Is Codependency?"),
+    description:
+      "What codependency means in a relationship: common signs, where it comes from, how it feels in the body, small steps toward balance, and when counseling helps.",
+    eyebrow: "Relationships",
+    heading: "What is codependency in a relationship?",
+    intro:
+      "Codependency is a pattern where your sense of being okay depends on taking care of, fixing, or pleasing someone else, often at the cost of your own needs. It isn’t a formal diagnosis, and caring deeply isn’t the problem. The pattern becomes painful when you lose track of yourself inside the relationship.",
+    takeaways: [
+      "Codependency is a popular term, not a diagnosis. Researchers still don’t agree on one definition.",
+      "It often shows up as over-helping, trouble saying no, and feeling responsible for another person’s moods or choices.",
+      "The word first came from families affected by addiction, but people use it for many kinds of relationships now.",
+      "The pattern usually made sense once, often as a way to keep things calm or stay connected.",
+      "Small steps help: noticing your own needs, letting others handle their own choices, and caring for your body.",
+    ],
+    blocks: [
+      {
+        heading: "What does codependency mean?",
+        paragraphs: [
+          "Codependency describes a relationship habit where one person puts so much energy into another person’s needs, problems, or feelings that their own life starts to shrink. It can happen with a partner, a parent, an adult child, a sibling, or a close friend.",
+          "It isn’t listed as a mental health condition. A systematic review of the research found no agreed definition and little consistent evidence about how to measure or treat it ([Bacon et al., 2020](https://doi.org/10.1007/s11469-018-9983-8)). So it’s best used as a helpful description, not a label to put on yourself or anyone else.",
+        ],
+      },
+      {
+        heading: "What are the signs of codependency?",
+        paragraphs: [
+          "Cleveland Clinic describes a codependent relationship as one with a power imbalance between two people ([Cleveland Clinic](https://health.clevelandclinic.org/codependent-relationship-signs)). People who relate to the word often notice some of these:",
+        ],
+        list: [
+          "Feeling responsible for someone else’s happiness, moods, or choices",
+          "Covering for, rescuing, or making excuses for someone again and again",
+          "Struggling to say no, even when you’re exhausted",
+          "Feeling anxious or lost when you’re not needed",
+          "Putting your own plans, friends, or health last most of the time",
+          "Staying quiet about what you want to avoid conflict",
+          "Feeling resentful, then guilty for feeling resentful",
+        ],
+      },
+      {
+        heading: "Is codependency the same as being caring?",
+        paragraphs: [
+          "No. Healthy care goes both ways and leaves room for each person to be themselves. You can help someone and still rest, say no, and keep your own friendships.",
+          "Codependency feels different. Helping stops feeling like a choice and starts feeling like a job you can’t put down. It also overlaps with people-pleasing. If that sounds familiar, see [how to stop being a people pleaser](/resources/how-to-stop-people-pleasing/).",
+        ],
+      },
+      {
+        heading: "Where does codependency come from?",
+        paragraphs: [
+          "The word first came from work with families affected by alcohol or drug use, where loved ones often reorganized their lives around the person who was struggling ([Bacon et al., 2020](https://doi.org/10.1007/s11469-018-9983-8)). Today people use it more widely.",
+          "Common roots include growing up in a home where you had to keep the peace, caring for a parent or sibling early, or learning that love had to be earned by being useful. Worry about being left can play a part too, which is why some people find [attachment styles](/resources/attachment-styles-in-relationships/) helpful to read about. These patterns usually started as a way to cope, and they can change.",
+        ],
+      },
+      {
+        heading: "How does codependency feel in the body?",
+        paragraphs: [
+          "Many people feel it physically before they can name it: a tight chest when someone is upset, trouble sleeping while worrying about them, or a jolt of alarm when a text goes unanswered. The National Institute of Mental Health notes that ongoing stress can show up as tense muscles, poor sleep, irritability, and trouble focusing ([NIMH](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet)).",
+          "Calming your body first can make it easier to choose your response. Slow, paced breathing has been linked with a calmer nervous system and less anxiety ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). You’ll find simple practices in [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/).",
+        ],
+      },
+      {
+        heading: "How can I start to change codependent patterns?",
+        paragraphs: [
+          "Change usually comes from small, steady steps rather than one big break. Pick one or two to try this week:",
+        ],
+        list: [
+          "Before you jump in to help, pause and ask, “Did they ask for this? Do I have the energy?”",
+          "Name one thing you want or need each day, even something small.",
+          "Let another adult handle a problem that belongs to them, and notice what comes up in you.",
+          "Practice a short, kind limit, like “I can’t do that this time.”",
+          "Spend time on something that’s just yours: a walk, a hobby, a friend.",
+          "Protect sleep, movement, and time outside, since it’s hard to hold a limit when you’re running on empty.",
+        ],
+      },
+      {
+        heading: "What if the relationship feels unsafe?",
+        paragraphs: [
+          "Sometimes what looks like codependency is happening in a relationship that is controlling or abusive. If you feel afraid of your partner or family member, that isn’t a flaw in you, and your safety comes first.",
+          "In an emergency, call 911. You can reach the National Domestic Violence Hotline 24/7 at 1-800-799-7233 or by texting START to 88788. If you’re thinking about counseling, use a private device and a private space for telehealth, and choose a walk and talk route where you feel safe. [Healing after an abusive relationship](/resources/healing-after-an-abusive-relationship/) has more on this.",
+        ],
+      },
+      {
+        heading: "Can counseling help with codependency?",
+        paragraphs: [
+          "Counseling can help you see the pattern clearly, understand where it came from, and practice putting yourself back into the picture without guilt taking over. It can also help you sort out what you’re responsible for and what belongs to someone else.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers person-centered, practical talk therapy that pays attention to both thoughts and the body. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is codependency a mental illness?",
+        a: "No. Codependency isn’t a formal diagnosis. It’s a common way to describe a relationship pattern. It can show up alongside anxiety or low mood, which a qualified health care provider can assess.",
+      },
+      {
+        q: "Can a codependent relationship become healthy?",
+        a: "Many relationships become more balanced when one or both people start noticing the pattern and making small changes. It depends on the people involved and whether the relationship is safe.",
+      },
+      {
+        q: "Can you be codependent with a parent or friend?",
+        a: "Yes. People use the word for many close relationships, not only romantic ones, including parents, adult children, siblings, and friends.",
+      },
+      {
+        q: "Do I need to leave the relationship to stop being codependent?",
+        a: "Not necessarily. Many people work on the pattern while staying in the relationship. If you feel unsafe, though, your safety comes first. Call 911 in an emergency, or reach the National Domestic Violence Hotline at 1-800-799-7233 or by texting START to 88788.",
       },
     ],
   },
