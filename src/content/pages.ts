@@ -850,23 +850,22 @@ export const TOPICS: ContentPage[] = [
       LINK.seasonalDepression,
       LINK.menTherapy,
     ],
-    title: "Depression Counseling in Dallas, TX",
+    title: "Counseling for Low Mood & Feeling Stuck | Dallas, TX",
     description:
-      "Depression counseling in Dallas, TX for low mood and exhaustion. Walk and talk sessions in DFW or online across Texas. Sliding scale, free 15-minute call.",
-    eyebrow: "Depression counseling",
-    heading: "Depression counseling in Dallas, TX.",
+      "Counseling in Dallas, TX for feeling down, flat, worn out or stuck. Walk and talk sessions in DFW or online across Texas. Free 15-minute call.",
+    eyebrow: "Feeling down or stuck",
+    heading: "Counseling for feeling down or stuck in Dallas, TX.",
     intro:
-      "Depression counseling in Dallas is talk therapy that gives you a steady place to work through low mood, numbness, or exhaustion, at a pace that feels manageable. I offer depression counseling through walk and talk sessions in Dallas–Fort Worth and online anywhere in Texas. Depression isn’t only sadness. It can feel like losing interest in things you used to enjoy, or a heaviness that makes ordinary days hard.",
+      "If you’ve been feeling down, flat, worn out, or stuck for a while, counseling gives you a steady place to talk it through at a pace that feels manageable. I offer talk therapy for adults through walk and talk sessions in Dallas–Fort Worth and online anywhere in Texas. Feeling low isn’t only sadness. It can feel like losing interest in things you used to enjoy, or a heaviness that makes ordinary days hard.",
     blocks: [
       {
-        heading: "What are common signs of depression?",
+        heading: "What does feeling down or stuck look like?",
         paragraphs: [
-          "Common signs of depression include low mood most days, losing interest in things you used to enjoy, and changes in sleep, appetite, or energy.",
-          "Where anxiety feels like too much, depression often feels like too little: too little energy, interest, or hope.",
-          "If several of the signs below have lasted two weeks or more, it’s worth talking to someone. A counselor or your doctor is a good place to start.",
+          "People describe it in different ways. These are some of the things people often notice:",
+          "If several of these have lasted two weeks or more, it’s worth talking to someone. A counselor or your doctor is a good place to start.",
         ],
         list: [
-          "Low mood most days, or feeling empty or flat",
+          "Feeling down, empty, or flat most days",
           "Losing interest in friends, hobbies, or work",
           "Sleeping much more or much less than usual",
           "Changes in appetite or energy",
@@ -875,47 +874,46 @@ export const TOPICS: ContentPage[] = [
         ],
       },
       {
-        heading: "How common is depression in adults?",
+        heading: "Is it common to feel this way?",
         paragraphs: [
-          "Depression is common. The National Institute of Mental Health estimates that 21.0 million U.S. adults, or 8.3% of all adults, had at least one major depressive episode in 2021 ([NIMH](https://www.nimh.nih.gov/health/statistics/major-depression)).",
+          "Yes. Many adults go through long stretches of feeling low, often without telling anyone.",
           "Feeling this way doesn’t mean you’re weak or failing. It means you’re carrying something heavy, and you don’t have to carry it alone.",
         ],
       },
       {
-        heading: "What does depression counseling in Dallas look like?",
+        heading: "What does counseling with me look like?",
         paragraphs: [
-          "Depression counseling with me starts with listening, so you have a steady place to talk about what’s weighing on you without having to hold it all together.",
-          "I don’t rush you toward feeling better. We go at a pace that feels manageable for you.",
-          "Depression tends to shrink life down: you do less, which drains your mood further. So alongside talking, we bring back small, doable activities that matter to you, one at a time, and notice how your mood responds.",
-          "We also make room for self-compassion, because the inner critic is usually loud during depression.",
+          "Counseling with me starts with listening, so you have a steady place to talk about what’s weighing on you without having to hold it all together.",
+          "I don’t rush you. We go at a pace that feels manageable for you.",
+          "When you’re feeling low, life tends to shrink down: you do less, and doing less can make the heaviness worse. So alongside talking, we look at small, doable activities that matter to you, one at a time, and notice how you feel.",
+          "We also make room for self-compassion, because the inner critic is usually loud when you’re feeling down.",
         ],
       },
       {
-        heading: "Can daily rhythm and movement help with depression?",
+        heading: "Do daily rhythm and movement matter?",
         paragraphs: [
-          "Regular sleep, daylight, gentle movement, and time with people you trust can all support mood alongside counseling.",
-          "Movement is one of the better-studied pieces. A large 2023 review of 97 systematic reviews found that physical activity had a medium-sized effect on depression symptoms compared with usual care ([Singh et al., 2023](https://doi.org/10.1136/bjsports-2022-106195)).",
+          "Regular sleep, daylight, gentle movement, and time with people you trust are all part of how we feel day to day.",
           "We look at your daily rhythm together and adjust what’s realistic, even on low-energy days. [Walk and talk sessions](/walk-and-talk-therapy-dallas/) build a little movement and daylight into the hour itself.",
         ],
       },
       {
-        heading: "Is it depression or burnout?",
+        heading: "Is it this, or burnout?",
         paragraphs: [
-          "Burnout and depression can feel alike, with exhaustion, low motivation, and pulling away from people.",
-          "Burnout is usually tied to work or caregiving stress, while depression tends to color most areas of life. If you’re not sure which fits, read [burnout vs. depression](/resources/burnout-vs-depression/).",
+          "Burnout and feeling low can look alike, with exhaustion, low motivation, and pulling away from people.",
+          "Burnout is usually tied to work or caregiving stress, while feeling low often colors most areas of life. If you’re not sure which fits, read [how to tell burnout from a deeper low](/resources/burnout-vs-depression/).",
         ],
       },
       {
-        heading: "Is it depression, anxiety, or both?",
+        heading: "What if I’m also worried all the time?",
         paragraphs: [
-          "Low mood often comes with worry, and counseling can work on depression and anxiety together.",
-          "If racing thoughts, tension, or avoidance is the bigger struggle, read about [anxiety therapy](/anxiety-therapy-dallas/).",
+          "Feeling low and worrying a lot often come together, and counseling can make room for both.",
+          "If racing thoughts, tension, or avoidance is the bigger struggle, read about [counseling for worry and anxious feelings](/anxiety-therapy-dallas/).",
         ],
       },
       {
-        heading: "Where do depression counseling sessions happen?",
+        heading: "Where do sessions happen?",
         paragraphs: [
-          "Depression counseling sessions happen online from anywhere in Texas, or outdoors as gentle walk and talk sessions in Dallas–Fort Worth.",
+          "Sessions happen online from anywhere in Texas, or outdoors as gentle walk and talk sessions in Dallas–Fort Worth.",
         ],
         list: [
           "[Online therapy](/telehealth-counseling-texas/) from anywhere in Texas, for days when leaving home feels like too much",
@@ -933,20 +931,20 @@ export const TOPICS: ContentPage[] = [
     ],
     faqs: [
       {
-        q: "What’s the difference between sadness and depression?",
-        a: "Sadness usually eases with time, while depression tends to last longer and affects sleep, energy, and interest in life. Depression also gets in the way of daily functioning. You don’t need a diagnosis to start counseling.",
+        q: "Do I need a diagnosis to start counseling?",
+        a: "No. You don’t need a diagnosis or a clear reason. “I just don’t feel like myself” is enough to start.",
       },
       {
-        q: "Should I see a counselor or a psychiatrist?",
-        a: "Many people with depression see both a counselor and a psychiatrist or doctor. A psychiatrist or doctor can talk with you about medication. Counseling focuses on talking things through and building skills. I don’t prescribe medication, and with your permission I can coordinate with your doctor.",
+        q: "Should I see a counselor or a doctor?",
+        a: "Many people see both. A psychiatrist or doctor can talk with you about medication. Counseling focuses on talking things through and building skills. I don’t diagnose or prescribe, and with your permission I can coordinate with your doctor.",
       },
       {
-        q: "Can I try a screening questionnaire first?",
-        a: "Yes, you can try a free depression questionnaire before starting counseling. The PHQ-9 is a widely used one, linked on the [screening tools page](/screening-tools/). It isn’t a diagnosis, and we can go over your results together.",
+        q: "Can I try a questionnaire first?",
+        a: "Yes, there are free questionnaires linked on the [screening tools page](/screening-tools/). They aren’t a diagnosis, and we can go over your answers together if you’d like.",
       },
       {
-        q: "Where can I get depression counseling in Dallas, TX?",
-        a: "I offer depression counseling in Dallas, TX through walk and talk sessions in Dallas–Fort Worth parks, or by telehealth if you’re anywhere in Texas. I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S. Sessions are self-pay, with [reduced rates](/affordable-therapy-dallas/) available, and you can start with a [free 15-minute consultation](/resources/free-counseling-consultation/).",
+        q: "Where can I get counseling for feeling down in Dallas, TX?",
+        a: "I offer counseling through walk and talk sessions in Dallas–Fort Worth parks, or by telehealth if you’re anywhere in Texas. I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S. Sessions are self-pay, with [reduced rates](/affordable-therapy-dallas/) available, and you can start with a [free 15-minute consultation](/resources/free-counseling-consultation/).",
       },
       {
         q: "Do you offer a sliding scale?",
@@ -971,79 +969,63 @@ export const TOPICS: ContentPage[] = [
       LINK.adhdRelationships,
       LINK.trauma,
     ],
-    title: "ADHD Therapist in Dallas, TX | Adult ADHD Counseling",
+    title: "Counseling for Focus & Attention Struggles | Dallas",
     description:
-      "Adult ADHD counseling in Dallas, TX for focus, routines, work, and the stress ADHD brings. Talk therapy, walk and talk in DFW or online across Texas.",
-    eyebrow: "Adult ADHD counseling",
-    heading: "ADHD therapist for adults in Dallas, TX.",
+      "Counseling in Dallas, TX for adults who struggle with focus, time, routines and follow-through. Walk and talk in DFW or online across Texas.",
+    eyebrow: "Focus and attention",
+    heading: "Counseling for focus and attention struggles in Dallas, TX.",
     intro:
-      "An ADHD therapist for adults helps with the everyday side of ADHD: time, focus, follow-through, and the frustration and self-doubt that often build up over years of feeling behind. I offer talk therapy for adults and young adults with ADHD or suspected ADHD, through walk and talk sessions in Dallas–Fort Worth or online anywhere in Texas. Many adults only start to wonder about ADHD in college, at work, or after a child is diagnosed.",
+      "If you have trouble focusing, keeping track of time, starting tasks, or following through, counseling can help you look at the everyday side of it, along with the frustration and self-doubt that often build up over years of feeling behind. I offer talk therapy for adults through walk and talk sessions in Dallas–Fort Worth or online anywhere in Texas. Many adults only start to notice these patterns in college, at work, or when life gets busier.",
     blocks: [
       {
-        heading: "What can an ADHD therapist in Dallas help with?",
+        heading: "What do people come in for?",
         paragraphs: [
-          "Adult ADHD counseling can help with planning, focus, and follow-through, and with the emotional side of ADHD, like overwhelm and self-criticism.",
+          "People reach out for help with the practical side of getting things done, and with how it feels when things keep slipping.",
         ],
         list: [
           "Planning, managing time, and keeping track of tasks",
           "Starting things, and finishing them",
-          "Focus at school or work",
+          "Trouble focusing at school or work",
           "Emotional ups and downs, frustration, and overwhelm",
           "Shame, self-criticism, or feeling “lazy” when you’re not",
           "Relationships strained by forgetfulness or missed plans",
-          "Anxiety or low mood that often comes along with ADHD",
+          "Worry or feeling down that comes along with all of it",
         ],
       },
       {
-        heading: "How common is ADHD in adults?",
+        heading: "What does counseling look like with me?",
         paragraphs: [
-          "Adult ADHD is more common than many people expect. Based on national diagnostic interview data, the National Institute of Mental Health estimates that 4.4% of U.S. adults ages 18 to 44 have current ADHD, and that 8.1% of adults in that age group have had ADHD at some point in their lives ([NIMH](https://www.nimh.nih.gov/health/statistics/attention-deficit-hyperactivity-disorder-adhd)).",
-          "Those figures come from a survey done in 2001–2003, so they’re older estimates. Still, they show you’re far from the only adult figuring out ADHD.",
-          "ADHD can also look different in women, often quieter and easier to miss. Read [what are the signs of ADHD in women?](/resources/adhd-signs-in-women/)",
+          "Counseling with me starts with how these struggles show up in your life, not a checklist.",
+          "From there we work on practical systems that fit how your brain works, like breaking tasks into first steps, using reminders and visual cues, and planning around your energy. Solution-focused work helps us notice what already works so you can do more of it.",
+          "I also take a holistic view. Sleep, movement, and stress all play a part in focus, and some people find it easier to think while walking, which is one reason I offer [walk and talk sessions](/walk-and-talk-therapy-dallas/).",
         ],
       },
       {
-        heading: "What does adult ADHD counseling look like with me?",
+        heading: "What does it look like day to day?",
         paragraphs: [
-          "Adult ADHD counseling with me starts with how ADHD shows up in your life, not a checklist.",
-          "From there we build practical systems that fit how your brain works, like breaking tasks into first steps, using reminders and visual cues, and planning around your energy. Solution-focused work helps us notice what already works so you can do more of it.",
-          "I also take a holistic view. Sleep, movement, and stress all affect focus, and some people find it easier to think while walking, which is one reason I offer [walk and talk sessions](/walk-and-talk-therapy-dallas/).",
-        ],
-      },
-      {
-        heading: "What does ADHD therapy look like day to day?",
-        paragraphs: [
-          "Day to day, ADHD therapy stays practical: we pick one or two areas that are costing you the most, try small changes between sessions, and adjust based on what actually happened rather than what should have happened.",
-          "Over time, many people find it easier to plan, start tasks, and be kinder to themselves when things slip. For ideas you can try now, see [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/).",
+          "Day to day, counseling stays practical: we pick one or two areas that are costing you the most, try small changes between sessions, and adjust based on what actually happened rather than what should have happened.",
+          "For ideas you can try now, see [creative strategies for focus and follow-through](/resources/adhd-creative-strategies/).",
         ],
         list: [
           "Setting up reminders, visual schedules, and routines that fit how your brain works",
           "Breaking big tasks into first steps small enough to start",
           "Planning around energy, sleep, and the times of day you focus best",
           "Working through shame and self-criticism from years of feeling behind",
-          "Talking through how ADHD shows up at work, in school, and in relationships",
+          "Talking through how focus struggles show up at work, in school, and in relationships",
         ],
       },
       {
-        heading: "Can therapy help with ADHD?",
+        heading: "Do you diagnose or prescribe medication?",
         paragraphs: [
-          "Therapy can help adults with ADHD cope with daily challenges, but it doesn’t replace an evaluation, or medication when that’s needed.",
-          "The National Institute of Mental Health notes that therapy may not treat the core symptoms of ADHD, but adding therapy to a treatment plan can help some people better cope with daily challenges, gain confidence, or manage impulsive and risky behaviors ([NIMH](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)).",
-          "If worry comes along with ADHD, [is it ADHD, anxiety, or both?](/resources/adhd-and-anxiety/) explains how the two overlap.",
+          "No. I provide talk therapy only. I don’t do evaluations or diagnose, and I don’t prescribe medication.",
+          "If you’re looking for an evaluation, a psychologist, psychiatrist, or your doctor can help, and we can talk through where to start. [Who does evaluations in Texas](/resources/can-a-therapist-diagnose-adhd/) explains more.",
+          "If you take medication, counseling can work alongside it, and with your permission I can coordinate with your prescriber.",
         ],
       },
       {
-        heading: "Do you diagnose ADHD or prescribe medication?",
+        heading: "Where do sessions happen?",
         paragraphs: [
-          "No. I don’t do ADHD evaluations or prescribe medication.",
-          "If you’re looking for an evaluation, a psychologist, psychiatrist, or your doctor can help, and we can talk through where to start. [Can a therapist diagnose ADHD?](/resources/can-a-therapist-diagnose-adhd/) explains who does evaluations in Texas.",
-          "If you take ADHD medication, therapy can work alongside it, and with your permission I can coordinate with your prescriber.",
-        ],
-      },
-      {
-        heading: "Where do ADHD therapy sessions happen?",
-        paragraphs: [
-          "ADHD therapy sessions happen outdoors as walk and talk sessions in Dallas–Fort Worth, or online from anywhere in Texas.",
+          "Sessions happen outdoors as walk and talk sessions in Dallas–Fort Worth, or online from anywhere in Texas.",
         ],
         list: [
           "Walk and talk sessions outdoors, usually at Sam Houston Trail Park in Irving, or another quiet park we choose together",
@@ -1054,20 +1036,20 @@ export const TOPICS: ContentPage[] = [
     ],
     faqs: [
       {
-        q: "Do I need an ADHD diagnosis to start therapy?",
-        a: "No, you don’t need an ADHD diagnosis to start therapy. You can start whether you have a diagnosis, suspect ADHD, or are waiting for an evaluation.",
+        q: "Do I need a diagnosis to start counseling?",
+        a: "No. You can start whether or not you have a diagnosis, or while you’re waiting for an evaluation. Trouble focusing is reason enough to reach out.",
       },
       {
-        q: "Is there a free ADHD screening questionnaire?",
-        a: "Yes, the ASRS v1.1 is a free adult ADHD screening questionnaire, linked on the [screening tools page](/screening-tools/). It isn’t a diagnosis, and we can look at your results together.",
+        q: "Is there a free questionnaire I can try?",
+        a: "Yes, free questionnaires are linked on the [screening tools page](/screening-tools/). They aren’t a diagnosis, and we can look at your answers together if you’d like.",
       },
       {
-        q: "Can ADHD therapy be done online?",
-        a: "Yes, ADHD therapy can be done online from anywhere in Texas. Some people with ADHD prefer walk and talk sessions because they find moving helps them focus.",
+        q: "Can counseling be done online?",
+        a: "Yes, from anywhere in Texas. Some people prefer walk and talk sessions because they find moving makes it easier to think.",
       },
       {
-        q: "Can I start therapy if I already take ADHD medication?",
-        a: "Yes, therapy can work alongside ADHD medication. Questions about dose or side effects belong with your prescriber, and with your permission I can coordinate with them.",
+        q: "Can I start counseling if I already take medication?",
+        a: "Yes, counseling can work alongside medication. Questions about dose or side effects belong with your prescriber, and with your permission I can coordinate with them.",
       },
       {
         q: "Do you offer a sliding scale?",

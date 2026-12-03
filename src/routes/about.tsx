@@ -118,8 +118,8 @@ function About() {
 
         <h2 className={H2}>What does Sarah Ateia help with?</h2>
         <p className={P}>
-          Sarah works with adults and young adults on anxiety, low mood, ADHD, stress, burnout, life
-          transitions and relationship patterns.
+          Sarah works with adults and young adults on worry, feeling down or stuck, trouble
+          focusing, stress, burnout, life transitions and relationship patterns.
         </p>
         <ul className={UL}>
           <li>
@@ -128,12 +128,12 @@ function About() {
             </a>{" "}
             and{" "}
             <a href="/depression-counseling-dallas/" className={A}>
-              depression counseling
+              counseling for feeling down or stuck
             </a>
           </li>
           <li>
             <a href="/adhd-therapy/" className={A}>
-              Adult ADHD counseling
+              Counseling for focus and attention struggles
             </a>{" "}
             and{" "}
             <a href="/young-adult-counseling/" className={A}>
@@ -201,7 +201,7 @@ function About() {
         </p>
         <ul className={UL}>
           <li>
-            She doesn’t diagnose ADHD or provide ADHD evaluations.{" "}
+            She doesn’t diagnose or provide evaluations, including for focus or attention concerns.{" "}
             <a href="/resources/can-a-therapist-diagnose-adhd/" className={A}>
               Here’s who does
             </a>
