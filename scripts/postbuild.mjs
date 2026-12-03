@@ -68,7 +68,7 @@ const PAGES = [
         headline: "A counselor's holiday gift guide: gifts that teach coping skills",
         url: `${SITE}/resources/calming-gift-guide/`,
         datePublished: "2026-11-26",
-        dateModified: "2026-11-26",
+        dateModified: "2026-12-03",
         author: { "@id": `${SITE}/#sarah` },
         publisher: { "@id": `${SITE}/#practice` },
       },

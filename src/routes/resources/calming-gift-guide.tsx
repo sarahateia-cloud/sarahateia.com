@@ -120,7 +120,6 @@ function GiftCard({ idea, index }: { idea: GiftIdea; index: number }) {
               {idea.related.label}
             </a>
           )}
-          <span className="ml-auto text-xs text-muted-foreground">{idea.range}</span>
         </div>
       </div>
     </li>
@@ -169,7 +168,7 @@ function GiftGuide() {
         >
           {HAS_AFFILIATE_LINKS
             ? "Some links on this page are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. No company paid to be included."
-            : "No sponsored picks and no affiliate links. Price ranges are typical, not quotes. These are coping supports, not treatments for any condition."}
+            : "No sponsored picks and no affiliate links. These are coping supports, not treatments for any condition."}
         </p>
 
         <nav aria-label="Jump to a skill" className="mt-8 flex flex-wrap gap-2">

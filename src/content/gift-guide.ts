@@ -1,10 +1,11 @@
-// A counselor's holiday gift guide, laid out like a shopping roundup but organized by the coping
-// skill each gift supports. Products stay secondary: the point is the skill and when to seek
-// counseling.
+// A counselor's holiday gift guide, organized by the coping skill each gift supports. It reads as
+// an article, not a shop: products stay secondary, the point is the skill and when to seek
+// counseling. Price tags were taken off the cards on 2026-12-03 because Google read the page as
+// an empty product listing (Soft 404). Keep prices out of the visible cards.
 //
 // Rules for this file (CLAUDE.md):
 // - No specific products, prices or buy links until Sarah picks them AND her supervisor has
-//   OK'd product recommendations. Until then each idea shows a typical price range only.
+//   OK'd product recommendations. Until then the page shows no prices.
 // - If a `shopUrl` is ever added, set `affiliate: true` when the link earns a commission. The
 //   page then shows the FTC disclosure at the top and next to the button automatically.
 // - Copy describes comfort, routine and coping skills, never treatment or cure. Any research
@@ -13,7 +14,7 @@
 export type GiftIdea = {
   id: string;
   name: string;
-  /** Typical price range for the kind of item. Not a product price. */
+  /** Typical price range for the kind of item. Kept for reference only; not shown on the page. */
   range: string;
   /** Why a counselor might suggest it. */
   blurb: string;
@@ -51,7 +52,7 @@ export type GiftSection = {
   ideas: GiftIdea[];
 };
 
-export const GIFT_GUIDE_UPDATED = "2026-11-26";
+export const GIFT_GUIDE_UPDATED = "2026-12-03";
 
 export const GIFT_SECTIONS: GiftSection[] = [
   {
