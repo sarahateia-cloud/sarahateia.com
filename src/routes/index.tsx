@@ -9,8 +9,6 @@ import {
   StickyCallBar,
 } from "@/components/ds/booking";
 import { LogoMark } from "@/components/logo";
-import { NatureBand } from "@/components/nature-band";
-import { WatercolorBloom } from "@/components/watercolor-bloom";
 import { Tilt, useScrollReveal } from "@/components/motion";
 import { ScrollWords, useScrollScenes } from "@/components/scroll-scenes";
 import { PHONE_DISPLAY, PHONE_HREF, SiteFooter, SiteHeader } from "@/components/site-header";
@@ -75,40 +73,6 @@ const DISCLOSURES = [
   "Outdoor sessions take place in public parks, where complete privacy can’t be guaranteed. We choose quieter spots, and we can pause, move, or switch to telehealth at any time. A signed outdoor-session consent form is required.",
   "Self-pay only; I don’t bill insurance. The standard fee is $100 per session, and reduced rates are available. You have the right to receive a Good Faith Estimate of expected charges before services begin.",
   "Any genetic or biological discussion is educational only, never medical advice, diagnosis, or treatment. I don’t prescribe or interpret labs; I refer to physicians for medical concerns.",
-];
-
-const PRINCIPLES = [
-  {
-    title: "Cultural humility",
-    body: "I won’t assume I already know your story. I stay curious about your culture, faith, family, and language, and I welcome being corrected when I get something wrong.",
-  },
-  {
-    title: "Shared direction",
-    body: "You know your life in a way no one else does. I bring my counseling training; you bring your history and what you want. We decide where to go together.",
-  },
-  {
-    title: "The whole person",
-    body: "Mood, body, relationships, and culture are all connected, so we make room for all of them, not just the part that brought you in.",
-  },
-];
-
-const OUTDOOR_NOTES = [
-  {
-    title: "Where we meet",
-    body: "A quiet park in the Dallas–Fort Worth area that we choose together, somewhere easy for you to reach.",
-  },
-  {
-    title: "Walk or sit",
-    body: "We can walk at an easy pace or settle on a bench or blanket. You set the pace, and we can stop anytime.",
-  },
-  {
-    title: "Privacy",
-    body: "Parks are public, so we pick quieter spots and can pause or move whenever someone’s nearby.",
-  },
-  {
-    title: "Weather",
-    body: "Texas heat and storms happen. If it’s not comfortable outside, we switch that session to telehealth.",
-  },
 ];
 
 const FEES = [
@@ -406,50 +370,31 @@ function Index() {
                 Sarah Ateia, M.S., LPC Associate — Supervised by Don Zablosky, LPC-S, LMFT-S, NCC
               </p>
               <p>
-                I am a Licensed Professional Counselor Associate (LPC Associate) in Texas and a
-                National Certified Counselor (NCC), with a background in healthcare. Before becoming
-                a counselor, I worked as a transcranial magnetic stimulation (TMS) technician in an
-                integrative psychiatry practice, which gave me a close look at how mood, the brain,
-                and treatment fit together. (I don’t provide transcranial magnetic stimulation.) I
-                grew up in a multicultural environment, which shaped how I connect with people and
-                how I hold space for different backgrounds and lived experiences. I offer sessions
-                in English and Arabic. I work with clients of every faith and of no faith, and I
-                only bring spirituality into sessions if you want to.
-              </p>
-              <p>
-                I believe everyone has a blueprint, but most people have not been given the tools to
-                read it. Mood, sleep, stress, focus, and emotional patterns are all connected. The
-                work I want to do is about learning to move <em className="text-taupe">with</em>{" "}
-                your biology instead of against it, as you work toward the changes that matter to
-                you.
+                I’m an LPC Associate and National Certified Counselor with a background in
+                healthcare, offering sessions in English and Arabic. I believe everyone has a
+                blueprint, and the work is learning to move <em className="text-taupe">with</em>{" "}
+                your biology instead of against it.
               </p>
               <p>
                 <a href="/about/" className="underline underline-offset-4 hover:text-foreground">
-                  More about Sarah, her credentials and what she does and doesn’t do
+                  Read Sarah’s full background and credentials
                 </a>
               </p>
-              <dl data-stagger className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <ul className="flex flex-wrap gap-2 pt-2 text-sm">
                 {[
-                  [
-                    "Graduate Study",
-                    "M.S., Psychology (Counseling & Human Development)",
-                    "Texas Woman’s University",
-                  ],
-                  ["Undergraduate", "B.S., Psychology", "The University of Texas at Dallas"],
-                  [
-                    "License",
-                    "LPC Associate #104391",
-                    "Texas BHEC · Supervised by Don Zablosky, LPC-S, LMFT-S, NCC",
-                  ],
-                  ["Certification", "National Certified Counselor", "NBCC · NCC #1746909"],
-                ].map(([label, title, detail]) => (
-                  <div key={label} className="rounded-2xl border border-border bg-card p-5">
-                    <dt className="text-sm font-semibold text-clay">{label}</dt>
-                    <dd className="mt-2 font-serif text-lg text-foreground">{title}</dd>
-                    <dd className="text-sm text-muted-foreground">{detail}</dd>
-                  </div>
+                  "LPC Associate #104391",
+                  "NCC #1746909",
+                  "M.S., Texas Woman’s University",
+                  "B.S., UT Dallas",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full border border-border bg-card px-4 py-2 text-foreground"
+                  >
+                    {item}
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
           </div>
         </section>
@@ -462,10 +407,8 @@ function Index() {
               title="Your genes aren’t your destiny."
             >
               <p>
-                Genes can nudge how sensitive you are to stress, anxiety or low mood. But sleep,
-                movement, connection and the way you understand your own stress response matter a
-                lot, and they can change. That’s the heart of how I work: learning to move with your
-                biology instead of against it.
+                Genes can nudge how sensitive you are to stress, but sleep, movement and connection
+                matter a lot, and they can change.
               </p>
             </SectionHeading>
             <ul data-stagger className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -551,25 +494,8 @@ function Index() {
               </div>
               <div className="space-y-6 lg:col-span-7">
                 <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  I’m drawn to the <em className="text-taupe">why</em> behind how you feel. Together
-                  we work on practical tools alongside a deeper understanding of yourself: why your
-                  nervous system responds the way it does, and how that can shape the way you relate
-                  to yourself.
-                </p>
-                <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  My practice pairs traditional counseling foundations with genetics-informed
-                  psychoeducation and emerging research in neurobiology, held as an educational lens
-                  for noticing patterns in mood, stress, attention, and regulation. Not diagnosis,
-                  not medical advice, always alongside the relational work itself.
-                </p>
-                <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  My approach is holistic: mind and body are treated as one system, so we pay
-                  attention to sleep, movement, breath, and stress alongside thoughts and feelings.
-                  The relationship comes first. My work is person-centered, so you set the pace and
-                  the goals. I also draw on solution-focused counseling, which many men in
-                  particular find practical and direct: we look at what’s already working and build
-                  on it. And for clients drawn to deeper questions of meaning, dreams, and the parts
-                  of yourself you don’t usually show, I bring in Jungian-informed ideas.
+                  Mind and body are one system, so we look at sleep, stress and breath alongside
+                  thoughts and feelings. You set the pace and the goals.
                 </p>
                 <ul className="flex flex-wrap gap-2 pt-2">
                   {[
@@ -588,30 +514,22 @@ function Index() {
                     </li>
                   ))}
                 </ul>
-                <blockquote className="border-l-2 border-cta/40 pl-5 font-serif text-lg italic leading-relaxed text-foreground/85">
-                  Understanding why you feel the way you do can be a meaningful part of change.
-                </blockquote>
+                <p className="text-sm">
+                  <a
+                    href="/about/#approach"
+                    className="text-muted-foreground underline underline-offset-4 hover:text-foreground"
+                  >
+                    More about how I work
+                  </a>{" "}
+                  ·{" "}
+                  <a
+                    href="/holistic-counseling/"
+                    className="text-muted-foreground underline underline-offset-4 hover:text-foreground"
+                  >
+                    Holistic counseling
+                  </a>
+                </p>
               </div>
-            </div>
-
-            <div className="mt-16">
-              <p className="text-sm font-semibold text-clay">What I bring</p>
-              <h3 className="mt-3 max-w-2xl font-serif text-2xl leading-tight text-foreground sm:text-3xl">
-                Three things I hold in every session.
-              </h3>
-              <ol className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
-                {PRINCIPLES.map((item, i) => (
-                  <li key={item.title} className={CARD}>
-                    <span className="font-serif text-3xl font-light text-taupe" aria-hidden>
-                      0{i + 1}
-                    </span>
-                    <h4 className="mt-3 font-serif text-xl text-foreground">{item.title}</h4>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                      {item.body}
-                    </p>
-                  </li>
-                ))}
-              </ol>
             </div>
           </div>
         </section>
@@ -632,13 +550,16 @@ function Index() {
               </div>
               <div className="text-base leading-relaxed text-muted-foreground sm:text-lg lg:col-span-7">
                 <p>
-                  In-person sessions happen outside, in a park. Many people find it easier to talk
-                  side by side, with fresh air, trees, and room to move, than across a desk.
+                  In-person sessions happen in a park. Many people find it easier to talk side by
+                  side, with fresh air and room to move, than across a desk.
                 </p>
-                <p className="mt-4">
-                  Nature becomes a gentle part of the work: noticing your breath, your feet on the
-                  ground, the sounds around you. These are simple grounding practices you can take
-                  home with you.
+                <p className="mt-4 text-sm">
+                  <a
+                    href="/walk-and-talk-therapy-dallas/"
+                    className="underline underline-offset-4 hover:text-foreground"
+                  >
+                    How walk and talk sessions work: privacy, weather and what to wear
+                  </a>
                 </p>
               </div>
             </div>
@@ -655,41 +576,10 @@ function Index() {
                 className="aspect-[16/9] w-full object-cover object-[60%_50%] sm:aspect-[21/9]"
               />
             </figure>
-            <ul className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {OUTDOOR_NOTES.map((note) => (
-                <li key={note.title} className="rounded-2xl border border-border bg-card p-5">
-                  <p className="font-serif text-lg text-foreground">{note.title}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{note.body}</p>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-6 text-center text-sm text-muted-foreground">
-              Before your first outdoor session, you’ll sign a short consent form covering privacy,
-              weather, and safety. I’ll walk you through it.
-            </p>
           </div>
         </section>
 
-        {/* 9. A pause: watercolor and Chico. */}
-        <section className="ds-section border-t border-border/60 bg-secondary/50">
-          <div className="reveal mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-12">
-            <figure data-parallax="24" className="lg:col-span-7">
-              <div className="rounded-[1.75rem] border border-border bg-card p-4 sm:p-6">
-                <WatercolorBloom className="block h-auto w-full" />
-              </div>
-            </figure>
-            <div className="lg:col-span-5">
-              <SectionHeading eyebrow="A pause" title="Feelings rarely stay inside the lines.">
-                <p>
-                  They bleed into each other, like watercolor: worry into tiredness, grief into
-                  anger, hope into fear. Therapy can be a place to notice the colors without needing
-                  to tidy them up first.
-                </p>
-              </SectionHeading>
-            </div>
-          </div>
-        </section>
-
+        {/* 9. Chico. */}
         <section className="ds-section relative isolate overflow-hidden">
           <img
             src={chicoSoft}
@@ -745,16 +635,11 @@ function Index() {
         </section>
 
         {/* 10. Breathing. */}
-        <NatureBand scene="lake" lines={["Slow down.", "Breathe.", "One moment at a time."]} />
         <section id="breathe" className="ds-section">
           <div className="reveal mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-2">
             <div>
               <SectionHeading eyebrow="A moment for you" title="Take one slow breath with me.">
-                <p>
-                  Slow, steady breathing is one simple way many people find to settle when things
-                  feel like a lot. Follow the circle. Breathe in as it grows, hold, and breathe out
-                  as it softens.
-                </p>
+                <p>Breathe in as the circle grows, hold, and breathe out as it softens.</p>
               </SectionHeading>
               <p className="mt-4 text-xs text-muted-foreground">
                 A general wellness exercise, not treatment. Stop if you feel lightheaded.
@@ -791,14 +676,7 @@ function Index() {
                 eyebrow="Services & fees"
                 title="Clear rates. Reduced rates available."
               >
-                <p>
-                  My practice is self-pay, and I don’t bill insurance. I offer reduced rates so that
-                  cost is less of a barrier to getting support.
-                </p>
-                <p className="mt-4">
-                  I’m licensed in Texas. If you live outside Texas, I’m glad to help point you
-                  toward other options.
-                </p>
+                <p>Self-pay. I don’t bill insurance.</p>
               </SectionHeading>
             </div>
             <div className="lg:col-span-7">
@@ -817,30 +695,15 @@ function Index() {
                     </li>
                   ))}
                 </ul>
-                <div className="border-t border-border bg-secondary/50 px-6 py-6 sm:px-8">
-                  <h3 className="font-serif text-lg text-foreground">How packages work</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    Packages are optional. If you decide not to continue, any sessions you haven’t
-                    used are refunded at the package rate. For example, if you’ve used 3 sessions of
-                    an 8-session package, you’re refunded $400 (5 × $80).
-                  </p>
-                </div>
-                <div className="border-t border-border bg-secondary/50 px-6 py-6 sm:px-8">
-                  <h3 className="font-serif text-lg text-foreground">When payment is due</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    Payment is due before each session starts. We’ll go over how to pay during your
-                    free consultation.
-                  </p>
-                </div>
-                <div className="border-t border-border bg-secondary/50 px-6 py-6 sm:px-8">
-                  <h3 className="font-serif text-lg text-foreground">How reduced rates work</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    Reduced rates are based on your household income, which you simply tell me.
-                    There’s no need to explain your circumstances. Your rate stays private and is
-                    reviewed every six months, or sooner if your income changes.
-                  </p>
-                </div>
               </div>
+              <p className="mt-4 text-sm text-muted-foreground">
+                <a
+                  href="/about/#fees"
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
+                  How packages, payment and reduced rates work
+                </a>
+              </p>
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
                 You have the right to receive a Good Faith Estimate of expected charges before
                 services begin.
