@@ -84,6 +84,67 @@ function About() {
           </li>
         </ul>
 
+        <h2 className={H2}>What is Sarah Ateia’s background?</h2>
+        <p className={P}>
+          Sarah has a background in healthcare and grew up in a multicultural environment, which
+          shaped how she connects with people and holds space for different backgrounds and lived
+          experiences.
+        </p>
+        <p className={P}>
+          Before becoming a counselor, she worked as a transcranial magnetic stimulation (TMS)
+          technician in an integrative psychiatry practice, which gave her a close look at how mood,
+          the brain, and treatment fit together. She offers sessions in English and Arabic, works
+          with clients of every faith and of no faith, and only brings spirituality into sessions if
+          you want to.
+        </p>
+        <p className={P}>
+          In her words: “I believe everyone has a blueprint, but most people have not been given the
+          tools to read it. Mood, sleep, stress, focus, and emotional patterns are all connected.
+          The work I want to do is about learning to move with your biology instead of against it,
+          as you work toward the changes that matter to you.”
+        </p>
+
+        <h2 id="approach" className={`${H2} scroll-mt-28`}>
+          How does Sarah Ateia work with clients?
+        </h2>
+        <p className={P}>
+          Sarah’s approach is holistic and person-centered: mind and body are treated as one system,
+          and you set the pace and the goals.
+        </p>
+        <p className={P}>
+          She’s drawn to the why behind how you feel. Sessions combine practical tools with a deeper
+          understanding of why your nervous system responds the way it does, and how that can shape
+          the way you relate to yourself. She pairs traditional counseling foundations with
+          genetics-informed psychoeducation and emerging research in neurobiology, held as an
+          educational lens for noticing patterns in mood, stress, attention, and regulation. It’s
+          never diagnosis or medical advice, and always alongside the relational work itself.
+        </p>
+        <p className={P}>
+          Sleep, movement, breath, and stress get attention alongside thoughts and feelings. She
+          also draws on solution-focused counseling, which many men in particular find practical and
+          direct: looking at what’s already working and building on it. For clients drawn to deeper
+          questions of meaning, dreams, and the parts of yourself you don’t usually show, she brings
+          in Jungian-informed ideas.
+        </p>
+        <p className={P}>Three things she holds in every session:</p>
+        <ul className={UL}>
+          <li>
+            <span className="font-medium text-foreground">Cultural humility.</span> Staying curious
+            about your culture, faith, family, and language, and welcoming correction when she gets
+            something wrong.
+          </li>
+          <li>
+            <span className="font-medium text-foreground">Shared direction.</span> You know your
+            life in a way no one else does. She brings her counseling training; you bring your
+            history and what you want. You decide where to go together.
+          </li>
+          <li>
+            <span className="font-medium text-foreground">The whole person.</span> Mood, body,
+            relationships, and culture are all connected, so there’s room for all of them, not just
+            the part that brought you in.
+          </li>
+        </ul>
+
         <h2 className={H2}>What are Sarah Ateia’s credentials?</h2>
         <p className={P}>
           Sarah is a Licensed Professional Counselor Associate and a National Certified Counselor,
@@ -181,11 +242,30 @@ function About() {
           .
         </p>
 
-        <h2 className={H2}>How much does counseling with Sarah Ateia cost?</h2>
+        <h2 id="fees" className={`${H2} scroll-mt-28`}>
+          How much does counseling with Sarah Ateia cost?
+        </h2>
         <p className={P}>
           Counseling with Sarah is self-pay: $100 per session, with optional packages of 6 sessions
           for $540 or 8 sessions for $640, and reduced rates based on household income.
         </p>
+        <ul className={UL}>
+          <li>
+            <span className="font-medium text-foreground">Packages are optional.</span> If you
+            decide not to continue, any sessions you haven’t used are refunded at the package rate.
+            For example, if you’ve used 3 sessions of an 8-session package, you’re refunded $400 (5
+            × $80).
+          </li>
+          <li>
+            <span className="font-medium text-foreground">Payment is due before each session.</span>{" "}
+            How to pay is covered during the free consultation.
+          </li>
+          <li>
+            <span className="font-medium text-foreground">Reduced rates</span> are based on the
+            household income you share. There’s no need to explain your circumstances. Your rate
+            stays private and is reviewed every six months, or sooner if your income changes.
+          </li>
+        </ul>
         <p className={P}>
           She doesn’t bill insurance. You have the right to a Good Faith Estimate of expected
           charges before services begin. See{" "}
