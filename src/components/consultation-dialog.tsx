@@ -32,13 +32,13 @@ const CONTACT_METHODS = ["Call", "Text", "Email"] as const;
 const SESSION_TYPES = ["In person", "Telehealth", "Walk and talk"] as const;
 // Where people found Sarah, so she can see which outreach actually brings inquiries.
 const HEARD_ABOUT = [
-  "Google search",
+  "Social media (Facebook or Instagram)",
+  "Google search or my website",
+  "Google Maps",
   "Psychology Today",
-  "TherapyDen",
-  "My doctor or another provider",
-  "Friend or family",
-  "Instagram or Facebook",
-  "Masjid or community group",
+  "Doctor or provider referral",
+  "Friend or family (word of mouth)",
+  "Community group or masjid",
   "Other",
 ] as const;
 
@@ -61,6 +61,7 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
   // False until this page's script is running. Until then the button stays off, so the
   // browser can never send the form on its own or put what's typed into the page address.
   const [ready, setReady] = useState(false);
+  const [heardChoice, setHeardChoice] = useState("");
   const turnstileBox = useRef<HTMLDivElement>(null);
   const turnstileId = useRef<string | undefined>(undefined);
   const turnstileStarted = useRef(false);
@@ -87,6 +88,10 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
 
   useEffect(() => {
     restoreEarlyInput(formRef.current);
+    // A choice made before the script loaded still shows the "Other" box.
+    setHeardChoice(
+      formRef.current?.querySelector<HTMLSelectElement>('select[name="heard_about"]')?.value ?? "",
+    );
     setReady(true);
     return () => {
       if (turnstileId.current) window.turnstile?.remove(turnstileId.current);
@@ -101,7 +106,11 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
     const phone = String(formData.get("phone") ?? "").trim();
     const contactMethod = String(formData.get("contact_method") ?? "");
     const sessionType = String(formData.get("session_type") ?? "");
-    const heardAbout = String(formData.get("heard_about") ?? "");
+    const heardOther = String(formData.get("heard_about_other") ?? "").trim();
+    const heardChoiceValue = String(formData.get("heard_about") ?? "");
+    // "Other" carries the visitor's short note, so the Sheet's one column shows the whole answer.
+    const heardAbout =
+      heardChoiceValue === "Other" && heardOther ? `Other: ${heardOther}` : heardChoiceValue;
     setPhoneError(null);
     setEmailError(null);
     setMethodError(null);
@@ -363,7 +372,12 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
         />
       </Field>
       <Field label="How did you hear about me?" optional>
-        <select name="heard_about" defaultValue="" className={INPUT_CLASS}>
+        <select
+          name="heard_about"
+          defaultValue=""
+          onChange={(e) => setHeardChoice(e.currentTarget.value)}
+          className={INPUT_CLASS}
+        >
           <option value="">Choose one</option>
           {HEARD_ABOUT.map((source) => (
             <option key={source} value={source}>
@@ -372,6 +386,17 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
           ))}
         </select>
       </Field>
+      {heardChoice === "Other" && (
+        <Field label="Where did you hear about me?" optional>
+          <input
+            name="heard_about_other"
+            type="text"
+            maxLength={60}
+            placeholder="A podcast, a flyer, a coworker…"
+            className={INPUT_CLASS}
+          />
+        </Field>
+      )}
       {/* Hidden from people. The Sheet script discards anything a bot fills in here. */}
       <input
         name="_gotcha"
