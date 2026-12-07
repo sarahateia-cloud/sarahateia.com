@@ -7295,7 +7295,7 @@ export const ARTICLES: ContentPage[] = [
       "A trauma bond is a strong emotional attachment to someone who hurts you, often formed when harm is mixed with moments of kindness, apology, or relief. It isn’t a diagnosis or a sign of weakness. It’s a very human response to a relationship that keeps swinging between pain and closeness, and it can loosen with time, support, and safety.",
     takeaways: [
       "A trauma bond is a popular term for feeling deeply attached to someone who hurts you. It isn’t a formal diagnosis.",
-      "Researchers first described “traumatic bonding” in abusive relationships with a power imbalance and on-and-off mistreatment.",
+      "Research on “traumatic bonding” in abusive relationships points to mistreatment that comes and goes, often alongside a power imbalance.",
       "The cycle of hurt followed by warmth can make the good moments feel more powerful, which makes leaving or pulling back hard.",
       "Missing someone who hurt you doesn’t mean the hurt wasn’t real.",
       "Safety comes first. Small steps, steady support, and caring for your body can help the bond loosen over time.",
@@ -7305,7 +7305,7 @@ export const ARTICLES: ContentPage[] = [
         heading: "What does trauma bond mean?",
         paragraphs: [
           "A trauma bond describes a tie to another person that forms through a pattern of harm and comfort. The person who causes pain may also be the one who apologizes, comforts, or brings relief afterward. Over time, the relationship can feel both painful and hard to live without.",
-          "The idea comes from research by Donald Dutton and Susan Painter, who used the term “traumatic bonding” for strong emotional ties in abusive relationships. They described two key features: a power imbalance between the two people, and mistreatment that comes and goes rather than happening all the time ([Dutton & Painter, 1993](https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding)).",
+          "The idea comes from research by Donald Dutton and Susan Painter, who used the term “traumatic bonding” for strong emotional ties in abusive relationships. Their theory holds that these ties are formed by abuse that comes and goes rather than happening all the time. In their study of people who had left abusive relationships, that on-and-off pattern and changes in the balance of power were among the strongest predictors of feeling attached after separation ([Dutton & Painter, 1993](https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding)).",
           "Trauma bonding isn’t listed as a mental health condition. It’s best used as a way to understand a confusing experience, not as a label for yourself or anyone else.",
         ],
       },
@@ -7313,7 +7313,7 @@ export const ARTICLES: ContentPage[] = [
         heading: "Why do trauma bonds form?",
         paragraphs: [
           "Trauma bonds form because the relationship swings between hurt and warmth. When kindness shows up after a painful stretch, it can bring a wave of relief that feels like closeness. That relief can make the good moments seem bigger than they are and keep hope alive that things will change.",
-          "A power imbalance adds to it. When one person controls money, housing, social life, or the mood of the home, the other person may feel they need the relationship to stay safe or steady. None of this means the person who is hurt is choosing to be hurt. Cleveland Clinic notes that trauma bonds can form in romantic relationships, families, and other close ties where one person has power over another ([Cleveland Clinic](https://health.clevelandclinic.org/trauma-bonding)).",
+          "A power imbalance adds to it. When one person controls money, housing, social life, or the mood of the home, the other person may feel they need the relationship to stay safe or steady. None of this means the person who is hurt is choosing to be hurt. Cleveland Clinic notes that trauma bonds can happen in any relationship that involves abuse and a power imbalance, including romantic partners, family, friendships, and workplaces ([Cleveland Clinic](https://health.clevelandclinic.org/trauma-bonding)).",
         ],
       },
       {
