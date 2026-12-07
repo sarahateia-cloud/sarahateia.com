@@ -260,6 +260,7 @@ const LINK = {
     label: "What is codependency in a relationship?",
     href: "/resources/what-is-codependency/",
   },
+  traumaBond: { label: "What is a trauma bond?", href: "/resources/what-is-a-trauma-bond/" },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -1335,6 +1336,7 @@ export const TOPICS: ContentPage[] = [
       LINK.attachment,
       LINK.anxiety,
       LINK.crisis,
+      LINK.traumaBond,
     ],
     title: "Narcissistic Abuse Recovery Counseling | Dallas, TX",
     description:
@@ -2989,6 +2991,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.attachment,
       LINK.trauma,
       LINK.narcissisticAbuse,
+      LINK.traumaBond,
     ],
     title: title("Healing After Abuse"),
     description:
@@ -7165,7 +7168,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/what-is-codependency",
     published: "2026-12-03",
-    related: [LINK.peoplePleasing, LINK.attachment, LINK.familyBoundaries, LINK.abuseRecovery],
+    related: [
+      LINK.peoplePleasing,
+      LINK.attachment,
+      LINK.familyBoundaries,
+      LINK.abuseRecovery,
+      LINK.traumaBond,
+    ],
     title: title("What Is Codependency?"),
     description:
       "What codependency means in a relationship: common signs, where it comes from, how it feels in the body, small steps toward balance, and when counseling helps.",
@@ -7270,6 +7279,118 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Do I need to leave the relationship to stop being codependent?",
         a: "Not necessarily. Many people work on the pattern while staying in the relationship. If you feel unsafe, though, your safety comes first. Call 911 in an emergency, or reach the National Domestic Violence Hotline at 1-800-799-7233 or by texting START to 88788.",
+      },
+    ],
+  },
+  {
+    path: "resources/what-is-a-trauma-bond",
+    published: "2026-12-07",
+    related: [LINK.abuseRecovery, LINK.narcissisticAbuse, LINK.codependency, LINK.crisis],
+    title: title("What Is a Trauma Bond?"),
+    description:
+      "What a trauma bond is, why it forms, common signs, how it feels in the body, gentle steps to loosen it, safety resources, and when counseling helps.",
+    eyebrow: "Relationships",
+    heading: "What is a trauma bond?",
+    intro:
+      "A trauma bond is a strong emotional attachment to someone who hurts you, often formed when harm is mixed with moments of kindness, apology, or relief. It isn’t a diagnosis or a sign of weakness. It’s a very human response to a relationship that keeps swinging between pain and closeness, and it can loosen with time, support, and safety.",
+    takeaways: [
+      "A trauma bond is a popular term for feeling deeply attached to someone who hurts you. It isn’t a formal diagnosis.",
+      "Researchers first described “traumatic bonding” in abusive relationships with a power imbalance and on-and-off mistreatment.",
+      "The cycle of hurt followed by warmth can make the good moments feel more powerful, which makes leaving or pulling back hard.",
+      "Missing someone who hurt you doesn’t mean the hurt wasn’t real.",
+      "Safety comes first. Small steps, steady support, and caring for your body can help the bond loosen over time.",
+    ],
+    blocks: [
+      {
+        heading: "What does trauma bond mean?",
+        paragraphs: [
+          "A trauma bond describes a tie to another person that forms through a pattern of harm and comfort. The person who causes pain may also be the one who apologizes, comforts, or brings relief afterward. Over time, the relationship can feel both painful and hard to live without.",
+          "The idea comes from research by Donald Dutton and Susan Painter, who used the term “traumatic bonding” for strong emotional ties in abusive relationships. They described two key features: a power imbalance between the two people, and mistreatment that comes and goes rather than happening all the time ([Dutton & Painter, 1993](https://www.ojp.gov/ncjrs/virtual-library/abstracts/emotional-attachments-abusive-relationships-test-traumatic-bonding)).",
+          "Trauma bonding isn’t listed as a mental health condition. It’s best used as a way to understand a confusing experience, not as a label for yourself or anyone else.",
+        ],
+      },
+      {
+        heading: "Why do trauma bonds form?",
+        paragraphs: [
+          "Trauma bonds form because the relationship swings between hurt and warmth. When kindness shows up after a painful stretch, it can bring a wave of relief that feels like closeness. That relief can make the good moments seem bigger than they are and keep hope alive that things will change.",
+          "A power imbalance adds to it. When one person controls money, housing, social life, or the mood of the home, the other person may feel they need the relationship to stay safe or steady. None of this means the person who is hurt is choosing to be hurt. Cleveland Clinic notes that trauma bonds can form in romantic relationships, families, and other close ties where one person has power over another ([Cleveland Clinic](https://health.clevelandclinic.org/trauma-bonding)).",
+        ],
+      },
+      {
+        heading: "What are the signs of a trauma bond?",
+        paragraphs: [
+          "No checklist can tell you for sure what’s happening in your relationship. Still, people who relate to the term often notice some of these:",
+        ],
+        list: [
+          "Defending or making excuses for someone who hurts you",
+          "Feeling a strong pull to go back, even after deciding to leave",
+          "Holding on to the good times and hoping they’ll return",
+          "Blaming yourself for the other person’s behavior",
+          "Hiding parts of the relationship from friends or family",
+          "Feeling intense relief or closeness after an apology or a calm stretch",
+          "Feeling lost, panicky, or empty when you’re apart",
+        ],
+      },
+      {
+        heading: "Is a trauma bond the same as codependency or attachment style?",
+        paragraphs: [
+          "Not quite. A trauma bond is tied to a relationship that involves harm, often with a power imbalance. Codependency is a broader pattern of over-helping and losing track of your own needs, and it can happen in relationships that aren’t abusive. You can read more in [what is codependency in a relationship](/resources/what-is-codependency/).",
+          "Attachment styles describe how a person generally seeks closeness and handles distance. An anxious pattern may make it harder to step back from any relationship, but a trauma bond is about what is happening in a specific relationship, not a flaw in your attachment. [How attachment styles affect relationships](/resources/attachment-styles-in-relationships/) covers the basics.",
+        ],
+      },
+      {
+        heading: "How does a trauma bond feel in the body?",
+        paragraphs: [
+          "Many people feel a trauma bond physically: a racing heart when a message comes in, a knot in the stomach during tense moments, trouble sleeping, or a rush of calm when things seem okay again. The National Institute of Mental Health notes that ongoing stress can show up as tense muscles, poor sleep, irritability, and trouble focusing ([NIMH](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet)).",
+          "Calming your body can make it easier to think clearly about what you want. Slow, paced breathing has been linked with a calmer nervous system and less anxiety ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). You’ll find simple practices in [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/) and [grounding techniques for anxiety](/resources/grounding-techniques-for-anxiety/).",
+        ],
+      },
+      {
+        heading: "How do you start to break a trauma bond?",
+        paragraphs: [
+          "Loosening a trauma bond is usually gradual, and setbacks are common. If you’re still in the relationship, think about safety before making changes the other person will notice. Small steps people often find helpful:",
+        ],
+        list: [
+          "Write down what actually happens, including the hard parts, so the good moments don’t erase them.",
+          "Reconnect with one safe friend or family member, even with a short text.",
+          "Notice the pull to reach out, and wait a few minutes with a slow breath before acting on it.",
+          "Speak to yourself the way you’d speak to a friend in the same spot.",
+          "Protect basics like sleep, food, movement, and time outside, since stress hits harder when you’re running on empty.",
+          "Make a safety plan with a trained advocate if you feel afraid.",
+        ],
+      },
+      {
+        heading: "What if I don’t feel safe?",
+        paragraphs: [
+          "If you feel afraid of someone, that isn’t a flaw in you, and your safety comes first. In an emergency, call 911. You can reach the National Domestic Violence Hotline 24/7 at 1-800-799-7233 or by texting START to 88788. Advocates there can help you think through a safety plan.",
+          "If you’re thinking about counseling, use a private device and a private space for telehealth, and choose a walk and talk route where you feel safe. [How to heal after an abusive relationship](/resources/healing-after-an-abusive-relationship/) has more on safety and recovery.",
+        ],
+      },
+      {
+        heading: "Can counseling help with a trauma bond?",
+        paragraphs: [
+          "Counseling can give you a steady place to make sense of mixed feelings, notice the patterns that keep you pulled in, and rebuild trust in your own judgment, without anyone telling you what you should have done. Results differ from person to person.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers person-centered, practical talk therapy that pays attention to both thoughts and the body. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a trauma bond a mental illness?",
+        a: "No. A trauma bond isn’t a formal diagnosis. It’s a way to describe a strong attachment that forms in a hurtful relationship. It can show up alongside anxiety, low mood, or trauma reactions, which a qualified health care provider can assess.",
+      },
+      {
+        q: "Can a trauma bond happen with a parent or friend?",
+        a: "Yes. People use the term for many close relationships where one person has power over another, including family members, friends, and partners.",
+      },
+      {
+        q: "Why do I still miss someone who hurt me?",
+        a: "Missing someone who hurt you is common. The good moments were real to you, and the relief that followed hard times can leave a strong pull. Missing them doesn’t mean the hurt wasn’t real or that you should go back.",
+      },
+      {
+        q: "How long does it take to break a trauma bond?",
+        a: "It varies from person to person. For many people, the pull eases gradually with distance, support, and time, and it’s common for it to come and go along the way.",
       },
     ],
   },
