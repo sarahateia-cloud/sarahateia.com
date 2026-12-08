@@ -2401,7 +2401,7 @@ export const ARTICLES: ContentPage[] = [
         heading: "What is the difference between an LPC Associate and an LPC?",
         paragraphs: [
           "The main difference between an LPC Associate and an LPC is that an associate practices under supervision while completing required experience, and an LPC has finished it.",
-          "[LPC vs. LPC Associate vs. psychologist](/resources/lpc-vs-lpc-associate-vs-psychologist/) compares all three titles.",
+          "[LPC vs. LPC Associate vs. psychologist](/resources/lpc-vs-lpc-associate-vs-psychologist/) compares all three titles, and [LPC vs. LCSW](/resources/lpc-vs-lcsw/) explains how counselors and clinical social workers differ.",
         ],
       },
       {
@@ -3218,6 +3218,7 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/therapy-cost-without-insurance",
     published: "2026-11-19",
+    updated: "2026-12-08",
     related: [
       LINK.affordable,
       LINK.slidingScale,
@@ -3381,6 +3382,10 @@ export const ARTICLES: ContentPage[] = [
       },
     ],
     faqs: [
+      {
+        q: "What is self-pay therapy?",
+        a: "Self-pay therapy means you pay your therapist directly instead of using insurance. Your insurance company isn’t billed, so it doesn’t need a diagnosis for you to begin.",
+      },
       {
         q: "How do I get therapy without insurance?",
         a: "To get therapy without insurance, decide what you can afford each month, then ask counselors directly about their fee, sliding scale, and packages. Check your HSA, FSA, or employer EAP, and ask for a Good Faith Estimate before you start.",
@@ -3732,6 +3737,7 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/can-a-therapist-diagnose-adhd",
     published: "2026-11-19",
+    updated: "2026-12-08",
     related: [LINK.adhdTherapy, LINK.adhd, LINK.youngAdult, LINK.screening],
     title: title("Can a Therapist Diagnose ADHD?"),
     description:
@@ -3865,6 +3871,10 @@ export const ARTICLES: ContentPage[] = [
       },
     ],
     faqs: [
+      {
+        q: "Can a counselor diagnose ADHD?",
+        a: "Some licensed counselors can, depending on their training and how they practice, because Texas law includes assessing and evaluating mental and behavioral disorders in professional counseling. Many counselors don’t offer formal ADHD evaluations, so ask each one directly. I don’t provide ADHD evaluations.",
+      },
       {
         q: "Do I need an ADHD diagnosis to start therapy?",
         a: "No, you don’t need an ADHD diagnosis to start therapy. You can start while you wait for an evaluation, or without one.",
@@ -4299,9 +4309,10 @@ export const ARTICLES: ContentPage[] = [
     path: "resources/adhd-signs-in-women",
     published: "2026-11-20",
     related: [LINK.adhdTherapy, LINK.adhdDiagnose, LINK.adhdAnxiety, LINK.screening, LINK.rsd],
-    title: title("ADHD Signs in Women"),
+    updated: "2026-12-08",
+    title: title("Signs of ADHD in Women"),
     description:
-      "Common signs of ADHD in adult women, why it’s often missed or found later, and what to do next, from free screening to evaluation and support.",
+      "Signs of ADHD in women and adult females, including inattentive ADHD, why it’s often missed, and what to do next, from free screening to evaluation.",
     eyebrow: "ADHD",
     heading: "What are the signs of ADHD in women?",
     intro:
@@ -4328,6 +4339,14 @@ export const ARTICLES: ContentPage[] = [
           "Putting tasks off until the pressure of a deadline finally gets you moving",
           "Strong feelings that come on fast, followed by harsh self-criticism",
           "Feeling drained from working so hard to look organized",
+        ],
+      },
+      {
+        heading: "What does inattentive ADHD look like in women?",
+        paragraphs: [
+          "Inattentive ADHD in women often looks like trouble paying attention, staying on task, or staying organized, without much outward hyperactivity.",
+          "ADHD can be diagnosed as one of three types: inattentive, hyperactive-impulsive, or combined ([NIMH](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)). The inattentive type is what many people once called ADD ([CHADD](https://chadd.org/adhd-weekly/qa-add-vs-adhd-whats-the-difference/)).",
+          "Because these signs are quieter than hyperactivity, they can be easy for others to overlook, which is part of why ADHD in women and girls is often recognized later ([Young et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7422602/)).",
         ],
       },
       {
@@ -4376,7 +4395,7 @@ export const ARTICLES: ContentPage[] = [
         paragraphs: [
           "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers [adult ADHD counseling](/adhd-therapy/) for women who have ADHD or suspect it, through walk and talk sessions in Dallas–Fort Worth or online anywhere in Texas.",
           "I don’t diagnose ADHD or prescribe medication.",
-          "Not sure who can evaluate you? Read [can a therapist diagnose ADHD?](/resources/can-a-therapist-diagnose-adhd/) For ideas you can try today, see [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/).",
+          "Not sure who can evaluate you? Read [can a therapist diagnose ADHD?](/resources/can-a-therapist-diagnose-adhd/) For ideas you can try today, see [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/). If years of keeping up have left you worn out, read [what is ADHD burnout?](/resources/adhd-burnout/)",
         ],
       },
     ],
@@ -4396,6 +4415,10 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Is there a free ADHD test for women?",
         a: "Free ADHD screeners for adults, like the ASRS v1.1, work for women and men alike, but they can’t diagnose ADHD. You’ll find it on the [screening tools page](/screening-tools/), and you can bring your results to a qualified professional.",
+      },
+      {
+        q: "Is ADD the same as ADHD?",
+        a: "Yes. ADD is an older name. Today it falls under ADHD, and what used to be called ADD is usually described as the predominantly inattentive presentation of ADHD ([CHADD](https://chadd.org/adhd-weekly/qa-add-vs-adhd-whats-the-difference/)).",
       },
     ],
   },
@@ -5017,7 +5040,7 @@ export const ARTICLES: ContentPage[] = [
         heading: "What is an LPC?",
         paragraphs: [
           "A Licensed Professional Counselor (LPC) in Texas is a counselor who has finished the required supervised experience and upgraded from the associate license ([BHEC](https://bhec.texas.gov/texas-state-board-of-examiners-of-professional-counselors/applying-for-an-lpc-license/upgrade-to-full-lpc/)).",
-          "Like an LPC Associate, an LPC holds a graduate degree in counseling and provides talk therapy.",
+          "Like an LPC Associate, an LPC holds a graduate degree in counseling and provides talk therapy. To see how an LPC compares with a clinical social worker, read [LPC vs. LCSW](/resources/lpc-vs-lcsw/).",
         ],
       },
       {
@@ -5302,6 +5325,7 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/lpc-vs-lcsw",
     published: "2026-11-21",
+    updated: "2026-12-08",
     related: [LINK.lpcVs, LINK.associate, LINK.choose, LINK.glossary],
     title: "LPC vs. LCSW: What’s the Difference in Texas?",
     description:
@@ -5317,6 +5341,20 @@ export const ARTICLES: ContentPage[] = [
       "Neither LPCs nor LCSWs prescribe medication. Fit with your therapist usually matters more than the letters.",
     ],
     blocks: [
+      {
+        heading: "LPC vs. LCSW at a glance",
+        paragraphs: [
+          "Here’s a quick side-by-side of the two Texas licenses. Each point is explained, with sources, below.",
+        ],
+        list: [
+          "Full name: Licensed Professional Counselor (LPC) vs. Licensed Clinical Social Worker (LCSW)",
+          "Graduate degree: counseling for an LPC vs. social work for an LCSW",
+          "Earlier license stage: LPC Associate vs. LMSW (Licensed Master Social Worker)",
+          "Supervised experience in Texas: at least 3,000 hours over at least 18 months for an LPC vs. 3,000 hours over at least 24 months for an LCSW",
+          "Licensing agency: both are overseen by the Texas Behavioral Health Executive Council",
+          "Talk therapy: both provide it. Prescribing medication: neither does",
+        ],
+      },
       {
         heading: "What does LPC stand for?",
         paragraphs: [
@@ -5374,6 +5412,10 @@ export const ARTICLES: ContentPage[] = [
       },
     ],
     faqs: [
+      {
+        q: "What are LPCs?",
+        a: "LPCs are Licensed Professional Counselors: mental health counselors with a graduate degree in counseling who have finished the supervised experience their state requires and provide talk therapy.",
+      },
       {
         q: "Can LPCs and LCSWs prescribe medication?",
         a: "No. In Texas, medication is prescribed by psychiatrists, other physicians, and some nurse practitioners and physician assistants, not by counselors or social workers.",
