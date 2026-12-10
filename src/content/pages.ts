@@ -2148,9 +2148,9 @@ export const CITY_PAGES: ContentPage[] = [
     path: "counseling-farmers-branch-tx",
     city: "Farmers Branch",
     related: [LINK.holisticCounseling, LINK.depression, LINK.arabic, LINK.telehealth],
-    title: title("Farmers Branch, TX Counseling"),
+    title: title("Sliding Scale Counseling in Farmers Branch, TX"),
     description:
-      "Counseling for Farmers Branch, TX: online sessions from home or walk and talk outdoors in nearby Irving. English or Arabic. Self-pay, free 15-minute call.",
+      "Sliding scale counseling for Farmers Branch, TX: online sessions from home or walk and talk in nearby Irving, for anxiety, depression and stress. Free 15-min call.",
     eyebrow: "Farmers Branch, TX",
     heading: "Counseling in Farmers Branch, TX.",
     intro:
@@ -2170,6 +2170,13 @@ export const CITY_PAGES: ContentPage[] = [
           "Online counseling suits Farmers Branch residents who want the easiest fit around work and family, while walk and talk sessions suit people who want movement and fresh air in the hour.",
           "Online sessions mean no drive and no parking, just a private space and a connection. Walk and talk sessions take place outdoors in Irving, a short trip away.",
           "You don’t have to pick one forever. You can switch between them as your weeks, the weather, and your energy change. [Is outdoor counseling right for you?](/resources/is-outdoor-counseling-right-for-you/) can help you decide.",
+        ],
+      },
+      {
+        heading: "Can I do online counseling from Farmers Branch?",
+        paragraphs: [
+          "Yes, online counseling (also called teletherapy or telehealth) is available to anyone in Farmers Branch, by secure video from home, work, or a parked car.",
+          "Online sessions are the same talk therapy as in-person sessions, just without the drive. All you need is a private space and a steady connection. [Telehealth counseling in Texas](/telehealth-counseling-texas/) explains how it works.",
         ],
       },
       {
@@ -2203,16 +2210,17 @@ export const CITY_PAGES: ContentPage[] = [
         ],
         list: [
           "[Worry and anxiety](/anxiety-therapy-dallas/)",
-          "[Depression and low energy](/depression-counseling-dallas/)",
+          "[Depression and low energy](/depression-counseling-dallas/), including [seasonal depression](/resources/seasonal-depression/)",
+          "[Stress and stress management](/resources/stress-management/)",
           "[Burnout and stress, with a mind-body approach](/holistic-counseling/)",
           "[Young adults finding their footing](/young-adult-counseling/)",
         ],
       },
       {
-        heading: "How much does counseling cost in Farmers Branch?",
+        heading: "Is there sliding scale counseling in Farmers Branch?",
         paragraphs: [
-          "Counseling sessions are $100 each, and reduced rates based on household income are available if that’s a stretch.",
-          "Ask about reduced rates on your free 15-minute call. You don’t have to explain your circumstances.",
+          "Yes. Counseling sessions are $100 each, and a sliding scale, with reduced rates based on household income, is available if that’s a stretch.",
+          "Ask about the sliding scale on your free 15-minute call. You don’t have to explain your circumstances. [What is sliding scale therapy?](/resources/what-is-sliding-scale-therapy/) explains how it usually works.",
           "Paying privately means no insurance paperwork and no diagnosis sent to an insurer. The first step is just a short phone call, with no commitment. For more, see [affordable therapy in Dallas](/affordable-therapy-dallas/).",
         ],
       },
@@ -2229,6 +2237,10 @@ export const CITY_PAGES: ContentPage[] = [
       {
         q: "Do you take insurance?",
         a: "No, I don’t take insurance. I’m self-pay, with a sliding scale and session packages available.",
+      },
+      {
+        q: "Is online counseling in Farmers Branch as helpful as in person?",
+        a: "For many people, yes. A meta-analysis found that the difference in results between video therapy and in-person therapy was negligible ([Fernandez et al., 2021](https://doi.org/10.1002/cpp.2594)), though fit and comfort still matter. You can try online sessions and switch to walk and talk sessions if you prefer.",
       },
       {
         q: "Do I have to commit to a set number of sessions?",
@@ -2348,9 +2360,10 @@ export const ARTICLES: ContentPage[] = [
       LINK.lpcVsLcsw,
       LINK.aboutSarah,
     ],
-    title: title("What Is an LPC Associate?"),
+    updated: "2026-12-10",
+    title: title("What Is an LPC Associate (LPC-A)?"),
     description:
-      "A plain-language explanation of what an LPC Associate is in Texas, what supervision means, and how to verify a counselor’s license.",
+      "LPC-A meaning in Texas: what an LPC Associate is, how supervision by an LPC-S works, the license requirements, and how to verify a counselor’s license.",
     eyebrow: "Understanding counseling",
     heading: "What is an LPC Associate in Texas?",
     intro:
@@ -2363,9 +2376,9 @@ export const ARTICLES: ContentPage[] = [
     ],
     blocks: [
       {
-        heading: "What does LPC Associate mean?",
+        heading: "What does LPC Associate (LPC-A) mean?",
         paragraphs: [
-          "LPC Associate stands for Licensed Professional Counselor Associate, a Texas license for counselors who have a graduate degree in counseling and practice under an approved supervisor.",
+          "LPC Associate stands for Licensed Professional Counselor Associate, often shortened to LPC-A. It’s a Texas license for counselors who have a graduate degree in counseling and practice under an approved supervisor.",
           "It’s a state-issued license, not a student role.",
         ],
       },
@@ -2430,6 +2443,18 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Is an LPC Associate still a student?",
         a: "No. An LPC Associate has finished a graduate degree in counseling and holds a Texas license.",
+      },
+      {
+        q: "What does LPC-A stand for?",
+        a: "LPC-A stands for Licensed Professional Counselor Associate. It’s the same license as LPC Associate, written in short form.",
+      },
+      {
+        q: "What does LPC-S mean?",
+        a: "LPC-S stands for Licensed Professional Counselor–Supervisor. It’s a fully licensed counselor whom the Texas board has approved to supervise LPC Associates.",
+      },
+      {
+        q: "Who can supervise an LPC Associate in Texas?",
+        a: "An LPC Associate in Texas must be supervised by a board-approved LPC Supervisor (LPC-S), named in a supervisory agreement filed with the state board ([BHEC](https://bhec.texas.gov/texas-state-board-of-examiners-of-professional-counselors/applying-for-an-lpc-license/lpc-associate/)).",
       },
       {
         q: "Can an LPC Associate see clients online?",
@@ -3917,9 +3942,10 @@ export const ARTICLES: ContentPage[] = [
       LINK.muslimFaith,
       LINK.selfReflection,
     ],
-    title: title("What Is Holistic Therapy?"),
+    updated: "2026-12-10",
+    title: title("What Is Holistic Therapy? Types & Examples"),
     description:
-      "What holistic therapy means, how it works in talk therapy, what research supports, and how to find a holistic therapist you can trust.",
+      "What holistic therapy means, types and examples, how it differs from traditional therapy, what research supports, and how to find a holistic therapist.",
     eyebrow: "Holistic therapy",
     heading: "What is holistic therapy?",
     intro:
@@ -3954,6 +3980,29 @@ export const ARTICLES: ContentPage[] = [
           "Mindfulness and attention to the present moment",
           "Time outdoors, including walk and talk sessions",
           "Values, meaning, culture, and faith, if they matter to you",
+        ],
+      },
+      {
+        heading: "What are the types of holistic therapy?",
+        paragraphs: [
+          "“Holistic therapy” covers many different practices. Some happen inside counseling, and some are separate services that people use alongside it. Common types and examples include:",
+        ],
+        list: [
+          "Mind-body talk therapy: counseling that includes noticing body sensations, breath, and stress responses",
+          "Mindfulness-based approaches, such as mindfulness-based stress reduction (MBSR) and mindfulness-based cognitive therapy (MBCT)",
+          "Breathing and grounding skills, like [box breathing](/resources/box-breathing/) and the [5-4-3-2-1 technique](/resources/grounding-techniques-for-anxiety/)",
+          "Movement and nature-based approaches, such as [walk and talk therapy](/resources/what-is-walk-and-talk-therapy/)",
+          "Expressive approaches, like journaling, art, or music, used to explore feelings",
+          "Values- and meaning-focused work, including culture and faith when they matter to you",
+          "Services outside counseling, such as yoga, massage, or acupuncture, which are offered by other professionals and vary widely in evidence",
+        ],
+      },
+      {
+        heading: "How is holistic therapy different from traditional therapy?",
+        paragraphs: [
+          "Holistic therapy uses the same talk therapy as traditional counseling but widens the focus to include the body, daily habits, and meaning, not only thoughts and feelings.",
+          "Traditional talk therapy often centers on conversation about thoughts, emotions, and relationships. A holistic approach keeps that conversation and adds questions like how you’re sleeping, where stress shows up in your body, and what helps you feel grounded.",
+          "Holistic doesn’t mean better or more natural. It’s a difference in what gets attention during the hour. Many counselors, including those who use [person-centered therapy](/resources/what-is-person-centered-therapy/), work this way without using the word holistic at all.",
         ],
       },
       {
@@ -4051,6 +4100,14 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Is holistic therapy evidence-based?",
         a: "Holistic therapy isn’t a single tested method, but holistic counseling draws on approaches with research behind them, like paced breathing, physical activity, and time outdoors. Ask any counselor which approaches they use and why.",
+      },
+      {
+        q: "What is holistic psychotherapy?",
+        a: "Holistic psychotherapy is talk therapy that looks at the whole person, including the body, sleep, stress, relationships, and meaning, alongside thoughts and feelings. It’s practiced by licensed therapists and counselors, and it isn’t a separate license or a single method.",
+      },
+      {
+        q: "Why is a holistic approach important in counseling?",
+        a: "A holistic approach matters because stress and mood affect sleep, the body, and relationships, and those in turn affect mood. Looking at the whole picture can help you find practical places to start, like sleep or movement, alongside talking.",
       },
       {
         q: "What is a holistic therapist?",
@@ -5206,6 +5263,10 @@ export const ARTICLES: ContentPage[] = [
     ],
     faqs: [
       {
+        q: "What are the 5 grounding techniques?",
+        a: "“The 5 grounding techniques” usually means the 5-4-3-2-1 method: name 5 things you see, 4 you can feel, 3 you hear, 2 you smell, and 1 you taste. Other common grounding techniques are pressing your feet into the floor, holding something cold, describing an object in detail, and slow breathing.",
+      },
+      {
         q: "How long does grounding take to work?",
         a: "It varies. Many people notice a small shift within a few minutes, and practicing when you’re calm makes it easier to use when you’re anxious.",
       },
@@ -5538,10 +5599,11 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/what-is-person-centered-therapy",
     published: "2026-11-21",
+    updated: "2026-12-10",
     related: [LINK.holisticCounseling, LINK.holistic, LINK.firstSession, LINK.aboutSarah],
-    title: title("Person-Centered Therapy Guide"),
+    title: title("Person-Centered Therapy: Techniques & Goals"),
     description:
-      "Person-centered therapy explained: where it comes from, what sessions feel like, what research says, and who it may suit. Plain language, no jargon.",
+      "Person-centered (client-centered) therapy explained: Carl Rogers’ core conditions, techniques, goals, how it differs from CBT, and what research says.",
     eyebrow: "Counseling approaches",
     heading: "What is person-centered therapy?",
     intro:
@@ -5570,6 +5632,35 @@ export const ARTICLES: ContentPage[] = [
         ],
       },
       {
+        heading: "What techniques does a person-centered therapist use?",
+        paragraphs: [
+          "Person-centered therapy relies on ways of listening rather than set exercises. The therapist’s main tools are:",
+        ],
+        list: [
+          "Active listening: giving you full attention without planning the next move",
+          "Reflecting feelings: putting into words the feeling behind what you said, so you can check whether it fits",
+          "Paraphrasing and summarizing: saying back the main points in fresh words so you hear your own thinking more clearly",
+          "Open questions: asking “what is that like for you?” instead of leading you toward an answer",
+          "Following your lead: letting you choose the topic and the pace, without steering you toward the therapist’s agenda",
+          "Being genuine: responding honestly as a person, not hiding behind a professional role",
+        ],
+      },
+      {
+        heading: "What are the goals of person-centered therapy?",
+        paragraphs: [
+          "The goal of person-centered therapy is for you to understand and accept yourself more fully, so you can trust your own judgment and make choices that fit your values.",
+          "Rogers described people who come to therapy as often caught in a gap between how they see themselves and what they actually feel and experience, which can leave them anxious or stuck ([Rogers, 1957](https://doi.org/10.1037/h0045357)). Being understood without judgment helps narrow that gap.",
+          "In practice, people often work toward goals like feeling less self-critical, noticing and naming feelings, making decisions with less second-guessing, and relating to others more openly. You set the specific goals, and they can change as you go.",
+        ],
+      },
+      {
+        heading: "What does accurate empathic understanding mean?",
+        paragraphs: [
+          "Accurate empathic understanding means the therapist grasps your experience the way you feel it, and checks that understanding with you rather than assuming.",
+          "When a therapist reflects something back accurately, it helps you hear yourself, notice feelings you hadn’t named yet, and feel less alone with them. When they get it wrong, you can correct them, and that correction is useful too.",
+        ],
+      },
+      {
         heading: "What happens in a person-centered therapy session?",
         paragraphs: [
           "A session usually feels like a calm, focused conversation where you choose what matters most that day.",
@@ -5581,6 +5672,14 @@ export const ARTICLES: ContentPage[] = [
         paragraphs: [
           "Research supports the main ingredient of the approach: a meta-analysis of 82 studies with more than 6,000 clients found that therapist empathy was linked with better client outcomes, a moderate and consistent effect ([Elliott et al., 2018](https://doi.org/10.1037/pst0000175)).",
           "Reviews of humanistic and person-centered therapies have found them helpful for many people, with results broadly similar to other established talk therapies for concerns like depression and relationship difficulties ([Elliott et al., 2021](https://strathprints.strath.ac.uk/74362/)). Like any therapy, it doesn’t work the same way for everyone, and fit with your counselor matters.",
+        ],
+      },
+      {
+        heading: "How is person-centered therapy different from CBT?",
+        paragraphs: [
+          "Person-centered therapy is non-directive, so you lead, while cognitive behavioral therapy (CBT) is structured, with the therapist guiding sessions toward specific skills.",
+          "In CBT, sessions often follow an agenda, focus on changing particular thoughts and behaviors, and include practice between sessions. In person-centered therapy, there’s no set agenda or homework, and the relationship itself is the main source of change.",
+          "Neither is better for everyone. Many counselors blend person-centered listening with more structured tools when a client asks for them. [How to choose a therapist in Dallas](/resources/how-to-choose-a-therapist-dallas/) has questions you can ask about a counselor’s approach.",
         ],
       },
       {
@@ -5612,6 +5711,14 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Is person-centered therapy the same as client-centered therapy?",
         a: "Yes. Carl Rogers first called it client-centered therapy, and the name person-centered became more common later. Both describe the same approach.",
+      },
+      {
+        q: "In person-centered therapy, what does the therapist do?",
+        a: "In person-centered therapy, the therapist listens closely, reflects back what they hear, accepts you without judgment, and is genuine with you. They follow your lead instead of directing the session or diagnosing and fixing problems for you.",
+      },
+      {
+        q: "Is person-centered therapy evidence-based?",
+        a: "Yes, there is research behind it. Reviews have found humanistic and person-centered therapies helpful for many people, with results broadly similar to other established talk therapies, and therapist empathy is consistently linked with better outcomes ([Elliott et al., 2018](https://doi.org/10.1037/pst0000175)).",
       },
       {
         q: "Does a person-centered therapist give advice?",

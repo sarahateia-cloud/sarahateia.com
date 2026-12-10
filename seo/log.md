@@ -63,3 +63,19 @@ again for 28 days.
   arabic-speaking-therapist-online. Sources: NIMH (SAD, GAD, social anxiety, men), NHS worry time,
   APA 2023 holiday survey, CMS No Surprises Act. Each gets 2–4 links in from existing pages.
 - The Arabic guide has a one-sentence Arabic intro that Sarah should check.
+
+## 2026-12-10: Search Console tune-up (pages already showing up)
+
+- Search Console, last 28 days (to Dec 7): 46 clicks, 3.78K impressions, 594 queries, average
+  position 32. Almost all clicks are name searches. Snapshot: `seo/data/gsc-2026-12-07.md`.
+- Farmers Branch page shows at positions 5–15 for "sliding scale / affordable / online / depression
+  counseling farmer's branch" (~400 impressions, 0 clicks). Title and description now lead with
+  sliding scale; new sections on online counseling and the sliding scale; stress and seasonal
+  depression linked.
+- Holistic therapy guide (~700 impressions across "holistic therapy" variants, #40–55): added types
+  and examples, holistic vs. traditional therapy, and 2 FAQs; title adds "Types & Examples".
+- Person-centered guide (#60–78): added techniques, goals, accurate empathic understanding, vs. CBT,
+  and 2 FAQs; title "Person-Centered Therapy: Techniques & Goals" (kept different from the H1).
+- LPC Associate guide (LPC-A variants at #7–13): title and description now say LPC-A; FAQs on
+  LPC-A, LPC-S and who can supervise an associate.
+- Grounding guide: FAQ "What are the 5 grounding techniques?" (#91 for that query).
