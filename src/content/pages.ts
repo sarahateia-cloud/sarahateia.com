@@ -261,6 +261,10 @@ const LINK = {
     href: "/resources/what-is-codependency/",
   },
   traumaBond: { label: "What is a trauma bond?", href: "/resources/what-is-a-trauma-bond/" },
+  anxiousAttachment: {
+    label: "What is anxious attachment, and can it change?",
+    href: "/resources/what-is-anxious-attachment/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -2898,6 +2902,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.bpd,
       LINK.narcissisticAbuse,
       LINK.codependency,
+      LINK.anxiousAttachment,
     ],
     title: title("Attachment Styles Explained"),
     description:
@@ -6739,7 +6744,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/how-to-stop-overthinking",
     published: "2026-11-27",
-    related: [LINK.anxiety, LINK.highFunctioning, LINK.grounding, LINK.anxietyOrStress],
+    related: [
+      LINK.anxiety,
+      LINK.highFunctioning,
+      LINK.grounding,
+      LINK.anxietyOrStress,
+      LINK.anxiousAttachment,
+    ],
     title: title("How to Stop Overthinking"),
     description:
       "Why overthinking happens, how to tell problems you can solve from worries you can’t, the NHS “worry time” method, and when to talk to someone.",
@@ -7203,6 +7214,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.attachment,
       LINK.regulation,
       LINK.codependency,
+      LINK.anxiousAttachment,
     ],
     title: title("How to Stop People-Pleasing"),
     description:
@@ -7540,6 +7552,133 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "How long does it take to break a trauma bond?",
         a: "It varies from person to person. For many people, the pull eases gradually with distance, support, and time, and it’s common for it to come and go along the way.",
+      },
+    ],
+  },
+  {
+    path: "resources/what-is-anxious-attachment",
+    published: "2026-12-10",
+    related: [LINK.attachment, LINK.overthinking, LINK.peoplePleasing, LINK.anxiety],
+    title: title("What Is Anxious Attachment?"),
+    description:
+      "What anxious attachment means, common signs and triggers, how it feels in the body, small steps toward feeling more secure, and when counseling helps.",
+    eyebrow: "Relationships",
+    heading: "What is anxious attachment, and can it change?",
+    intro:
+      "Anxious attachment is a pattern of wanting closeness while worrying that the people you care about will pull away or leave. It can change. It isn’t a diagnosis or a fixed trait, and many people feel more secure over time through steady relationships, self-awareness, and practice.",
+    takeaways: [
+      "Anxious attachment is a relationship pattern, not a diagnosis or a character flaw.",
+      "Common signs include needing a lot of reassurance, fearing rejection, and putting a partner’s needs ahead of your own.",
+      "Silence, distance, and mixed signals are common triggers, and many people feel them in the body first.",
+      "Research suggests attachment is fairly stable but not set in stone. On average, attachment anxiety eases from middle age on.",
+      "Settling your body, asking plainly for what you need, and spending time with steady people are good places to start.",
+    ],
+    blocks: [
+      {
+        heading: "What does anxious attachment mean?",
+        paragraphs: [
+          "Anxious attachment describes how some people relate to closeness. You may care deeply and love being close, and still find it hard to trust that the closeness will last. When someone seems distant, your mind may jump to what you did wrong or whether they’re leaving.",
+          "It’s one of four commonly described attachment styles, along with secure, avoidant, and disorganized. You can read about all four in [how attachment styles affect relationships](/resources/attachment-styles-in-relationships/). Most people don’t fit neatly into one, and you may feel secure with a close friend and anxious with a partner.",
+        ],
+      },
+      {
+        heading: "What are the signs of anxious attachment in adults?",
+        paragraphs: [
+          "Signs of anxious attachment often center on worry about being left or not mattering. Cleveland Clinic lists many of these ([Cleveland Clinic](https://health.clevelandclinic.org/anxious-attachment-style)). Relating to a few of them doesn’t mean something is wrong with you:",
+        ],
+        list: [
+          "Needing frequent reassurance that things are okay",
+          "Fearing rejection or being left",
+          "Focusing on a partner’s needs and losing track of your own",
+          "Questioning your own worth when someone pulls back",
+          "Feeling jealous or finding it hard to trust",
+          "Having a hard time setting boundaries or saying what you feel",
+        ],
+      },
+      {
+        heading: "What causes anxious attachment?",
+        paragraphs: [
+          "Anxious attachment is thought to form when care in childhood was inconsistent or hard to predict. A child who can’t tell when comfort is coming may learn to watch closely and reach harder for it.",
+          "Childhood isn’t the whole story. Cleveland Clinic notes that later experiences, such as being ghosted, hurt from past relationships, or trauma, can play a part too. This isn’t about blaming your parents or yourself. It’s about understanding where a pattern may have started.",
+        ],
+      },
+      {
+        heading: "What triggers anxious attachment?",
+        paragraphs: [
+          "Anxious attachment is often triggered by anything that feels like distance or uncertainty. The moment may look small from the outside and still feel big on the inside. Common triggers include:",
+        ],
+        list: [
+          "A text that goes unanswered, or a reply that sounds shorter than usual",
+          "A partner asking for space or time alone",
+          "Plans that change at the last minute",
+          "Mixed signals, or not knowing where a relationship stands",
+          "An argument that ends without any repair",
+        ],
+      },
+      {
+        heading: "How does anxious attachment feel in the body?",
+        paragraphs: [
+          "Many people notice it in the body before they have words for it: a tight chest, a knot in the stomach, restless energy, or trouble falling asleep while waiting for a reply. The urge to call, text again, or check their phone can feel urgent because the body is reading distance as danger.",
+          "Settling your body first can give you more room to choose what to do next. A research review linked slow breathing with feeling more relaxed and less anxious ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). [Box breathing](/resources/box-breathing/) and these [grounding techniques for anxiety](/resources/grounding-techniques-for-anxiety/) are simple ones to try.",
+        ],
+      },
+      {
+        heading: "Can anxious attachment change?",
+        paragraphs: [
+          "Yes, it can. One study followed 628 people in the United States across several decades. Attachment anxiety tended to be higher in the teen and young adult years and lower in middle and older age, and people in a close relationship tended to score lower ([British Psychological Society](https://www.bps.org.uk/research-digest/first-study-investigate-how-attachment-style-changes-through-multiple-decades-life)). Those are averages, so they can’t predict any one person’s path.",
+          "Therapy may play a part as well. A systematic review found that attachment anxiety tended to go down, and security tended to go up, after psychological therapy. The authors said more controlled trials are needed to confirm it ([Taylor et al., 2015](https://doi.org/10.1080/10503307.2014.886791)).",
+        ],
+      },
+      {
+        heading: "How do you start to feel more secure?",
+        paragraphs: [
+          "Feeling more secure usually comes from small things done many times, not one big breakthrough. You don’t have to stop needing people. Wanting reassurance is human, and the goal is to ask for it in ways that work for you and the relationship. A few places to start:",
+        ],
+        list: [
+          "Pause before you send the second text. Put both feet on the floor, take a few slow breaths, then decide.",
+          "Separate the facts from the story. “They haven’t replied in two hours” is a fact. “They’re done with me” is a guess.",
+          "Ask plainly, starting with “I”: “I feel uneasy when we don’t talk all day. Could we check in at night?”",
+          "Keep your own life full, with friends, interests, movement, sleep, and time outside.",
+          "Notice who is steady with you, and give those relationships more of your time.",
+          "Write down what set you off and what helped, so the pattern gets easier to spot.",
+        ],
+      },
+      {
+        heading: "What if the relationship itself isn’t steady or safe?",
+        paragraphs: [
+          "Sometimes the worry is telling you something true. If someone is often dishonest, disappears without explanation, or uses your fear of being left to control you, the problem may not be your attachment style.",
+          "If you feel afraid of someone, your safety comes first. In an emergency, call 911. The National Domestic Violence Hotline is open 24/7 at 1-800-799-7233, or text START to 88788. If someone might check your phone or computer, use a device they can’t get to. This guide on [healing after an abusive relationship](/resources/healing-after-an-abusive-relationship/) has more on safety and recovery.",
+        ],
+      },
+      {
+        heading: "Can counseling help with anxious attachment?",
+        paragraphs: [
+          "Counseling can give you a steady place to notice your patterns, understand what sets them off, and practice asking for what you need. It may be worth reaching out if worry about a relationship is affecting your sleep, your work, or how you see yourself. Results differ from person to person.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers person-centered, practical talk therapy that pays attention to both thoughts and the body. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth](/telehealth-counseling-texas/) if you’re in Texas at the time of the session, in English or Arabic. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is anxious attachment a mental illness?",
+        a: "No. Anxious attachment is a way to describe a relationship pattern, not a diagnosis. If worry is constant or getting in the way of daily life, a qualified health care provider can help you sort out what’s going on.",
+      },
+      {
+        q: "Is anxious attachment the same as anxiety?",
+        a: "No. Anxious attachment shows up mostly in close relationships, while anxiety can touch many parts of life, like work, health, or money. Some people relate to both.",
+      },
+      {
+        q: "Why do anxious and avoidant people end up together?",
+        a: "There isn’t one clear answer. When they do pair up, a loop can form: one person reaches for closeness, the other steps back to settle, and each reaction feeds the other. Naming the loop together, without blame, is often a helpful first step.",
+      },
+      {
+        q: "How do I stop needing constant reassurance?",
+        a: "Start by noticing the urge and settling your body before you act on it. Then ask for one clear thing, like a nightly check-in, instead of asking many times. Needing some reassurance is normal, and the aim is balance, not needing nothing.",
+      },
+      {
+        q: "Can I have a healthy relationship with anxious attachment?",
+        a: "Yes, many people do. Honest talks, steady follow-through from both people, and time for your own friends and interests can all support a healthy relationship.",
       },
     ],
   },
