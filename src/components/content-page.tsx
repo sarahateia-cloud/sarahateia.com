@@ -110,7 +110,16 @@ export function ContentPageView({
                 <Inline text={paragraph} />
               </p>
             ))}
-            {block.list && (
+            {block.list && block.ordered && (
+              <ol className="mt-4 list-decimal space-y-2 pl-5 text-base leading-relaxed text-muted-foreground marker:text-taupe">
+                {block.list.map((item) => (
+                  <li key={item}>
+                    <Inline text={item} />
+                  </li>
+                ))}
+              </ol>
+            )}
+            {block.list && !block.ordered && (
               <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-muted-foreground marker:text-taupe">
                 {block.list.map((item) => (
                   <li key={item}>
@@ -137,6 +146,22 @@ export function ContentPageView({
             </div>
           </section>
         )}
+
+        {page.faqGroups?.map((group) => (
+          <section key={group.heading} className="mt-12">
+            <h2 className="font-serif text-2xl text-foreground sm:text-3xl">{group.heading}</h2>
+            <div className="ds-card mt-6 divide-y divide-border">
+              {group.faqs.map((faq) => (
+                <div key={faq.q} className="px-6 py-5 sm:px-8">
+                  <h3 className="font-serif text-xl text-foreground">{faq.q}</h3>
+                  <p className="mt-2 text-base leading-relaxed text-muted-foreground">
+                    <Inline text={faq.a} />
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        ))}
 
         {page.sources && (
           <section aria-labelledby="sources" className="mt-14">

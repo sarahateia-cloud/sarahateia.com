@@ -753,6 +753,11 @@ function Index() {
                 </details>
               ))}
             </div>
+            <p className="mt-6 text-center text-sm text-muted-foreground">
+              <a href="/faq/" className="underline underline-offset-4 hover:text-foreground">
+                See all questions about fees, sessions and privacy
+              </a>
+            </p>
           </div>
         </section>
 

@@ -70,7 +70,11 @@ function NewClients() {
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
           Here’s what to expect, and every form you’ll be asked to sign, so you can read them at
-          your own pace beforehand.
+          your own pace beforehand. Questions about fees, sessions or privacy? See the{" "}
+          <a href="/faq/" className="underline underline-offset-4 hover:text-foreground">
+            full FAQ
+          </a>
+          .
         </p>
 
         <SessionBooking className="mt-10" />
