@@ -317,6 +317,10 @@ function About() {
           <a href="/referral-partners/" className={A}>
             how to refer a patient
           </a>
+          , and community groups can{" "}
+          <a href="/mental-health-workshops-dallas/" className={A}>
+            book a talk or workshop
+          </a>
           .
         </p>
       </main>

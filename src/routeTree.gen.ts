@@ -20,6 +20,7 @@ import { Route as ScreeningToolsRouteImport } from './routes/screening-tools'
 import { Route as ReferralPartnersRouteImport } from './routes/referral-partners'
 import { Route as NewClientsRouteImport } from './routes/new-clients'
 import { Route as NarcissisticAbuseRecoveryRouteImport } from './routes/narcissistic-abuse-recovery'
+import { Route as MentalHealthWorkshopsDallasRouteImport } from './routes/mental-health-workshops-dallas'
 import { Route as HolisticCounselingRouteImport } from './routes/holistic-counseling'
 import { Route as GlossaryRouteImport } from './routes/glossary'
 import { Route as DepressionCounselingDallasRouteImport } from './routes/depression-counseling-dallas'
@@ -104,6 +105,12 @@ const NarcissisticAbuseRecoveryRoute =
   NarcissisticAbuseRecoveryRouteImport.update({
     id: '/narcissistic-abuse-recovery',
     path: '/narcissistic-abuse-recovery',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MentalHealthWorkshopsDallasRoute =
+  MentalHealthWorkshopsDallasRouteImport.update({
+    id: '/mental-health-workshops-dallas',
+    path: '/mental-health-workshops-dallas',
     getParentRoute: () => rootRouteImport,
   } as any)
 const HolisticCounselingRoute = HolisticCounselingRouteImport.update({
@@ -266,6 +273,7 @@ export interface FileRoutesByFullPath {
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
   '/referral-partners': typeof ReferralPartnersRoute
@@ -306,6 +314,7 @@ export interface FileRoutesByTo {
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
   '/referral-partners': typeof ReferralPartnersRoute
@@ -347,6 +356,7 @@ export interface FileRoutesById {
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
   '/referral-partners': typeof ReferralPartnersRoute
@@ -389,6 +399,7 @@ export interface FileRouteTypes {
     | '/depression-counseling-dallas'
     | '/glossary'
     | '/holistic-counseling'
+    | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
     | '/referral-partners'
@@ -429,6 +440,7 @@ export interface FileRouteTypes {
     | '/depression-counseling-dallas'
     | '/glossary'
     | '/holistic-counseling'
+    | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
     | '/referral-partners'
@@ -469,6 +481,7 @@ export interface FileRouteTypes {
     | '/depression-counseling-dallas'
     | '/glossary'
     | '/holistic-counseling'
+    | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
     | '/referral-partners'
@@ -510,6 +523,7 @@ export interface RootRouteChildren {
   DepressionCounselingDallasRoute: typeof DepressionCounselingDallasRoute
   GlossaryRoute: typeof GlossaryRoute
   HolisticCounselingRoute: typeof HolisticCounselingRoute
+  MentalHealthWorkshopsDallasRoute: typeof MentalHealthWorkshopsDallasRoute
   NarcissisticAbuseRecoveryRoute: typeof NarcissisticAbuseRecoveryRoute
   NewClientsRoute: typeof NewClientsRoute
   ReferralPartnersRoute: typeof ReferralPartnersRoute
@@ -609,6 +623,13 @@ declare module '@tanstack/react-router' {
       path: '/narcissistic-abuse-recovery'
       fullPath: '/narcissistic-abuse-recovery'
       preLoaderRoute: typeof NarcissisticAbuseRecoveryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mental-health-workshops-dallas': {
+      id: '/mental-health-workshops-dallas'
+      path: '/mental-health-workshops-dallas'
+      fullPath: '/mental-health-workshops-dallas'
+      preLoaderRoute: typeof MentalHealthWorkshopsDallasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/holistic-counseling': {
@@ -822,6 +843,7 @@ const rootRouteChildren: RootRouteChildren = {
   DepressionCounselingDallasRoute: DepressionCounselingDallasRoute,
   GlossaryRoute: GlossaryRoute,
   HolisticCounselingRoute: HolisticCounselingRoute,
+  MentalHealthWorkshopsDallasRoute: MentalHealthWorkshopsDallasRoute,
   NarcissisticAbuseRecoveryRoute: NarcissisticAbuseRecoveryRoute,
   NewClientsRoute: NewClientsRoute,
   ReferralPartnersRoute: ReferralPartnersRoute,

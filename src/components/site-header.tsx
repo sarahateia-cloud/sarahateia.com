@@ -24,6 +24,7 @@ const NAV_LINKS: { label: string; href: string; menuOnly?: boolean }[] = [
   { label: "New Clients", href: "/new-clients/" },
   { label: "Existing Clients", href: "/#book-session" },
   { label: "For Professionals", href: "/referral-partners/", menuOnly: true },
+  { label: "Workshops & Speaking", href: "/mental-health-workshops-dallas/", menuOnly: true },
   { label: "Crisis Resources", href: "/crisis/" },
 ];
 

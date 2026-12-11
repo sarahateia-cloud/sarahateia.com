@@ -177,6 +177,13 @@ const PAGES = [
     description:
       "How physicians, OB-GYNs and surgeons can refer patients to Sarah Ateia, LPC Associate, for self-pay counseling in DFW and telehealth in Texas.",
   },
+  {
+    path: "mental-health-workshops-dallas",
+    graph: crumbs(["Workshops & speaking", `${SITE}/mental-health-workshops-dallas/`]),
+    title: "Mental Health Workshops & Talks in Dallas–Fort Worth",
+    description:
+      "Talks on stress, burnout, focus, new parenthood, and faith and mental health for mosques, campuses, workplaces and parent groups. English or Arabic.",
+  },
 ];
 
 // Arabic pages (right to left). While AR_DRAFT is on they're built for review but set to noindex
