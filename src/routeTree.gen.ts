@@ -13,11 +13,13 @@ import { Route as YoungAdultCounselingRouteImport } from './routes/young-adult-c
 import { Route as WalkAndTalkTherapyDallasRouteImport } from './routes/walk-and-talk-therapy-dallas'
 import { Route as TraumaTherapyDallasRouteImport } from './routes/trauma-therapy-dallas'
 import { Route as ToolsRouteImport } from './routes/tools'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TelehealthCounselingTexasRouteImport } from './routes/telehealth-counseling-texas'
 import { Route as TelehealthCounselingRouteImport } from './routes/telehealth-counseling'
 import { Route as SelfCareToolkitRouteImport } from './routes/self-care-toolkit'
 import { Route as ScreeningToolsRouteImport } from './routes/screening-tools'
 import { Route as ReferralPartnersRouteImport } from './routes/referral-partners'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as NewClientsRouteImport } from './routes/new-clients'
 import { Route as NarcissisticAbuseRecoveryRouteImport } from './routes/narcissistic-abuse-recovery'
 import { Route as MentalHealthWorkshopsDallasRouteImport } from './routes/mental-health-workshops-dallas'
@@ -71,6 +73,11 @@ const ToolsRoute = ToolsRouteImport.update({
   path: '/tools',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TelehealthCounselingTexasRoute =
   TelehealthCounselingTexasRouteImport.update({
     id: '/telehealth-counseling-texas',
@@ -95,6 +102,11 @@ const ScreeningToolsRoute = ScreeningToolsRouteImport.update({
 const ReferralPartnersRoute = ReferralPartnersRouteImport.update({
   id: '/referral-partners',
   path: '/referral-partners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NewClientsRoute = NewClientsRouteImport.update({
@@ -283,11 +295,13 @@ export interface FileRoutesByFullPath {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -325,11 +339,13 @@ export interface FileRoutesByTo {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -368,11 +384,13 @@ export interface FileRoutesById {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -412,11 +430,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -454,11 +474,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -496,11 +518,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -539,11 +563,13 @@ export interface RootRouteChildren {
   MentalHealthWorkshopsDallasRoute: typeof MentalHealthWorkshopsDallasRoute
   NarcissisticAbuseRecoveryRoute: typeof NarcissisticAbuseRecoveryRoute
   NewClientsRoute: typeof NewClientsRoute
+  PrivacyRoute: typeof PrivacyRoute
   ReferralPartnersRoute: typeof ReferralPartnersRoute
   ScreeningToolsRoute: typeof ScreeningToolsRoute
   SelfCareToolkitRoute: typeof SelfCareToolkitRoute
   TelehealthCounselingRoute: typeof TelehealthCounselingRoute
   TelehealthCounselingTexasRoute: typeof TelehealthCounselingTexasRoute
+  TermsRoute: typeof TermsRoute
   ToolsRoute: typeof ToolsRoute
   TraumaTherapyDallasRoute: typeof TraumaTherapyDallasRoute
   WalkAndTalkTherapyDallasRoute: typeof WalkAndTalkTherapyDallasRoute
@@ -589,6 +615,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/telehealth-counseling-texas': {
       id: '/telehealth-counseling-texas'
       path: '/telehealth-counseling-texas'
@@ -622,6 +655,13 @@ declare module '@tanstack/react-router' {
       path: '/referral-partners'
       fullPath: '/referral-partners'
       preLoaderRoute: typeof ReferralPartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/new-clients': {
@@ -867,11 +907,13 @@ const rootRouteChildren: RootRouteChildren = {
   MentalHealthWorkshopsDallasRoute: MentalHealthWorkshopsDallasRoute,
   NarcissisticAbuseRecoveryRoute: NarcissisticAbuseRecoveryRoute,
   NewClientsRoute: NewClientsRoute,
+  PrivacyRoute: PrivacyRoute,
   ReferralPartnersRoute: ReferralPartnersRoute,
   ScreeningToolsRoute: ScreeningToolsRoute,
   SelfCareToolkitRoute: SelfCareToolkitRoute,
   TelehealthCounselingRoute: TelehealthCounselingRoute,
   TelehealthCounselingTexasRoute: TelehealthCounselingTexasRoute,
+  TermsRoute: TermsRoute,
   ToolsRoute: ToolsRoute,
   TraumaTherapyDallasRoute: TraumaTherapyDallasRoute,
   WalkAndTalkTherapyDallasRoute: WalkAndTalkTherapyDallasRoute,

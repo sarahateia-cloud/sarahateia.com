@@ -89,6 +89,20 @@ const PAGES = [
       "24/7 crisis lines for Dallas, Tarrant, Collin, Denton, and Johnson counties, plus 988, Crisis Text Line, and DFW domestic and sexual violence hotlines.",
   },
   {
+    path: "privacy",
+    graph: crumbs(["Privacy policy", `${SITE}/privacy/`]),
+    title: "Website Privacy Policy | Sarah Ateia, LPC Associate",
+    description:
+      "What sarahateia.com collects and why: the call-back form, Calendly booking, Stripe payments, and Google Analytics only if you accept. No health details, no selling.",
+  },
+  {
+    path: "terms",
+    graph: crumbs(["Terms of use", `${SITE}/terms/`]),
+    title: "Website Terms of Use | Sarah Ateia, LPC Associate",
+    description:
+      "Terms for using sarahateia.com: not for emergencies, education rather than counseling, Texas-only telehealth, fees and cancellations, accessibility, and Texas law.",
+  },
+  {
     path: "screening-tools",
     graph: crumbs(["Optional screening tools", `${SITE}/screening-tools/`]),
     title: "Optional Screening Tools | Sarah Ateia, LPC Associate",

@@ -40,11 +40,7 @@ export function ArabicPageView({ page }: { page: ArabicPage }) {
       <div lang="ar" dir="rtl">
         <DraftBanner />
         <header className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-6">
-          <a
-            href="/ar/"
-            className="inline-flex items-center gap-3"
-            aria-label="سارة عطية خطاب، الصفحة الرئيسية"
-          >
+          <a href="/ar/" className="inline-flex items-center gap-3">
             <LogoMark className="h-10 w-10 flex-shrink-0" />
             <span className="flex flex-col">
               <span className="font-serif text-xl text-foreground">سارة عطية خطاب</span>
