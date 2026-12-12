@@ -255,6 +255,14 @@ const LINK = {
     label: "How to find an Arabic-speaking therapist in Texas",
     href: "/resources/arabic-speaking-therapist-online/",
   },
+  familyStigma: {
+    label: "Mental health stigma in Arab and Muslim families",
+    href: "/resources/mental-health-stigma-arab-muslim-families/",
+  },
+  immigrantFamilies: {
+    label: "Children of immigrants and intergenerational trauma",
+    href: "/resources/children-of-immigrants-intergenerational-trauma/",
+  },
   peoplePleasing: {
     label: "How do I stop being a people pleaser?",
     href: "/resources/how-to-stop-people-pleasing/",
@@ -287,6 +295,8 @@ export const TOPICS: ContentPage[] = [
       LINK.irving,
       LINK.consultation,
       LINK.arabicOnline,
+      LINK.familyStigma,
+      LINK.immigrantFamilies,
     ],
     title: "Arabic-Speaking Counselor in Dallas, TX",
     description:
@@ -302,6 +312,13 @@ export const TOPICS: ContentPage[] = [
           "Yes. I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, and I offer counseling in Arabic and English for people in Dallas–Fort Worth and online across Texas.",
           "You don’t need to choose one language before we start. Tell me what feels most natural, and you can change your mind at any point.",
           "Sessions can happen outdoors as [walk and talk therapy](/walk-and-talk-therapy-dallas/) or by video through [telehealth anywhere in Texas](/telehealth-counseling-texas/).",
+        ],
+      },
+      {
+        heading: "Looking for an Arab or Middle Eastern therapist near you?",
+        paragraphs: [
+          "If you’re searching for an Arab therapist or a Middle Eastern counselor near you, you may be looking for more than a shared language. You may want someone who understands family roles, respect for elders, and the pressure of “what will people say” without needing it all explained.",
+          "I’m a counselor, not a psychiatrist, so I offer talk therapy only and don’t diagnose or prescribe. [Mental health stigma in Arab and Muslim families](/resources/mental-health-stigma-arab-muslim-families/) and [growing up as a child of immigrants](/resources/children-of-immigrants-intergenerational-trauma/) cover two topics that often come up.",
         ],
       },
       {
@@ -1093,6 +1110,7 @@ export const TOPICS: ContentPage[] = [
       LINK.screening,
       LINK.anxiety,
       LINK.crisis,
+      LINK.immigrantFamilies,
     ],
     title: "Trauma Therapist in Dallas, TX | Trauma Counseling",
     description:
@@ -2671,7 +2689,9 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/therapist-who-respects-muslim-faith",
     published: "2026-11-18",
+    updated: "2026-12-12",
     related: [
+      LINK.familyStigma,
       LINK.arabic,
       LINK.holisticCounseling,
       LINK.selfCare,
@@ -2702,6 +2722,20 @@ export const ARTICLES: ContentPage[] = [
           "You don’t need a Muslim therapist to get counseling that respects your faith, though some people prefer one. What matters most is whether you feel respected and heard, and whether the counselor asks instead of assuming.",
           "Some people want a counselor who shares their faith or background. Others prefer someone outside their community, sometimes for privacy. Both are okay.",
           "For more on finding the right fit, see [choosing a counselor when language and culture matter](/resources/choosing-a-counselor-language-culture/).",
+        ],
+      },
+      {
+        heading: "How do I find a Muslim therapist or counselor near me in Dallas?",
+        paragraphs: [
+          "To find a Muslim therapist or a faith-sensitive counselor near you in Dallas, check therapist directories that let you filter by faith or language, ask your doctor or a community center for names, and consider telehealth, which opens up any counselor licensed in Texas. Then use a short consultation to check the fit.",
+          "Therapists, counselors, and psychiatrists do different things. Counselors and therapists offer talk therapy. Psychiatrists are medical doctors who can diagnose and prescribe medication. If you’re looking for a Muslim or Arabic-speaking psychiatrist, a primary care doctor can help with a referral.",
+        ],
+      },
+      {
+        heading: "Is it okay for a Muslim to go to therapy?",
+        paragraphs: [
+          "Whether therapy fits your religious practice is a question for you and, if you’d like, an imam or scholar you trust. Many Muslims do see counselors, and Muslim mental health researchers are working to make that easier. The [Stanford Muslim Mental Health & Islamic Psychology Lab](https://med.stanford.edu/mmhip/about/about-the-lab.html), for example, names tackling stigma around seeking mental health services as one of its aims.",
+          "If family or community stigma is what’s holding you back, [mental health stigma in Arab and Muslim families](/resources/mental-health-stigma-arab-muslim-families/) covers how to keep counseling private and how to talk to parents about it.",
         ],
       },
       {
@@ -2781,6 +2815,10 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What are grounding techniques?",
         a: "Grounding techniques are simple ways to bring your attention back to the present moment, such as slow breathing, noticing five things you can see, or feeling your feet on the ground. They can help when you feel anxious or overwhelmed.",
+      },
+      {
+        q: "Is there a Muslim-friendly therapist near me in Dallas?",
+        a: "Yes. Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, welcomes clients of every faith or none, follows your lead on faith, and offers sessions in English or Arabic in Dallas–Fort Worth and by telehealth anywhere in Texas.",
       },
       {
         q: "Is it okay to talk about my faith in counseling?",
@@ -5539,6 +5577,8 @@ export const ARTICLES: ContentPage[] = [
       LINK.narcissisticAbuse,
       LINK.holidayStress,
       LINK.peoplePleasing,
+      LINK.familyStigma,
+      LINK.immigrantFamilies,
     ],
     title: title("Setting Boundaries With Family"),
     description:
@@ -7160,7 +7200,8 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/arabic-speaking-therapist-online",
     published: "2026-11-27",
-    related: [LINK.arabic, LINK.culture, LINK.telehealth, LINK.glossary],
+    updated: "2026-12-12",
+    related: [LINK.arabic, LINK.culture, LINK.telehealth, LINK.glossary, LINK.familyStigma],
     title: title("Arabic Therapist Online, TX"),
     description:
       "How to find an Arabic-speaking therapist online or near you in Texas, why language matters in counseling, and what to ask before you start.",
@@ -7211,6 +7252,7 @@ export const ARTICLES: ContentPage[] = [
         paragraphs: [
           "Some people worry that family or community members will find out they’re in counseling. Counseling is confidential, with a few legal exceptions your counselor should explain at the start, such as safety concerns. Telehealth from home can add a layer of privacy, since no one sees you walk into an office.",
           "Going to counseling doesn’t mean something is wrong with you or your family. Many people use it to handle stress, life changes, or [boundaries with family](/resources/setting-boundaries-with-family/).",
+          "[Mental health stigma in Arab and Muslim families](/resources/mental-health-stigma-arab-muslim-families/) goes deeper into “what will people say” and how to talk to parents about therapy.",
         ],
       },
       {
@@ -7233,6 +7275,189 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I mix Arabic and English in sessions?",
         a: "Yes. Many bilingual clients switch between languages depending on the topic.",
+      },
+      {
+        q: "What’s the difference between an Arabic-speaking therapist and an Arabic psychiatrist?",
+        a: "A therapist or counselor offers talk therapy. A psychiatrist is a medical doctor who can diagnose and prescribe medication. Sarah offers talk therapy only. For an Arabic-speaking psychiatrist, ask your primary care doctor for a referral.",
+      },
+    ],
+  },
+  {
+    path: "resources/mental-health-stigma-arab-muslim-families",
+    published: "2026-12-12",
+    related: [
+      LINK.muslimFaith,
+      LINK.arabic,
+      LINK.arabicOnline,
+      LINK.familyBoundaries,
+      LINK.immigrantFamilies,
+      LINK.culture,
+      LINK.consultation,
+    ],
+    title: title("Arab Mental Health Stigma"),
+    description:
+      "Mental health stigma in Arab and Muslim families: “what will people say,” how to talk to parents about therapy, and how to keep counseling private.",
+    eyebrow: "Culture and family",
+    heading: "How do I get help when my family sees therapy as shameful?",
+    intro:
+      "You can get help even when your family sees therapy as shameful. Many people from Arab, Middle Eastern, and Muslim families worry about “what will people say” (كلام الناس), about family reputation, or about being seen as weak. Those worries make sense. Counseling is confidential within the limits of the law, you decide what to tell your family and when, and asking for support doesn’t mean something is wrong with you or with them.",
+    takeaways: [
+      "Stigma around mental health is common in many communities, including Arab and Muslim ones. It’s a barrier, not a verdict on you.",
+      "As an adult, you can choose counseling for yourself and decide what, if anything, to tell your family.",
+      "Counseling is confidential, with a few legal exceptions your counselor should explain at the start.",
+      "Telehealth from home or a quiet walk outdoors can feel more private than an office waiting room.",
+      "Counseling isn’t religious guidance. For questions about religious practice, an imam or scholar you trust is the right person to ask.",
+    ],
+    blocks: [
+      {
+        heading: "Why is there stigma around mental health in Arab and Muslim families?",
+        paragraphs: [
+          "Stigma usually grows out of things families care about deeply: reputation, privacy, loyalty, and keeping problems inside the home. [Mental Health America](https://mhanational.org/arab-mental-health-historical-context-and-cultural-beliefs) notes that stigma around mental health conditions may be common in communities of Arab descent, that reputation is highly valued, and that respect, family cohesion, and loyalty are central values.",
+          "A personal essay shared by [NAMI](https://www.nami.org/blog/barriers-to-mental-health-the-middle-eastern-experience/) describes how these norms can leave Middle Eastern family members suffering in silence, and how hard it can be to find a therapist who understands the culture.",
+          "Faith communities are working on this too. The [Stanford Muslim Mental Health & Islamic Psychology Lab](https://med.stanford.edu/mmhip/about/about-the-lab.html) names tackling stigma around seeking mental health services as one of its aims.",
+        ],
+      },
+      {
+        heading: "What does “what will people say” have to do with mental health?",
+        paragraphs: [
+          "“What will people say” (كلام الناس) can keep people from asking for help long after stress, sadness, or anxiety starts affecting sleep, work, and relationships. The worry is often less about you and more about protecting the family.",
+          "It can help to name the fear out loud: Who exactly would find out? What would they actually do? Often the real risk is smaller than it feels, and there are ways to keep counseling private.",
+        ],
+      },
+      {
+        heading: "How do I talk to my Arab or Muslim parents about therapy?",
+        paragraphs: [
+          "You don’t have to tell your parents about counseling. If you want to, a few things can make the conversation easier:",
+        ],
+        list: [
+          "Use words that feel familiar, like stress, sleep, pressure, or feeling tired, instead of clinical labels.",
+          "Lead with what you share: you want to be healthy, do well, and stay close to the family.",
+          "Compare it to other care, like seeing a doctor for a physical problem.",
+          "Keep it short. You don’t have to explain everything or win the argument in one talk.",
+          "Decide ahead of time what you won’t share. Your sessions belong to you.",
+        ],
+      },
+      {
+        heading: "Can I keep counseling private from my family and community?",
+        paragraphs: [
+          "Yes. Counseling is confidential, with a few legal exceptions, such as serious safety concerns, that your counselor should explain at the start. A counselor won’t contact your family without your written permission unless one of those exceptions applies.",
+          "Telehealth from home, a parked car, or another private space means no one sees you walk into an office. Outdoor walk and talk sessions happen in public parks, so complete privacy can’t be guaranteed there, and telehealth is always an option.",
+          "In a small community, it’s fair to ask a counselor how they handle running into you in public. Many simply won’t greet you first unless you greet them.",
+        ],
+      },
+      {
+        heading: "Does going to therapy mean I’m weak or that my faith isn’t strong?",
+        paragraphs: [
+          "No. Asking for help is a way of taking care of yourself, the same way you’d see a doctor for a fever. Many people find counseling fits alongside prayer, family, and community.",
+          "If faith matters to you, you can bring it into sessions as much or as little as you like. [How to find a therapist who respects your Muslim faith](/resources/therapist-who-respects-muslim-faith/) covers questions to ask. A counselor isn’t a religious authority, though, and counseling doesn’t replace religious guidance.",
+        ],
+      },
+      {
+        heading: "Where can I find an Arab or Middle Eastern therapist who understands?",
+        paragraphs: [
+          "I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S. I offer [counseling in Arabic, English, or both](/arabic-counseling/) through walk and talk sessions in Dallas–Fort Worth, usually in Irving, and by [telehealth anywhere in Texas](/telehealth-counseling-texas/). I welcome clients of every faith or none, and I won’t assume I already know your story.",
+          "I offer talk therapy only and don’t diagnose or prescribe. If you’re looking for an Arabic-speaking psychiatrist for medication, a primary care doctor can help with a referral. [Setting boundaries with family](/resources/setting-boundaries-with-family/) and [how to find an Arabic-speaking therapist in Texas](/resources/arabic-speaking-therapist-online/) may also help.",
+          "Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it shameful to see a therapist in Arab culture?",
+        a: "Many Arab families still see therapy as something to keep quiet, but that’s changing, especially among younger generations. Seeking support isn’t shameful. It’s a way of caring for yourself and the people you love.",
+      },
+      {
+        q: "Will my therapist tell my parents?",
+        a: "Not if you’re an adult, except in a few legal situations, such as serious safety concerns, that your counselor should explain at the start. You decide what your family hears.",
+      },
+      {
+        q: "Can I see an Arabic-speaking therapist online so no one knows?",
+        a: "Yes. Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers telehealth in Arabic or English to anyone located in Texas at the time of each session.",
+      },
+    ],
+  },
+  {
+    path: "resources/children-of-immigrants-intergenerational-trauma",
+    published: "2026-12-12",
+    related: [
+      LINK.trauma,
+      LINK.familyBoundaries,
+      LINK.familyStigma,
+      LINK.culture,
+      LINK.arabic,
+      LINK.lifeTransitions,
+    ],
+    title: title("Intergenerational Trauma"),
+    description:
+      "Growing up as a child of immigrants: living between two cultures, family pressure, intergenerational trauma, and how counseling can help.",
+    eyebrow: "Culture and family",
+    heading: "How does growing up as a child of immigrants affect mental health?",
+    intro:
+      "Growing up as a child of immigrants can mean living between two cultures, carrying your parents’ hopes and sacrifices, and sometimes carrying stress or loss from what they went through before you were born. Many people from Arab, Middle Eastern, and other immigrant families do well and feel proud of where they come from, and also feel the weight of it. Counseling can be a place to sort out what’s yours to keep and what you’d like to set down.",
+    takeaways: [
+      "Children of immigrants often move between two sets of expectations: home and the wider culture.",
+      "Parents and children can adapt to a new country at different speeds, which can cause conflict.",
+      "Intergenerational trauma describes how hard experiences can affect later generations. The research is still young.",
+      "Naming family history and talking about it openly can help families move past secrets.",
+      "You can honor your family and still make your own choices.",
+    ],
+    blocks: [
+      {
+        heading: "What is it like to live between two cultures?",
+        paragraphs: [
+          "Many children of immigrants learn early to switch: one language, set of rules, and way of being at home, and another at school or work. That flexibility is a real strength. It can also be tiring, and it can leave you feeling not quite at home in either place.",
+          "The [American Psychological Association](https://www.apa.org/monitor/2011/10/immigrants) describes acculturative stress, the strain of balancing two cultures, as one of the forces that can affect immigrant families’ well-being. It notes that parents and children often adapt at different rates, and that most immigrants adapt well.",
+        ],
+      },
+      {
+        heading: "Why do I feel guilty for wanting my own life?",
+        paragraphs: [
+          "Guilt is common when your parents gave up a lot so you could have more. Choosing a different career, partner, or way of living can feel like disloyalty, even when it isn’t.",
+          "It can help to separate two things: gratitude for what your family gave you, and the right to make your own choices. You can hold both. [How to set boundaries with family](/resources/setting-boundaries-with-family/) has small, respectful ways to start.",
+        ],
+      },
+      {
+        heading: "What is intergenerational trauma?",
+        paragraphs: [
+          "Intergenerational trauma is the idea that the effects of hard experiences, such as war, displacement, or loss, can reach the children and grandchildren of the people who lived through them. It isn’t a diagnosis.",
+          "The [APA’s Monitor on Psychology](https://www.apa.org/monitor/2019/02/legacy-trauma) describes research on how this may happen: through family communication, fear-based “survival messages” passed down, and everyday stresses that follow trauma. It also notes that the field is still young and that some studies find little or no effect.",
+          "Survival messages can sound like “don’t trust outsiders,” “don’t ask for help,” or “keep problems in the family.” They often made sense where and when they started. Noticing them is the first step to deciding whether they still fit your life.",
+        ],
+      },
+      {
+        heading: "How can someone heal from intergenerational trauma?",
+        paragraphs: [
+          "The same APA article points to naming the history and talking about it openly, and to building family trees that include hard history, as ways families can move past secrets. Self-care such as mindfulness and exercise can also help.",
+          "In counseling, that might look like:",
+        ],
+        list: [
+          "Telling your family’s story in your own words, at your own pace",
+          "Noticing which family rules or survival messages you still follow, and which you’d like to change",
+          "Grounding tools for when old fears show up in your body",
+          "Finding pride in your culture alongside the hard parts",
+          "Practicing conversations with family that feel honest and kind",
+        ],
+      },
+      {
+        heading: "Counseling for children of immigrants in Dallas and online in Texas",
+        paragraphs: [
+          "I’m Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S. I grew up in a multicultural environment, and I offer counseling in English, Arabic, or both through walk and talk sessions in Dallas–Fort Worth and by [telehealth anywhere in Texas](/telehealth-counseling-texas/). [Trauma counseling in Dallas](/trauma-therapy-dallas/) and [life transitions counseling](/resources/life-transitions-counseling/) explain more about how I work.",
+          "I offer talk therapy only and don’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is intergenerational trauma real?",
+        a: "Researchers are studying how hard experiences may affect later generations through family patterns, communication, and stress. The field is still young, and findings are mixed, but many people find the idea helps them understand their family.",
+      },
+      {
+        q: "Do I need a therapist from my own culture?",
+        a: "Not necessarily. What matters most is a counselor who stays curious, doesn’t assume, and respects your family and values. Some people prefer someone who shares their language or background, and that’s okay too.",
+      },
+      {
+        q: "Can counseling help with family conflict between generations?",
+        a: "Counseling can help you understand your own reactions, set boundaries, and plan conversations with family. Sarah works with individuals, not couples or families.",
       },
     ],
   },
