@@ -253,22 +253,56 @@ const DEFAULT_SHARE_IMAGE = [
   "Sarah Ateia, LPC Associate, at a city overlook.",
 ];
 
+// A JPEG's real width and height, read from its frame header, so the og:image size tags can't
+// drift from the file. Social apps use them to draw the link preview before the image loads.
+const jpegSize = (file) => {
+  const bytes = readFileSync(file);
+  for (let i = 2; i < bytes.length; ) {
+    const marker = bytes[i + 1];
+    if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
+      return [bytes.readUInt16BE(i + 7), bytes.readUInt16BE(i + 5)];
+    }
+    i += 2 + bytes.readUInt16BE(i + 2);
+  }
+  throw new Error(`Couldn't read the size of ${file}`);
+};
+
 const setShareImage = (doc, path) => {
   const share = SHARE_IMAGES[path] ?? DEFAULT_SHARE_IMAGE;
   const [file, alt] = share;
   if (!existsSync(`dist/${file}`)) throw new Error(`Share image missing: ${file}`);
+  const [width, height] = jpegSize(`dist/${file}`);
   return [
     ['property="og:image"', `${SITE}/${file}`],
+    ['property="og:image:width"', String(width)],
+    ['property="og:image:height"', String(height)],
     ['property="og:image:alt"', escapeHtml(alt)],
     ['name="twitter:image"', `${SITE}/${file}`],
     ['name="twitter:card"', "summary_large_image"],
   ].reduce((next, [tag, value]) => setAttribute(next, tag, value), doc);
 };
 
+// Guides and blog posts are shared as articles, with their publish and update dates, so link
+// previews and search engines can show how fresh they are.
+const setArticleMeta = (doc, graph = []) => {
+  const article = graph.find((item) => ["Article", "BlogPosting"].includes(item["@type"]));
+  if (!article?.datePublished) return doc;
+  const tags = [
+    `<meta property="article:published_time" content="${article.datePublished}" />`,
+    `<meta property="article:modified_time" content="${article.dateModified ?? article.datePublished}" />`,
+    `<meta property="article:author" content="${SITE}/about/" />`,
+  ].join("");
+  return setAttribute(doc, 'property="og:type"', "article").replace(
+    /(<meta property="og:type" content="article" \/>)/,
+    (tag) => `${tag}${tags}`,
+  );
+};
+
 const setMeta = (doc, { path, title, description, graph }) => {
   const url = `${SITE}/${path}/`;
   const safeTitle = escapeHtml(title);
   const safeDescription = escapeHtml(description);
+  doc = setArticleMeta(doc, graph);
   return setShareImage(
     [
       ['rel="canonical"', url],
