@@ -23,6 +23,7 @@ import { Route as NarcissisticAbuseRecoveryRouteImport } from './routes/narcissi
 import { Route as MentalHealthWorkshopsDallasRouteImport } from './routes/mental-health-workshops-dallas'
 import { Route as HolisticCounselingRouteImport } from './routes/holistic-counseling'
 import { Route as GlossaryRouteImport } from './routes/glossary'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as DepressionCounselingDallasRouteImport } from './routes/depression-counseling-dallas'
 import { Route as CrisisRouteImport } from './routes/crisis'
 import { Route as CounselingLasColinasTxRouteImport } from './routes/counseling-las-colinas-tx'
@@ -121,6 +122,11 @@ const HolisticCounselingRoute = HolisticCounselingRouteImport.update({
 const GlossaryRoute = GlossaryRouteImport.update({
   id: '/glossary',
   path: '/glossary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DepressionCounselingDallasRoute =
@@ -271,6 +277,7 @@ export interface FileRoutesByFullPath {
   '/counseling-las-colinas-tx': typeof CounselingLasColinasTxRoute
   '/crisis': typeof CrisisRoute
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
+  '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
@@ -312,6 +319,7 @@ export interface FileRoutesByTo {
   '/counseling-las-colinas-tx': typeof CounselingLasColinasTxRoute
   '/crisis': typeof CrisisRoute
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
+  '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
@@ -354,6 +362,7 @@ export interface FileRoutesById {
   '/counseling-las-colinas-tx': typeof CounselingLasColinasTxRoute
   '/crisis': typeof CrisisRoute
   '/depression-counseling-dallas': typeof DepressionCounselingDallasRoute
+  '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
@@ -397,6 +406,7 @@ export interface FileRouteTypes {
     | '/counseling-las-colinas-tx'
     | '/crisis'
     | '/depression-counseling-dallas'
+    | '/faq'
     | '/glossary'
     | '/holistic-counseling'
     | '/mental-health-workshops-dallas'
@@ -438,6 +448,7 @@ export interface FileRouteTypes {
     | '/counseling-las-colinas-tx'
     | '/crisis'
     | '/depression-counseling-dallas'
+    | '/faq'
     | '/glossary'
     | '/holistic-counseling'
     | '/mental-health-workshops-dallas'
@@ -479,6 +490,7 @@ export interface FileRouteTypes {
     | '/counseling-las-colinas-tx'
     | '/crisis'
     | '/depression-counseling-dallas'
+    | '/faq'
     | '/glossary'
     | '/holistic-counseling'
     | '/mental-health-workshops-dallas'
@@ -521,6 +533,7 @@ export interface RootRouteChildren {
   CounselingLasColinasTxRoute: typeof CounselingLasColinasTxRoute
   CrisisRoute: typeof CrisisRoute
   DepressionCounselingDallasRoute: typeof DepressionCounselingDallasRoute
+  FaqRoute: typeof FaqRoute
   GlossaryRoute: typeof GlossaryRoute
   HolisticCounselingRoute: typeof HolisticCounselingRoute
   MentalHealthWorkshopsDallasRoute: typeof MentalHealthWorkshopsDallasRoute
@@ -644,6 +657,13 @@ declare module '@tanstack/react-router' {
       path: '/glossary'
       fullPath: '/glossary'
       preLoaderRoute: typeof GlossaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/depression-counseling-dallas': {
@@ -841,6 +861,7 @@ const rootRouteChildren: RootRouteChildren = {
   CounselingLasColinasTxRoute: CounselingLasColinasTxRoute,
   CrisisRoute: CrisisRoute,
   DepressionCounselingDallasRoute: DepressionCounselingDallasRoute,
+  FaqRoute: FaqRoute,
   GlossaryRoute: GlossaryRoute,
   HolisticCounselingRoute: HolisticCounselingRoute,
   MentalHealthWorkshopsDallasRoute: MentalHealthWorkshopsDallasRoute,

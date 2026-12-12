@@ -39,6 +39,7 @@ export const FOOTER_RESOURCES = [
   { label: "About Sarah", href: "/about/" },
   { label: "Existing clients: book a session", href: "/#book-session" },
   { label: "Resources", href: "/resources/" },
+  { label: "FAQ", href: "/faq/" },
   { label: "Blog", href: "/blog/" },
   { label: "What is an LPC Associate?", href: "/resources/what-is-an-lpc-associate/" },
   { label: "Therapy cost without insurance", href: "/resources/therapy-cost-without-insurance/" },

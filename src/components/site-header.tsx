@@ -20,7 +20,7 @@ const NAV_LINKS: { label: string; href: string; menuOnly?: boolean }[] = [
   { label: "Resources", href: "/resources/" },
   { label: "Screening Tools", href: "/screening-tools/", menuOnly: true },
   { label: "Calming Tools", href: "/tools/", menuOnly: true },
-  { label: "FAQ", href: "/#faq" },
+  { label: "FAQ", href: "/faq/" },
   { label: "New Clients", href: "/new-clients/" },
   { label: "Existing Clients", href: "/#book-session" },
   { label: "For Professionals", href: "/referral-partners/", menuOnly: true },

@@ -3,7 +3,8 @@ import { GLOSSARY } from "./glossary";
 // The topic pages and articles. Each one also becomes its own built page with search labels,
 // so add new entries here, then add the page to public/sitemap.xml and public/llms.txt.
 
-export type Block = { heading: string; paragraphs?: string[]; list?: string[] };
+/** A section of a page. Set `ordered` to show the list as numbered steps. */
+export type Block = { heading: string; paragraphs?: string[]; list?: string[]; ordered?: boolean };
 export type Faq = { q: string; a: string };
 
 export type ContentPage = {
@@ -21,6 +22,8 @@ export type ContentPage = {
   disclaimer?: string;
   blocks: Block[];
   faqs?: Faq[];
+  /** The FAQ page only: questions grouped under their own headings. */
+  faqGroups?: { heading: string; faqs: Faq[] }[];
   /** Other pages on the site to suggest at the end, so every page is linked from more than one place. */
   related?: { label: string; href: string }[];
   /** City pages only: the city this page serves in person. */
@@ -1024,6 +1027,20 @@ export const TOPICS: ContentPage[] = [
         ],
       },
       {
+        heading: "What happens in the first few sessions?",
+        paragraphs: [
+          "The first few sessions follow a simple path, so you know what you’re walking into.",
+        ],
+        ordered: true,
+        list: [
+          "A free 15-minute phone call to talk about what’s going on and whether we’re a good fit.",
+          "Your first session: we go over the consent form together, then talk about where things are slipping and what you’ve already tried.",
+          "We pick one or two areas that matter most to you right now, like mornings, work deadlines, or keeping up with bills.",
+          "You try one small change between sessions, and we look at what actually happened, without judgment.",
+          "Every so often we step back, check what’s helping, and adjust the plan.",
+        ],
+      },
+      {
         heading: "Do you diagnose or prescribe medication?",
         paragraphs: [
           "No. I provide talk therapy only. I don’t do evaluations or diagnose, and I don’t prescribe medication.",
@@ -1113,6 +1130,20 @@ export const TOPICS: ContentPage[] = [
           "Trauma-informed counseling with me puts safety, choice, and pacing first. You decide what to talk about and when. We don’t dig into the hardest memories before you have ways to steady yourself.",
           "Early sessions often focus on understanding how your nervous system learned to protect you, and on simple [grounding](/resources/grounding-techniques-for-anxiety/) and [regulation skills](/resources/nervous-system-regulation-techniques/) you can use in daily life. From there, we work on the patterns, beliefs, and relationships that trauma has shaped, at a speed that feels manageable.",
           "Because I take a holistic, mind-body view, we also pay attention to sleep, breath, and movement. Some people find it easier to talk about hard things side by side outdoors, which is one reason I offer [walk and talk sessions](/walk-and-talk-therapy-dallas/).",
+        ],
+      },
+      {
+        heading: "What happens in the first few sessions?",
+        paragraphs: [
+          "Trauma counseling with me moves in steps, and you can slow down or pause at any point.",
+        ],
+        ordered: true,
+        list: [
+          "A free 15-minute phone call to see if we’re a good fit. You don’t need to share what happened.",
+          "Your first session: we go over the consent form together and talk about what’s bringing you in now, at whatever level of detail feels okay.",
+          "We build ways to steady yourself first, like [grounding](/resources/grounding-techniques-for-anxiety/) and breathing skills you can use anywhere.",
+          "When you feel ready, we look at how the past shows up today: in your body, your reactions, and your relationships.",
+          "We check in regularly about the pace, and adjust it whenever you need to.",
         ],
       },
       {
@@ -8054,3 +8085,178 @@ export const publishedLabel = (page: ContentPage) =>
         timeZone: "UTC",
       })
     : PUBLISHED_LABEL;
+
+/** The full FAQ page: every common question in one place, grouped so it's easy to scan. */
+export const FAQ_PAGE: ContentPage = {
+  path: "faq",
+  title: title("Counseling FAQ"),
+  description:
+    "Answers about getting started, fees and packages, sessions outdoors or online, supervision, privacy, and what counseling with Sarah Ateia includes.",
+  eyebrow: "FAQ",
+  heading: "Common questions about counseling.",
+  intro:
+    "Starting counseling brings up a lot of questions, and it helps to have answers before you call. Here are the ones people ask most, grouped by topic. If yours isn’t here, ask during your free 15-minute consultation.",
+  blocks: [],
+  faqGroups: [
+    {
+      heading: "Getting started",
+      faqs: [
+        {
+          q: "How do I get started?",
+          a: "Start with a free 15-minute phone consultation. If we decide to work together, I’ll explain how to sign your forms securely, and then we schedule your first session. The [New Clients page](/new-clients/) walks through each step.",
+        },
+        {
+          q: "What happens in the free consultation?",
+          a: "It’s a short phone call to talk about what you’re looking for and whether we’re a good fit. There’s no commitment. [What happens in a free counseling consultation](/resources/free-counseling-consultation/) explains more.",
+        },
+        {
+          q: "Who do you work with?",
+          a: "I work with adults and young adults. My core focus areas are focus and attention struggles and trauma. I also help with anxiety, feeling down or stuck, chronic and autoimmune illness, intense emotions, and recovery from narcissistic abuse.",
+        },
+        {
+          q: "Do I need a diagnosis to start counseling?",
+          a: "No. You don’t need a diagnosis to start. Wanting support is reason enough to reach out. If you’re curious, free questionnaires are on the [screening tools page](/screening-tools/).",
+        },
+        {
+          q: "What if you’re not the right fit for me?",
+          a: "Then I’ll tell you, and I’ll help you find someone who is. Feeling comfortable with your counselor matters, and it’s okay to ask questions before you decide.",
+        },
+      ],
+    },
+    {
+      heading: "Sessions",
+      faqs: [
+        {
+          q: "Where do sessions happen?",
+          a: "In person, sessions happen outdoors as [walk and talk therapy](/walk-and-talk-therapy-dallas/), usually at Sam Houston Trail Park in Irving or another quiet park in Dallas–Fort Worth that we choose together. Online sessions are available to anyone located in Texas at the time of the session.",
+        },
+        {
+          q: "How long is a session?",
+          a: "A session is about 50 minutes.",
+        },
+        {
+          q: "How often will we meet?",
+          a: "We decide together, based on your goals, your schedule, and your budget, and we can change it as things improve.",
+        },
+        {
+          q: "How long does counseling take?",
+          a: "There’s no set number of sessions. It depends on what you want to work on. We check in regularly about what’s helping, so you always know where things stand.",
+        },
+        {
+          q: "What is your approach?",
+          a: "My approach is holistic and trauma-informed. I draw on person-centered and solution-focused counseling and pay attention to the mind-body side of stress, like sleep, breath, and movement. [What is holistic therapy?](/resources/what-is-holistic-therapy/) explains more.",
+        },
+        {
+          q: "What happens if the weather is bad?",
+          a: "If it’s too hot, cold, or stormy to meet comfortably outside, we move that session to telehealth.",
+        },
+        {
+          q: "Do you offer sessions in Arabic?",
+          a: "Yes. Sessions are available in English or [Arabic](/arabic-counseling/), outdoors around Dallas–Fort Worth or online anywhere in Texas.",
+        },
+      ],
+    },
+    {
+      heading: "Fees and payment",
+      faqs: [
+        {
+          q: "How much does counseling cost?",
+          a: "My standard fee is $100 per session. Packages lower the price of each session: 6 sessions for $540 or 8 sessions for $640, paid upfront.",
+        },
+        {
+          q: "Do you take insurance?",
+          a: "No. Counseling with me is self-pay only, and I don’t bill insurance. [How much does therapy cost without insurance in Texas?](/resources/therapy-cost-without-insurance/) compares your options.",
+        },
+        {
+          q: "Do you offer a sliding scale?",
+          a: "Yes. A sliding scale based on household income is available, and we agree on your fee before your first session. Ask about it during your free consultation. [Affordable therapy in Dallas](/affordable-therapy-dallas/) has more.",
+        },
+        {
+          q: "How do I pay?",
+          a: "You pay online through Stripe’s secure checkout. The payment links are on the [New Clients page](/new-clients/), and your card details never touch this site.",
+        },
+        {
+          q: "Can I use my HSA or FSA?",
+          a: "Often, yes, when counseling is for your mental health. Rules vary by plan, so check with your plan administrator first.",
+        },
+        {
+          q: "What is a Good Faith Estimate?",
+          a: "It’s a written estimate of expected charges. Because you’re paying without insurance, you have the right to receive one before services begin.",
+        },
+        {
+          q: "What is your cancellation policy?",
+          a: "Please give at least 24 hours’ notice if you need to cancel or reschedule. The full policy, including late cancellations and missed sessions, is in the consent and fees form you read before your first session.",
+        },
+      ],
+    },
+    {
+      heading: "Credentials and supervision",
+      faqs: [
+        {
+          q: "What is an LPC Associate?",
+          a: "An LPC Associate is a counselor licensed by the Texas Behavioral Health Executive Council who provides counseling under the supervision of a Licensed Professional Counselor–Supervisor (LPC-S). I’m supervised by Don Zablosky, LPC-S. [What is an LPC Associate in Texas?](/resources/what-is-an-lpc-associate/)",
+        },
+        {
+          q: "What does supervision mean for me as a client?",
+          a: "I meet regularly with my supervisor to talk through my work, which is part of how LPC Associates practice in Texas. Your consent form explains how supervision works before we begin, and you can ask me about it anytime.",
+        },
+        {
+          q: "Do you diagnose or prescribe medication?",
+          a: "No. I offer talk therapy only. I don’t diagnose, do evaluations, or prescribe medication. If you need any of those, I can help you think through where to start.",
+        },
+      ],
+    },
+    {
+      heading: "Privacy and safety",
+      faqs: [
+        {
+          q: "Is counseling confidential?",
+          a: "Yes, with a few limits that the law requires, such as a risk of serious harm to you or someone else. Your consent form explains confidentiality and its limits before we begin.",
+        },
+        {
+          q: "How private are outdoor sessions?",
+          a: "We choose quiet spots together and can pause or change direction anytime. Before your first outdoor session, you’ll review a short consent form that covers privacy, weather, and safety.",
+        },
+        {
+          q: "What should I have ready for an online session?",
+          a: "A private space where you feel comfortable, a steady internet connection, and headphones if others are nearby. You need to be located in Texas at the time of each session.",
+        },
+        {
+          q: "What if I’m in crisis?",
+          a: "Counseling isn’t a crisis service. If you’re in crisis, call or text 988, call 911, or go to your nearest emergency room. Local 24/7 lines are on the [crisis resources page](/crisis/).",
+        },
+      ],
+    },
+  ],
+  related: [
+    { label: "New clients: how to get started", href: "/new-clients/" },
+    { label: "About Sarah", href: "/about/" },
+    LINK.cost,
+    LINK.associate,
+  ],
+};
+
+SITE_PAGES.push({
+  path: FAQ_PAGE.path,
+  title: FAQ_PAGE.title,
+  description: FAQ_PAGE.description,
+  graph: [
+    {
+      "@type": "FAQPage",
+      "@id": `${url(FAQ_PAGE.path)}#faq`,
+      url: url(FAQ_PAGE.path),
+      name: "Common questions about counseling",
+      mainEntity: (FAQ_PAGE.faqGroups ?? []).flatMap((group) =>
+        group.faqs.map(({ q, a }) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
+          },
+        })),
+      ),
+    },
+    breadcrumbs(["Home", "https://www.sarahateia.com/"], ["FAQ", url(FAQ_PAGE.path)]),
+  ],
+});
