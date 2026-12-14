@@ -268,6 +268,10 @@ const LINK = {
     label: "What is anxious attachment, and can it change?",
     href: "/resources/what-is-anxious-attachment/",
   },
+  adhdParalysis: {
+    label: "What is ADHD paralysis, and how do you get unstuck?",
+    href: "/resources/adhd-paralysis/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -2810,6 +2814,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.screening,
       LINK.selfCare,
       LINK.adhdWomen,
+      LINK.adhdParalysis,
     ],
     title: title("ADHD Strategies for Adults"),
     description:
@@ -5886,7 +5891,14 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/adhd-burnout",
     published: "2026-11-24",
-    related: [LINK.adhdTherapy, LINK.burnout, LINK.rsd, LINK.adhdAnxiety, LINK.regulation],
+    related: [
+      LINK.adhdTherapy,
+      LINK.burnout,
+      LINK.rsd,
+      LINK.adhdAnxiety,
+      LINK.regulation,
+      LINK.adhdParalysis,
+    ],
     title: title("ADHD Burnout: Signs & Recovery"),
     description:
       "What ADHD burnout is, common signs, how it differs from depression and job burnout, what early research says, and gentle ways to recover.",
@@ -7710,6 +7722,123 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I have a healthy relationship with anxious attachment?",
         a: "Yes, many people do. Honest talks, steady follow-through from both people, and time for your own friends and interests can all support a healthy relationship.",
+      },
+    ],
+  },
+  {
+    path: "resources/adhd-paralysis",
+    published: "2026-12-14",
+    related: [
+      LINK.adhdTherapy,
+      LINK.adhdBurnout,
+      LINK.adhdAnxiety,
+      LINK.regulation,
+      LINK.screening,
+    ],
+    title: title("ADHD Paralysis: What Helps"),
+    description:
+      "What ADHD paralysis means, why adults with ADHD can freeze before a task, what research says, and simple body-based ways to get unstuck.",
+    eyebrow: "ADHD",
+    heading: "What is ADHD paralysis, and how do you get unstuck?",
+    intro:
+      "ADHD paralysis is a name many adults use for feeling frozen in front of a task: you know what needs doing, you may even want to do it, but you can’t make yourself start. It isn’t a formal diagnosis, and getting unstuck usually comes from smaller first steps, a calmer body, and outside structure rather than more willpower.",
+    takeaways: [
+      "ADHD paralysis is an informal term for getting stuck before starting, choosing, or finishing a task. It isn’t a diagnosis.",
+      "It often shows up when a task feels too big, too boring, too unclear, or when there are too many choices at once.",
+      "In a small 2014 study of 54 undergraduates, inattention symptoms, not impulsivity, were linked to general procrastination.",
+      "Tiny first steps, short timers, body doubling, and a minute of movement are practical ways many people get going.",
+      "If feeling stuck comes with low mood or hopelessness, or lasts for weeks, talk to a doctor or counselor.",
+    ],
+    blocks: [
+      {
+        heading: "What does ADHD paralysis mean?",
+        paragraphs: [
+          "ADHD paralysis isn’t a medical term. People use it to describe a freeze that can happen when your brain can’t sort out where to begin. You might stare at a to-do list, scroll your phone, or bounce between small jobs while the important one sits untouched.",
+          "It isn’t laziness. Many adults with ADHD describe a gap between knowing what to do and being able to do it, and that gap can bring a lot of shame. Understanding the freeze is often the first step to easing it.",
+        ],
+      },
+      {
+        heading: "What does ADHD paralysis feel like?",
+        paragraphs: ["Everyone’s experience is different. People often describe:"],
+        list: [
+          "Knowing exactly what to do but not being able to start",
+          "Freezing when there are too many tasks or choices, and doing none of them",
+          "Getting stuck on the first step of something you care about, like an email or a form",
+          "Waiting for the “right” mood, time, or energy before starting",
+          "Feeling tense, restless, or heavy in your body when you think about the task",
+          "A wave of guilt or self-criticism afterward",
+        ],
+      },
+      {
+        heading: "Why do people with ADHD get stuck?",
+        paragraphs: [
+          "There’s no single cause, and research on “ADHD paralysis” as its own idea is limited. Studies on procrastination give some clues. In a 2014 study of 54 undergraduate students, inattention symptoms were linked to general procrastination, while impulsivity was not ([Niermann and Scheres, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC6878228/)). The authors called their findings preliminary, and the students were screened with a questionnaire rather than diagnosed.",
+          "Many people notice they freeze more when a task is unclear, has no deadline, feels boring, or carries a fear of getting it wrong. Stress plays a part too. When your body is on high alert, it can be harder to think through the next step.",
+        ],
+      },
+      {
+        heading: "How do you get out of ADHD paralysis?",
+        paragraphs: [
+          "The aim is to make starting easier, not to push yourself harder. These are gentle ideas to try, not a treatment plan:",
+        ],
+        list: [
+          "Shrink the first step until it feels almost too easy, like opening the document or writing one sentence",
+          "Set a timer for 5 or 10 minutes and give yourself permission to stop when it rings",
+          "Pick one task and hide the rest of the list for now",
+          "Try body doubling: work alongside someone, in person or on a video call",
+          "Change your setting: a different room, a library, or a bench outside",
+          "Write the very next step on a sticky note where you can see it",
+          "Notice the harsh inner voice and answer it the way you’d talk to a friend",
+        ],
+      },
+      {
+        heading: "Can movement and breathing help you get unstuck?",
+        paragraphs: [
+          "For many people, the freeze shows up in the body as much as in the mind. A short reset can help: a few slow breaths with a longer exhale, a quick walk, a stretch, or shaking out your hands before you begin.",
+          "Research on movement is encouraging but early. A 2025 review of small randomized trials found that physical activity improved inhibitory control, the ability to pause and hold back an automatic response, in adults with ADHD ([Yang et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11907377/)). Many of the studies were small and didn’t report blinding, so it’s a hopeful sign rather than proof that exercise ends ADHD paralysis.",
+          "For more body-based ideas, see [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/), [box breathing](/resources/box-breathing/), and [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/).",
+        ],
+      },
+      {
+        heading: "Is ADHD paralysis the same as depression or anxiety?",
+        paragraphs: [
+          "Not necessarily, though they can look alike and can happen together. Getting stuck on certain tasks is different from losing interest in most things, feeling hopeless, or feeling low most days, which can be signs of depression.",
+          "Anxiety can freeze people too, especially when there’s a fear of making mistakes. [ADHD and anxiety](/resources/adhd-and-anxiety/) explains how the two can overlap. A doctor or mental health professional can help sort out what’s going on.",
+          "If you’ve never had an ADHD evaluation and wonder whether ADHD is part of the picture, the free ASRS v1.1 screener on the [screening tools page](/screening-tools/) is a starting point to bring to a doctor, psychiatrist, or psychologist. It isn’t a diagnosis.",
+        ],
+      },
+      {
+        heading: "When should I talk to someone about feeling stuck?",
+        paragraphs: [
+          "It may help to reach out if getting stuck is costing you at work, school, or home, if you’re avoiding important things like bills or medical care, or if it comes with low mood or hopelessness.",
+          "The National Institute of Mental Health notes that therapy may not treat the core symptoms of ADHD, but adding therapy to a treatment plan can help some people better cope with daily challenges and gain confidence ([NIMH](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)).",
+          "Counseling isn’t a crisis service. If you’re thinking about harming yourself, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+      {
+        heading: "Where can I get support for ADHD paralysis in Dallas?",
+        paragraphs: [
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers [adult ADHD counseling](/adhd-therapy/) through walk and talk sessions in Dallas–Fort Worth or by [telehealth anywhere in Texas](/telehealth-counseling-texas/).",
+          "I don’t diagnose ADHD or prescribe medication. In counseling, we can look at where you get stuck, practice ways to settle your body before a task, and build simple routines that fit your life. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a low-pressure way to see if it’s a fit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ADHD paralysis a real thing?",
+        a: "It’s an informal term, not a diagnosis. Many adults with ADHD describe this kind of freeze, and it’s worth taking seriously. A doctor or counselor can help you understand what’s behind it.",
+      },
+      {
+        q: "What’s the difference between ADHD paralysis and procrastination?",
+        a: "They overlap. Procrastination usually means putting something off. People use ADHD paralysis for the stuck feeling of wanting to start and not being able to, often with stress or overwhelm underneath.",
+      },
+      {
+        q: "How do I get out of ADHD paralysis fast?",
+        a: "Pick the smallest possible first step, set a short timer, and move your body for a minute before you begin. It won’t work every time, and that’s okay. Starting again later still counts.",
+      },
+      {
+        q: "Can counseling help with ADHD paralysis?",
+        a: "Counseling can give you a steady place to understand where you get stuck and try practical changes. Results differ from person to person and there’s no guarantee. Sarah Ateia, LPC Associate, offers talk therapy only and doesn’t diagnose ADHD or prescribe.",
       },
     ],
   },
