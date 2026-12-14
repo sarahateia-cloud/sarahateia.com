@@ -104,6 +104,8 @@ The full readable text of every page is in one file: https://www.sarahateia.com/
 - [FAQ](https://www.sarahateia.com/faq/): answers about getting started, fees and packages, sessions outdoors or online, supervision, and privacy
 - [Glossary](https://www.sarahateia.com/glossary/): common counseling words in English and Arabic
 - [Crisis resources](https://www.sarahateia.com/crisis/): 24/7 crisis lines for Dallas–Fort Worth
+- [Website privacy policy](https://www.sarahateia.com/privacy/): what the site collects, booking and payment services, and consent-based analytics
+- [Website terms of use](https://www.sarahateia.com/terms/): not for emergencies, education rather than counseling, Texas-only telehealth, accessibility
 
 ## Blog (educational only, not medical advice)
 

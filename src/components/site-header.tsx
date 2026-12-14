@@ -364,7 +364,22 @@ export function SiteFooter() {
               Add this site to your Google favorites
             </a>
           </p>
-          <p className="mt-1 text-xs">© {new Date().getFullYear()} Attya LLC.</p>
+          <p className="mt-1 text-xs">
+            © {new Date().getFullYear()} Attya LLC ·{" "}
+            <a
+              href="/privacy/"
+              className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-foreground"
+            >
+              Privacy policy
+            </a>{" "}
+            ·{" "}
+            <a
+              href="/terms/"
+              className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-foreground"
+            >
+              Terms of use
+            </a>
+          </p>
         </div>
       </div>
       <div className="mx-auto max-w-6xl px-6 pb-10">

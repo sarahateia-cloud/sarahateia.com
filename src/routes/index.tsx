@@ -122,7 +122,7 @@ const FAQS = [
   },
   {
     q: "Do you take insurance?",
-    a: "No. My practice is self-pay only, and I don’t bill insurance. My standard fee is $100 per session, and reduced rates are available. Ask about them during your free consultation.",
+    a: "No. Counseling with me is self-pay only, and I don’t bill insurance. My standard fee is $100 per session, and reduced rates are available. Ask about them during your free consultation.",
   },
   {
     q: "What happens in the free consultation?",
