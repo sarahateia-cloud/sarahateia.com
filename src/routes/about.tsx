@@ -158,6 +158,10 @@ function About() {
           <li>
             National Certified Counselor (NCC) #1746909, National Board for Certified Counselors
           </li>
+          <li>
+            Passed the NCMHCE, the national clinical counseling exam (November 2026), and is
+            completing her supervised hours toward full LPC licensure
+          </li>
           <li>M.S., Psychology (Counseling &amp; Human Development), Texas Woman’s University</li>
           <li>B.S., Psychology, The University of Texas at Dallas</li>
           <li>
