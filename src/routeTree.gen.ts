@@ -45,6 +45,9 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ResourcesIndexRouteImport } from './routes/resources/index'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as ArIndexRouteImport } from './routes/ar/index'
+import { Route as StartWalkAndTalkRouteImport } from './routes/start/walk-and-talk'
+import { Route as StartPrivateCounselingRouteImport } from './routes/start/private-counseling'
+import { Route as StartOnlineTexasRouteImport } from './routes/start/online-texas'
 import { Route as ResourcesSelfReflectionRouteImport } from './routes/resources/self-reflection'
 import { Route as ResourcesCalmingGiftGuideRouteImport } from './routes/resources/calming-gift-guide'
 import { Route as ResourcesSlugRouteImport } from './routes/resources/$slug'
@@ -240,6 +243,21 @@ const ArIndexRoute = ArIndexRouteImport.update({
   path: '/ar/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StartWalkAndTalkRoute = StartWalkAndTalkRouteImport.update({
+  id: '/start/walk-and-talk',
+  path: '/start/walk-and-talk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StartPrivateCounselingRoute = StartPrivateCounselingRouteImport.update({
+  id: '/start/private-counseling',
+  path: '/start/private-counseling',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StartOnlineTexasRoute = StartOnlineTexasRouteImport.update({
+  id: '/start/online-texas',
+  path: '/start/online-texas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesSelfReflectionRoute = ResourcesSelfReflectionRouteImport.update({
   id: '/resources/self-reflection',
   path: '/resources/self-reflection',
@@ -312,6 +330,9 @@ export interface FileRoutesByFullPath {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar/': typeof ArIndexRoute
   '/blog/': typeof BlogIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -356,6 +377,9 @@ export interface FileRoutesByTo {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar': typeof ArIndexRoute
   '/blog': typeof BlogIndexRoute
   '/resources': typeof ResourcesIndexRoute
@@ -401,6 +425,9 @@ export interface FileRoutesById {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar/': typeof ArIndexRoute
   '/blog/': typeof BlogIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -447,6 +474,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar/'
     | '/blog/'
     | '/resources/'
@@ -491,6 +521,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar'
     | '/blog'
     | '/resources'
@@ -535,6 +568,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar/'
     | '/blog/'
     | '/resources/'
@@ -580,6 +616,9 @@ export interface RootRouteChildren {
   ResourcesSlugRoute: typeof ResourcesSlugRoute
   ResourcesCalmingGiftGuideRoute: typeof ResourcesCalmingGiftGuideRoute
   ResourcesSelfReflectionRoute: typeof ResourcesSelfReflectionRoute
+  StartOnlineTexasRoute: typeof StartOnlineTexasRoute
+  StartPrivateCounselingRoute: typeof StartPrivateCounselingRoute
+  StartWalkAndTalkRoute: typeof StartWalkAndTalkRoute
   ArIndexRoute: typeof ArIndexRoute
   BlogIndexRoute: typeof BlogIndexRoute
   ResourcesIndexRoute: typeof ResourcesIndexRoute
@@ -839,6 +878,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/start/walk-and-talk': {
+      id: '/start/walk-and-talk'
+      path: '/start/walk-and-talk'
+      fullPath: '/start/walk-and-talk'
+      preLoaderRoute: typeof StartWalkAndTalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/start/private-counseling': {
+      id: '/start/private-counseling'
+      path: '/start/private-counseling'
+      fullPath: '/start/private-counseling'
+      preLoaderRoute: typeof StartPrivateCounselingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/start/online-texas': {
+      id: '/start/online-texas'
+      path: '/start/online-texas'
+      fullPath: '/start/online-texas'
+      preLoaderRoute: typeof StartOnlineTexasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources/self-reflection': {
       id: '/resources/self-reflection'
       path: '/resources/self-reflection'
@@ -924,6 +984,9 @@ const rootRouteChildren: RootRouteChildren = {
   ResourcesSlugRoute: ResourcesSlugRoute,
   ResourcesCalmingGiftGuideRoute: ResourcesCalmingGiftGuideRoute,
   ResourcesSelfReflectionRoute: ResourcesSelfReflectionRoute,
+  StartOnlineTexasRoute: StartOnlineTexasRoute,
+  StartPrivateCounselingRoute: StartPrivateCounselingRoute,
+  StartWalkAndTalkRoute: StartWalkAndTalkRoute,
   ArIndexRoute: ArIndexRoute,
   BlogIndexRoute: BlogIndexRoute,
   ResourcesIndexRoute: ResourcesIndexRoute,
