@@ -3,7 +3,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
-const { render, SITE_PAGES, ARABIC_PAGES, AR_DRAFT } = await import(
+const { render, SITE_PAGES, ARABIC_PAGES, AR_DRAFT, AD_LANDING_PAGES } = await import(
   pathToFileURL("dist-ssr/entry-prerender.js").href
 );
 
@@ -258,6 +258,9 @@ const SHARE_IMAGES = {
     "Portrait of Sarah Ateia. Online counseling anywhere in Texas.",
   ],
 };
+// Ad landing pages (/start/...) share the image of the full page they summarize.
+SHARE_IMAGES["start/walk-and-talk"] = SHARE_IMAGES["walk-and-talk-therapy-dallas"];
+SHARE_IMAGES["start/online-texas"] = SHARE_IMAGES["telehealth-counseling-texas"];
 
 // Every other page (guides included) gets a plain 1200x675 photo. Google Discover only shows a
 // large preview for images at least 1200px wide, with max-image-preview:large (set in index.html):
@@ -423,6 +426,14 @@ for (const page of AR_BUILT) {
     .replace('<html lang="en">', '<html lang="ar" dir="rtl">')
     .replace('content="en_US"', 'content="ar_AR"');
   if (AR_DRAFT) doc = setAttribute(doc, 'name="robots"', "noindex, follow");
+  writeFileSync(`dist/${page.path}/index.html`, await prerender(doc, `/${page.path}`));
+}
+// Ad landing pages: built so ads have a short, focused page to open, but noindex and kept out
+// of the sitemap so they never compete in search with the full pages they summarize.
+for (const page of AD_LANDING_PAGES) {
+  mkdirSync(`dist/${page.path}`, { recursive: true });
+  const doc = setAttribute(setMeta(html, page), 'name="robots"', "noindex, follow");
+  if (!doc.includes('content="noindex, follow"')) throw new Error(`noindex missing: ${page.path}`);
   writeFileSync(`dist/${page.path}/index.html`, await prerender(doc, `/${page.path}`));
 }
 writeFileSync("dist/index.html", await prerender(html, "/"));
