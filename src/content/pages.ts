@@ -288,6 +288,10 @@ const LINK = {
     label: "What is ADHD paralysis, and how do you get unstuck?",
     href: "/resources/adhd-paralysis/",
   },
+  avoidantAttachment: {
+    label: "What is avoidant attachment, and can it change?",
+    href: "/resources/what-is-avoidant-attachment/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -2993,6 +2997,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.narcissisticAbuse,
       LINK.codependency,
       LINK.anxiousAttachment,
+      LINK.avoidantAttachment,
     ],
     title: title("Attachment Styles Explained"),
     description:
@@ -8013,7 +8018,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/what-is-anxious-attachment",
     published: "2026-12-10",
-    related: [LINK.attachment, LINK.overthinking, LINK.peoplePleasing, LINK.anxiety],
+    related: [
+      LINK.attachment,
+      LINK.avoidantAttachment,
+      LINK.overthinking,
+      LINK.peoplePleasing,
+      LINK.anxiety,
+    ],
     title: title("What Is Anxious Attachment?"),
     description:
       "What anxious attachment means, common signs and triggers, how it feels in the body, small steps toward feeling more secure, and when counseling helps.",
@@ -8251,6 +8262,138 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can counseling help with ADHD paralysis?",
         a: "Counseling can give you a steady place to understand where you get stuck and try practical changes. Results differ from person to person and there’s no guarantee. Sarah Ateia, LPC Associate, offers talk therapy only and doesn’t diagnose ADHD or prescribe.",
+      },
+    ],
+  },
+  {
+    path: "resources/what-is-avoidant-attachment",
+    published: "2026-12-17",
+    related: [LINK.attachment, LINK.anxiousAttachment, LINK.regulation, LINK.menTherapy],
+    title: title("What Is Avoidant Attachment?"),
+    description:
+      "What avoidant attachment means, common signs in adults, why people pull away when things get close, small steps toward closeness, and when counseling helps.",
+    eyebrow: "Relationships",
+    heading: "What is avoidant attachment, and can it change?",
+    intro:
+      "Avoidant attachment is a pattern of leaning on yourself and pulling back when a relationship starts to feel too close. It can change. It isn’t a diagnosis or a sign that someone doesn’t care, and many people grow more comfortable with closeness through self-awareness, safe relationships, and small steps.",
+    takeaways: [
+      "Avoidant attachment is a relationship pattern, not a diagnosis or a character flaw.",
+      "Common signs include valuing independence over vulnerability, handling hard feelings alone, and pulling back when someone gets close.",
+      "People with this pattern can feel love and want close relationships. Closeness may just feel uncomfortable or risky.",
+      "It often starts in childhood, but later experiences like hard relationships can shape it too.",
+      "Noticing the urge to withdraw, naming feelings, and taking small steps with safe people are good places to start.",
+    ],
+    blocks: [
+      {
+        heading: "What does avoidant attachment mean?",
+        paragraphs: [
+          "Avoidant attachment describes a way some people handle closeness. You may value your independence, feel most at ease solving problems on your own, and feel uneasy when someone wants to talk about feelings or lean on you.",
+          "It’s one of four commonly described attachment styles, along with secure, anxious, and disorganized. You can read about all four in [how attachment styles affect relationships](/resources/attachment-styles-in-relationships/). Most people don’t fit neatly into one style, and you may feel more open with a close friend than with a partner.",
+        ],
+      },
+      {
+        heading: "What are the signs of avoidant attachment in adults?",
+        paragraphs: [
+          "Signs of avoidant attachment often center on keeping some distance when emotions are involved. Cleveland Clinic lists several of these ([Cleveland Clinic](https://health.clevelandclinic.org/avoidant-attachment-style)). Relating to a few of them doesn’t mean something is wrong with you:",
+        ],
+        list: [
+          "Valuing independence more than emotional openness",
+          "Finding it hard to trust others when feelings are involved",
+          "Pulling back when someone gets too close",
+          "Relying on yourself for emotional support",
+          "Feeling uncomfortable sharing feelings or saying what you need",
+        ],
+      },
+      {
+        heading: "Do people with avoidant attachment feel love?",
+        paragraphs: [
+          "Yes. A common myth is that people with this pattern don’t want relationships. Cleveland Clinic notes that a person with avoidant attachment can feel love and can want close relationships. Closeness may simply feel uncomfortable, overwhelming, or risky, so the urge to step back shows up even when they care.",
+        ],
+      },
+      {
+        heading: "What causes avoidant attachment?",
+        paragraphs: [
+          "Avoidant attachment is thought to form in childhood when emotional needs were often missed or when showing feelings wasn’t welcome. A child who learns that reaching out doesn’t bring comfort may learn to rely on themselves instead.",
+          "Childhood isn’t the whole story. Cleveland Clinic notes it can also develop later, after trauma or a series of painful relationships. This isn’t about blaming your family or yourself. Pulling back may once have been a smart way to protect yourself.",
+        ],
+      },
+      {
+        heading: "What triggers avoidant attachment?",
+        paragraphs: [
+          "Avoidant attachment is often triggered by moments that ask for more closeness than feels safe. Cleveland Clinic points to times of stress, being pressured to give or receive support, and being asked to share deep feelings. Common moments include:",
+        ],
+        list: [
+          "A partner wanting to talk about the relationship or the future",
+          "Someone asking for more time together or more check-ins",
+          "Being asked how you really feel, especially during a hard time",
+          "Someone leaning on you heavily for comfort",
+          "Conflict that seems to call for a long emotional conversation",
+        ],
+      },
+      {
+        heading: "How does avoidant attachment feel in the body?",
+        paragraphs: [
+          "Many people notice it as a wish to get some air: restlessness, tension in the shoulders or jaw, a sudden urge to leave the room, or going quiet and numb in the middle of a hard talk. The body may be reading closeness as pressure, even when part of you wants to stay.",
+          "Settling your body first can make it easier to stay in the conversation. A research review linked slow breathing with feeling more relaxed and less anxious ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). [Box breathing](/resources/box-breathing/) and these [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/) are simple ones to try.",
+        ],
+      },
+      {
+        heading: "Can avoidant attachment change?",
+        paragraphs: [
+          "Yes, it can. Attachment styles describe tendencies, not fixed traits. Research suggests that most people’s sense of security in a relationship rises and falls over time rather than staying exactly the same ([Girme et al., 2018](https://doi.org/10.1037/pspi0000115)).",
+          "Cleveland Clinic notes that change takes time, starting with self-awareness and recognizing your own patterns, and that therapy can help if it’s something you want to work on.",
+        ],
+      },
+      {
+        heading: "How do you become more comfortable with closeness?",
+        paragraphs: [
+          "Becoming more comfortable with closeness usually happens in small steps, not one big leap. You don’t have to give up your independence. The goal is to have room for both. A few places to start:",
+        ],
+        list: [
+          "Notice the urge to pull back, and name it to yourself before you act on it.",
+          "Put a word to what you feel. A simple feelings list or feelings wheel can help when it all feels blank.",
+          "Ask for a short pause instead of leaving: “I need 20 minutes, then I want to come back to this.”",
+          "Share one small thing at a time with someone who feels safe, and notice how it goes.",
+          "Take care of your body with sleep, movement, and time outside, so stress has less of a grip.",
+          "Write down when you felt the urge to withdraw and what helped you stay.",
+        ],
+      },
+      {
+        heading: "What if you love someone with avoidant attachment?",
+        paragraphs: [
+          "If your partner tends to pull away, it can help to remember that their need for space usually isn’t a verdict on you. Calm, specific requests often land better than pressure, and giving space with a clear plan to reconnect can help both of you feel safer. If you tend to reach for more closeness when they step back, [anxious attachment](/resources/what-is-anxious-attachment/) explains the other side of that loop.",
+          "Space and coldness aren’t the same as control or harm, though. If someone uses silence, threats, or isolation to control you, or you feel afraid of them, your safety comes first. In an emergency, call 911. The National Domestic Violence Hotline is open 24/7 at 1-800-799-7233, or text START to 88788. If someone might check your phone or computer, use a device they can’t get to. This guide on [healing after an abusive relationship](/resources/healing-after-an-abusive-relationship/) has more on safety and recovery.",
+        ],
+      },
+      {
+        heading: "Can counseling help with avoidant attachment?",
+        paragraphs: [
+          "Counseling can give you a steady, low-pressure place to notice your patterns, put feelings into words, and practice staying present when things get close. It may be worth reaching out if pulling away keeps costing you relationships you care about or leaves you feeling alone. Results differ from person to person.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers person-centered, practical talk therapy that pays attention to both thoughts and the body. Some people find it easier to talk side by side on a walk than face to face. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth](/telehealth-counseling-texas/) if you’re in Texas at the time of the session, in English or Arabic. If privacy matters, it’s worth talking through which setting feels safest for you. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is avoidant attachment a mental illness?",
+        a: "No. Avoidant attachment is a way to describe a relationship pattern, not a diagnosis. If you’re worried about how you’re feeling or relating to others, a qualified health care provider can help you sort out what’s going on.",
+      },
+      {
+        q: "What’s the difference between avoidant and fearful-avoidant attachment?",
+        a: "Avoidant attachment usually means staying comfortable with distance and leaning on yourself. Fearful-avoidant, also called disorganized, means wanting closeness and fearing it at the same time, so a person may move toward someone and then pull away.",
+      },
+      {
+        q: "Do people with avoidant attachment miss their partners?",
+        a: "Often, yes. Needing space isn’t the same as not caring. Some people notice their feelings more once there’s distance, because the pressure of closeness has eased.",
+      },
+      {
+        q: "How do I talk to a partner with avoidant attachment?",
+        a: "Keep it calm and specific, start with “I,” and pick a low-pressure moment, like during a walk or a drive. Asking for one clear thing, such as a short check-in each evening, often works better than a long talk about the relationship.",
+      },
+      {
+        q: "Can I have a healthy relationship with avoidant attachment?",
+        a: "Yes, many people do. Honest talks about how much space each person needs, steady follow-through, and a plan for reconnecting after time apart can all support a healthy relationship.",
       },
     ],
   },
