@@ -21,6 +21,19 @@ sarahateia.com is **cited** (linked as a source), **named** (Sarah mentioned, no
 
 Baseline: not yet taken (first check due Monday 2026-12-07, after the new guides are indexed).
 
+## Monthly numbers check (same day as the prompts above)
+
+Free, first-party reports replace most paid AI-tracking tools:
+
+- **Google Search Console > Performance > Generative AI** (clicks, CTR and impressions from AI
+  Overviews and AI Mode, plus "Query groups": the topics she appears for). Clicks and CTR were added
+  Dec 1 2026. Note the top 5 query groups; any group with impressions but no matching guide is the
+  next article.
+- **Bing Webmaster Tools > AI Performance** (Copilot and Bing AI citations, grounding queries).
+  Grounding queries that aren't in the prompt table above get added to it.
+- Google's December 2026 core update was preannounced Nov 24. Don't change titles or pages in
+  reaction to ranking swings until two weeks after it finishes rolling out.
+
 ## What's on the site (done)
 
 - llms.txt (every listed page, enforced by the build) and llms-full.txt (full readable text).
@@ -29,6 +42,8 @@ Baseline: not yet taken (first check due Monday 2026-12-07, after the new guides
   author, dates and `citation` list, sources linked inline.
 - Consistent entity: "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S", Irving TX,
   (972) 482-9526 on every page and in schema.
+- Footer link adds the site to a visitor's Google **favorites** (formerly "preferred sources",
+  renamed Dec 1 2026; shows the site more often in Top Stories, AI Mode and AI Overviews for them).
 - IndexNow submits every sitemap URL after deploy (Bing, Copilot and ChatGPT search use Bing's index).
 
 ## Biggest remaining levers (off-site; need Don's OK before anything goes public)

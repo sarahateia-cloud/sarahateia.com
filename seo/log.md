@@ -79,3 +79,14 @@ again for 28 days.
 - LPC Associate guide (LPC-A variants at #7–13): title and description now say LPC-A; FAQs on
   LPC-A, LPC-S and who can supervise an associate.
 - Grounding guide: FAQ "What are the 5 grounding techniques?" (#91 for that query).
+
+## 2026-12-12: Newest SEO/AEO changes (Oct–Dec 2026) checked
+
+- Google renamed "preferred sources" to **favorites** (Dec 1). Footer deep link moved to
+  `google.com/preferences/favorites?q=sarahateia.com`, text "Add this site to your Google favorites".
+- Search Console's Generative AI report now has clicks, CTR and query groups; Bing has an AI
+  Performance report. Both added to the monthly check in `seo/AEO.md`.
+- Checked, nothing to do: generative AI controls (site wants inclusion, no nosnippet), back-button
+  hijacking policy (analytics only uses replaceState to clean the address, no extra history
+  entries), hyphenated URLs, schema.org 30.1 (nothing for counseling), Search profiles (need 10K
+  followers), December 2026 core update (preannounced; no action).

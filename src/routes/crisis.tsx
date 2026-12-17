@@ -155,8 +155,8 @@ function Crisis() {
             </a>
           </div>
           <p className="mt-6 text-sm leading-relaxed text-cta-foreground/90">
-            My practice doesn’t provide emergency services, and calls and messages may not be
-            answered right away. Please use the resources on this page instead.
+            I don’t provide emergency services, and calls and messages may not be answered right
+            away. Please use the resources on this page instead.
           </p>
           <p
             lang="ar"
@@ -177,7 +177,7 @@ function Crisis() {
 
         <p className="mt-14 text-xs leading-relaxed text-muted-foreground">
           Last reviewed {LAST_REVIEWED}. Numbers can change. If one doesn’t connect, call or text
-          988. These organizations are independent of my practice.
+          988. These organizations are independent of me.
         </p>
       </main>
 

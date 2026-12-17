@@ -218,9 +218,9 @@ function NewClients() {
           <p className="font-serif text-xl text-foreground">Your right to a Good Faith Estimate</p>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
             You have the right to receive a Good Faith Estimate explaining how much your care will
-            cost. Because my practice is self-pay, you’ll receive one in writing before services
-            begin, and you can ask for one at any time. If you receive a bill that is at least $400
-            more than your estimate, you can dispute it. Learn more at{" "}
+            cost. Because counseling with me is self-pay, you’ll receive one in writing before
+            services begin, and you can ask for one at any time. If you receive a bill that is at
+            least $400 more than your estimate, you can dispute it. Learn more at{" "}
             <a href="https://www.cms.gov/nosurprises" className="underline underline-offset-4">
               cms.gov/nosurprises
             </a>{" "}

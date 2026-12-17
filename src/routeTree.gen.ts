@@ -13,11 +13,13 @@ import { Route as YoungAdultCounselingRouteImport } from './routes/young-adult-c
 import { Route as WalkAndTalkTherapyDallasRouteImport } from './routes/walk-and-talk-therapy-dallas'
 import { Route as TraumaTherapyDallasRouteImport } from './routes/trauma-therapy-dallas'
 import { Route as ToolsRouteImport } from './routes/tools'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TelehealthCounselingTexasRouteImport } from './routes/telehealth-counseling-texas'
 import { Route as TelehealthCounselingRouteImport } from './routes/telehealth-counseling'
 import { Route as SelfCareToolkitRouteImport } from './routes/self-care-toolkit'
 import { Route as ScreeningToolsRouteImport } from './routes/screening-tools'
 import { Route as ReferralPartnersRouteImport } from './routes/referral-partners'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as NewClientsRouteImport } from './routes/new-clients'
 import { Route as NarcissisticAbuseRecoveryRouteImport } from './routes/narcissistic-abuse-recovery'
 import { Route as MentalHealthWorkshopsDallasRouteImport } from './routes/mental-health-workshops-dallas'
@@ -43,6 +45,9 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ResourcesIndexRouteImport } from './routes/resources/index'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as ArIndexRouteImport } from './routes/ar/index'
+import { Route as StartWalkAndTalkRouteImport } from './routes/start/walk-and-talk'
+import { Route as StartPrivateCounselingRouteImport } from './routes/start/private-counseling'
+import { Route as StartOnlineTexasRouteImport } from './routes/start/online-texas'
 import { Route as ResourcesSelfReflectionRouteImport } from './routes/resources/self-reflection'
 import { Route as ResourcesCalmingGiftGuideRouteImport } from './routes/resources/calming-gift-guide'
 import { Route as ResourcesSlugRouteImport } from './routes/resources/$slug'
@@ -71,6 +76,11 @@ const ToolsRoute = ToolsRouteImport.update({
   path: '/tools',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TelehealthCounselingTexasRoute =
   TelehealthCounselingTexasRouteImport.update({
     id: '/telehealth-counseling-texas',
@@ -95,6 +105,11 @@ const ScreeningToolsRoute = ScreeningToolsRouteImport.update({
 const ReferralPartnersRoute = ReferralPartnersRouteImport.update({
   id: '/referral-partners',
   path: '/referral-partners',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NewClientsRoute = NewClientsRouteImport.update({
@@ -228,6 +243,21 @@ const ArIndexRoute = ArIndexRouteImport.update({
   path: '/ar/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StartWalkAndTalkRoute = StartWalkAndTalkRouteImport.update({
+  id: '/start/walk-and-talk',
+  path: '/start/walk-and-talk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StartPrivateCounselingRoute = StartPrivateCounselingRouteImport.update({
+  id: '/start/private-counseling',
+  path: '/start/private-counseling',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StartOnlineTexasRoute = StartOnlineTexasRouteImport.update({
+  id: '/start/online-texas',
+  path: '/start/online-texas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesSelfReflectionRoute = ResourcesSelfReflectionRouteImport.update({
   id: '/resources/self-reflection',
   path: '/resources/self-reflection',
@@ -283,11 +313,13 @@ export interface FileRoutesByFullPath {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -298,6 +330,9 @@ export interface FileRoutesByFullPath {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar/': typeof ArIndexRoute
   '/blog/': typeof BlogIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -325,11 +360,13 @@ export interface FileRoutesByTo {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -340,6 +377,9 @@ export interface FileRoutesByTo {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar': typeof ArIndexRoute
   '/blog': typeof BlogIndexRoute
   '/resources': typeof ResourcesIndexRoute
@@ -368,11 +408,13 @@ export interface FileRoutesById {
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
+  '/privacy': typeof PrivacyRoute
   '/referral-partners': typeof ReferralPartnersRoute
   '/screening-tools': typeof ScreeningToolsRoute
   '/self-care-toolkit': typeof SelfCareToolkitRoute
   '/telehealth-counseling': typeof TelehealthCounselingRoute
   '/telehealth-counseling-texas': typeof TelehealthCounselingTexasRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
   '/trauma-therapy-dallas': typeof TraumaTherapyDallasRoute
   '/walk-and-talk-therapy-dallas': typeof WalkAndTalkTherapyDallasRoute
@@ -383,6 +425,9 @@ export interface FileRoutesById {
   '/resources/$slug': typeof ResourcesSlugRoute
   '/resources/calming-gift-guide': typeof ResourcesCalmingGiftGuideRoute
   '/resources/self-reflection': typeof ResourcesSelfReflectionRoute
+  '/start/online-texas': typeof StartOnlineTexasRoute
+  '/start/private-counseling': typeof StartPrivateCounselingRoute
+  '/start/walk-and-talk': typeof StartWalkAndTalkRoute
   '/ar/': typeof ArIndexRoute
   '/blog/': typeof BlogIndexRoute
   '/resources/': typeof ResourcesIndexRoute
@@ -412,11 +457,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -427,6 +474,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar/'
     | '/blog/'
     | '/resources/'
@@ -454,11 +504,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -469,6 +521,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar'
     | '/blog'
     | '/resources'
@@ -496,11 +551,13 @@ export interface FileRouteTypes {
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
+    | '/privacy'
     | '/referral-partners'
     | '/screening-tools'
     | '/self-care-toolkit'
     | '/telehealth-counseling'
     | '/telehealth-counseling-texas'
+    | '/terms'
     | '/tools'
     | '/trauma-therapy-dallas'
     | '/walk-and-talk-therapy-dallas'
@@ -511,6 +568,9 @@ export interface FileRouteTypes {
     | '/resources/$slug'
     | '/resources/calming-gift-guide'
     | '/resources/self-reflection'
+    | '/start/online-texas'
+    | '/start/private-counseling'
+    | '/start/walk-and-talk'
     | '/ar/'
     | '/blog/'
     | '/resources/'
@@ -539,11 +599,13 @@ export interface RootRouteChildren {
   MentalHealthWorkshopsDallasRoute: typeof MentalHealthWorkshopsDallasRoute
   NarcissisticAbuseRecoveryRoute: typeof NarcissisticAbuseRecoveryRoute
   NewClientsRoute: typeof NewClientsRoute
+  PrivacyRoute: typeof PrivacyRoute
   ReferralPartnersRoute: typeof ReferralPartnersRoute
   ScreeningToolsRoute: typeof ScreeningToolsRoute
   SelfCareToolkitRoute: typeof SelfCareToolkitRoute
   TelehealthCounselingRoute: typeof TelehealthCounselingRoute
   TelehealthCounselingTexasRoute: typeof TelehealthCounselingTexasRoute
+  TermsRoute: typeof TermsRoute
   ToolsRoute: typeof ToolsRoute
   TraumaTherapyDallasRoute: typeof TraumaTherapyDallasRoute
   WalkAndTalkTherapyDallasRoute: typeof WalkAndTalkTherapyDallasRoute
@@ -554,6 +616,9 @@ export interface RootRouteChildren {
   ResourcesSlugRoute: typeof ResourcesSlugRoute
   ResourcesCalmingGiftGuideRoute: typeof ResourcesCalmingGiftGuideRoute
   ResourcesSelfReflectionRoute: typeof ResourcesSelfReflectionRoute
+  StartOnlineTexasRoute: typeof StartOnlineTexasRoute
+  StartPrivateCounselingRoute: typeof StartPrivateCounselingRoute
+  StartWalkAndTalkRoute: typeof StartWalkAndTalkRoute
   ArIndexRoute: typeof ArIndexRoute
   BlogIndexRoute: typeof BlogIndexRoute
   ResourcesIndexRoute: typeof ResourcesIndexRoute
@@ -589,6 +654,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/telehealth-counseling-texas': {
       id: '/telehealth-counseling-texas'
       path: '/telehealth-counseling-texas'
@@ -622,6 +694,13 @@ declare module '@tanstack/react-router' {
       path: '/referral-partners'
       fullPath: '/referral-partners'
       preLoaderRoute: typeof ReferralPartnersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/new-clients': {
@@ -799,6 +878,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/start/walk-and-talk': {
+      id: '/start/walk-and-talk'
+      path: '/start/walk-and-talk'
+      fullPath: '/start/walk-and-talk'
+      preLoaderRoute: typeof StartWalkAndTalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/start/private-counseling': {
+      id: '/start/private-counseling'
+      path: '/start/private-counseling'
+      fullPath: '/start/private-counseling'
+      preLoaderRoute: typeof StartPrivateCounselingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/start/online-texas': {
+      id: '/start/online-texas'
+      path: '/start/online-texas'
+      fullPath: '/start/online-texas'
+      preLoaderRoute: typeof StartOnlineTexasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources/self-reflection': {
       id: '/resources/self-reflection'
       path: '/resources/self-reflection'
@@ -867,11 +967,13 @@ const rootRouteChildren: RootRouteChildren = {
   MentalHealthWorkshopsDallasRoute: MentalHealthWorkshopsDallasRoute,
   NarcissisticAbuseRecoveryRoute: NarcissisticAbuseRecoveryRoute,
   NewClientsRoute: NewClientsRoute,
+  PrivacyRoute: PrivacyRoute,
   ReferralPartnersRoute: ReferralPartnersRoute,
   ScreeningToolsRoute: ScreeningToolsRoute,
   SelfCareToolkitRoute: SelfCareToolkitRoute,
   TelehealthCounselingRoute: TelehealthCounselingRoute,
   TelehealthCounselingTexasRoute: TelehealthCounselingTexasRoute,
+  TermsRoute: TermsRoute,
   ToolsRoute: ToolsRoute,
   TraumaTherapyDallasRoute: TraumaTherapyDallasRoute,
   WalkAndTalkTherapyDallasRoute: WalkAndTalkTherapyDallasRoute,
@@ -882,6 +984,9 @@ const rootRouteChildren: RootRouteChildren = {
   ResourcesSlugRoute: ResourcesSlugRoute,
   ResourcesCalmingGiftGuideRoute: ResourcesCalmingGiftGuideRoute,
   ResourcesSelfReflectionRoute: ResourcesSelfReflectionRoute,
+  StartOnlineTexasRoute: StartOnlineTexasRoute,
+  StartPrivateCounselingRoute: StartPrivateCounselingRoute,
+  StartWalkAndTalkRoute: StartWalkAndTalkRoute,
   ArIndexRoute: ArIndexRoute,
   BlogIndexRoute: BlogIndexRoute,
   ResourcesIndexRoute: ResourcesIndexRoute,

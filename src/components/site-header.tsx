@@ -355,16 +355,31 @@ export function SiteFooter() {
             </a>
           </p>
           <p className="text-xs">
-            {/* Google's "preferred sources" deep link (plain link, no Google script):
-                https://developers.google.com/search/docs/appearance/preferred-sources */}
+            {/* Google "favorites" deep link (renamed from "preferred sources" Dec 1 2026; plain
+                link, no Google script): https://developers.google.com/search/docs/appearance/preferred-sources */}
             <a
-              href="https://www.google.com/preferences/source?q=sarahateia.com"
+              href="https://www.google.com/preferences/favorites?q=sarahateia.com"
               className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-foreground"
             >
-              Add this site as a preferred source on Google
+              Add this site to your Google favorites
             </a>
           </p>
-          <p className="mt-1 text-xs">© {new Date().getFullYear()} Attya LLC.</p>
+          <p className="mt-1 text-xs">
+            © {new Date().getFullYear()} Attya LLC ·{" "}
+            <a
+              href="/privacy/"
+              className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-foreground"
+            >
+              Privacy policy
+            </a>{" "}
+            ·{" "}
+            <a
+              href="/terms/"
+              className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors hover:text-foreground"
+            >
+              Terms of use
+            </a>
+          </p>
         </div>
       </div>
       <div className="mx-auto max-w-6xl px-6 pb-10">

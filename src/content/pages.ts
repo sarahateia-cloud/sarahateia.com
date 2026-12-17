@@ -233,6 +233,14 @@ const LINK = {
     label: "What is seasonal depression?",
     href: "/resources/seasonal-depression/",
   },
+  newYear: {
+    label: "Mental health New Year’s resolutions that stick",
+    href: "/resources/new-year-mental-health-resolutions/",
+  },
+  collegeStress: {
+    label: "College student stress and counseling",
+    href: "/resources/college-student-stress/",
+  },
   holidayStress: { label: "How to cope with holiday stress", href: "/resources/holiday-stress/" },
   highFunctioning: {
     label: "What is high-functioning anxiety?",
@@ -276,10 +284,21 @@ const LINK = {
     label: "What is anxious attachment, and can it change?",
     href: "/resources/what-is-anxious-attachment/",
   },
+  adhdParalysis: {
+    label: "What is ADHD paralysis, and how do you get unstuck?",
+    href: "/resources/adhd-paralysis/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
-const title = (keyword: string) => `${keyword} | Sarah Ateia, LPC Associate`;
+// Keep titles under 60 characters so Google doesn't cut them off. Long keywords
+// get a shorter ending; the supervisor disclosure stays in the page itself.
+const title = (keyword: string) => {
+  const full = `${keyword} | Sarah Ateia, LPC Associate`;
+  if (full.length <= 60) return full;
+  const short = `${keyword} | Sarah Ateia`;
+  return short.length <= 60 ? short : keyword;
+};
 const PUBLISHED = "2026-11-05";
 
 export const TOPICS: ContentPage[] = [
@@ -630,6 +649,7 @@ export const TOPICS: ContentPage[] = [
       LINK.familyBoundaries,
       LINK.lifeTransitions,
       LINK.menTherapy,
+      LINK.collegeStress,
     ],
     title: "Therapist for Young Adults in Dallas, TX",
     description:
@@ -2203,7 +2223,7 @@ export const CITY_PAGES: ContentPage[] = [
     related: [LINK.holisticCounseling, LINK.depression, LINK.arabic, LINK.telehealth],
     title: title("Sliding Scale Counseling in Farmers Branch, TX"),
     description:
-      "Sliding scale counseling for Farmers Branch, TX: online sessions from home or walk and talk in nearby Irving, for anxiety, depression and stress. Free 15-min call.",
+      "Sliding scale counseling in Farmers Branch, TX. Online from home or walk and talk in nearby Irving, for anxiety, depression and stress. Free 15-min call.",
     eyebrow: "Farmers Branch, TX",
     heading: "Counseling in Farmers Branch, TX.",
     intro:
@@ -2848,6 +2868,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.screening,
       LINK.selfCare,
       LINK.adhdWomen,
+      LINK.adhdParalysis,
     ],
     title: title("ADHD Strategies for Adults"),
     description:
@@ -4192,7 +4213,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/therapy-for-young-adults",
     published: "2026-11-19",
-    related: [LINK.youngAdult, LINK.anxiety, LINK.depression, LINK.consultation],
+    related: [
+      LINK.youngAdult,
+      LINK.anxiety,
+      LINK.depression,
+      LINK.consultation,
+      LINK.collegeStress,
+    ],
     title: title("Therapy for Young Adults"),
     description:
       "Is therapy right for your young adult? Signs it may help, how to bring it up, privacy after 18, and when therapy alone isn’t enough.",
@@ -5926,7 +5953,15 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/adhd-burnout",
     published: "2026-11-24",
-    related: [LINK.adhdTherapy, LINK.burnout, LINK.rsd, LINK.adhdAnxiety, LINK.regulation],
+    related: [
+      LINK.adhdTherapy,
+      LINK.burnout,
+      LINK.rsd,
+      LINK.adhdAnxiety,
+      LINK.regulation,
+      LINK.adhdParalysis,
+      LINK.collegeStress,
+    ],
     title: title("ADHD Burnout: Signs & Recovery"),
     description:
       "What ADHD burnout is, common signs, how it differs from depression and job burnout, what early research says, and gentle ways to recover.",
@@ -6036,6 +6071,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.anxietyOrStress,
       LINK.holidayStress,
       LINK.overthinking,
+      LINK.newYear,
     ],
     title: title("Stress Management in Dallas"),
     description:
@@ -6549,7 +6585,14 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/seasonal-depression",
     published: "2026-11-27",
-    related: [LINK.depression, LINK.holidayStress, LINK.outdoor, LINK.burnout, LINK.selfCare],
+    related: [
+      LINK.depression,
+      LINK.holidayStress,
+      LINK.outdoor,
+      LINK.burnout,
+      LINK.selfCare,
+      LINK.newYear,
+    ],
     title: title("Seasonal Depression in Texas"),
     description:
       "Seasonal depression (SAD) explained: signs, how it differs from the winter blues, what research says helps, and support in Dallas or online in Texas.",
@@ -6638,7 +6681,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/holiday-stress",
     published: "2026-11-27",
-    related: [LINK.stress, LINK.familyBoundaries, LINK.seasonalDepression, LINK.boxBreathing],
+    related: [
+      LINK.stress,
+      LINK.familyBoundaries,
+      LINK.seasonalDepression,
+      LINK.boxBreathing,
+      LINK.newYear,
+    ],
     title: title("Holiday Stress: Coping Tips"),
     description:
       "Why the holidays feel stressful, what a national survey found, and calm, practical ways to cope with money, family, and grief over the season.",
@@ -6716,6 +6765,156 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What’s the difference between holiday stress and seasonal depression?",
         a: "Holiday stress is tied to the events of the season and usually eases afterward. Seasonal depression is linked to shorter daylight and tends to last for months and return each year. A health care provider can help you tell them apart.",
+      },
+    ],
+  },
+  {
+    path: "resources/new-year-mental-health-resolutions",
+    published: "2026-12-17",
+    related: [
+      LINK.stress,
+      LINK.burnout,
+      LINK.overthinking,
+      LINK.seasonalDepression,
+      LINK.holidayStress,
+    ],
+    title: title("Mental Health Resolutions"),
+    description:
+      "How many people plan a mental health resolution, why big goals fade by February, and small, realistic ways to look after your mind this year.",
+    eyebrow: "Stress",
+    heading: "How do you make a mental health New Year’s resolution that sticks?",
+    intro:
+      "A new year can feel like a fresh start, and also like pressure to fix everything at once. Mental health goals tend to last when they’re small, specific, and kind to you, rather than a big promise to “be less anxious.”",
+    takeaways: [
+      "In a December 2025 poll for the American Psychiatric Association, 38% of U.S. adults planned a mental health resolution for 2026, up 5% from the year before.",
+      "Younger adults were most likely: 58% of people ages 18 to 34 planned one.",
+      "Money (59%) and uncertainty about the year ahead (53%) were the most common worries going into 2026.",
+      "Small, specific habits are easier to keep than big promises.",
+      "A missed day isn’t failure. Starting again is part of the plan.",
+    ],
+    blocks: [
+      {
+        heading: "How common are mental health resolutions?",
+        paragraphs: [
+          "In a Morning Consult poll of 2,208 adults for the American Psychiatric Association (Dec. 2–3, 2025), 38% said they planned a mental health resolution for 2026, up 5% from the year before. That put mental health just behind physical fitness (44%) and financial goals (42%) ([American Psychiatric Association, 2026](https://psychiatry.org/news-room/news-releases/more-americans-plan-mental-health-resolutions-2026)).",
+          "The same poll found the top worries heading into the year were personal finances (59%), uncertainty about the next year (53%), and current events (49%) ([American Psychiatric Association, 2026](https://psychiatry.org/news-room/news-releases/more-americans-plan-mental-health-resolutions-2026)).",
+        ],
+      },
+      {
+        heading: "Why do big resolutions fade?",
+        paragraphs: [
+          "Goals like “stop worrying” or “be happier” are hard to act on because there’s no clear first step. When the goal is vague, one rough week can make it feel like you already failed.",
+          "It usually works better to pick one small action you can do on a hard day, not just a good one.",
+        ],
+      },
+      {
+        heading: "Small mental health goals that are easier to keep",
+        list: [
+          "Take a 10-minute walk outside three days a week",
+          "Keep the same wake-up time most days",
+          "Practice [box breathing](/resources/box-breathing/) for one minute before work",
+          "Set a short daily “worry time” instead of worrying all day ([how to stop overthinking](/resources/how-to-stop-overthinking/))",
+          "Text one friend each week",
+          "Put your phone in another room for the first 30 minutes after waking",
+        ],
+      },
+      {
+        heading: "What if I fall off track?",
+        paragraphs: [
+          "Most people do. Instead of starting over in a year, start again the next day. Notice what got in the way, like a busy week or poor sleep, and make the step smaller.",
+          "If you’re worn out before the year even starts, read [burnout vs. depression](/resources/burnout-vs-depression/). If low mood comes back every winter, it may be [seasonal depression](/resources/seasonal-depression/).",
+        ],
+      },
+      {
+        heading: "Is starting counseling a good New Year’s goal?",
+        paragraphs: [
+          "It can be. Counseling gives you a set time each week to work on what matters to you, with someone helping you stay on track.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers walk and talk sessions in Dallas–Fort Worth and [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. You can start with a [free 15-minute consultation](/resources/free-counseling-consultation/). Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a good mental health New Year’s resolution?",
+        a: "One that’s small and specific, like a 10-minute walk three times a week or a set bedtime, rather than a broad goal like “be less stressed.”",
+      },
+      {
+        q: "How many people make mental health resolutions?",
+        a: "In a December 2025 American Psychiatric Association poll, 38% of U.S. adults planned a mental health resolution for 2026, including 58% of adults ages 18 to 34.",
+      },
+      {
+        q: "What should I do if I break my resolution?",
+        a: "Start again the next day with a smaller step. A missed day is normal and doesn’t undo your progress.",
+      },
+    ],
+  },
+  {
+    path: "resources/college-student-stress",
+    published: "2026-12-17",
+    related: [LINK.youngAdult, LINK.anxiety, LINK.adhdBurnout, LINK.overthinking, LINK.newYear],
+    title: title("College Student Stress"),
+    description:
+      "How common anxiety and depression are among college students, signs stress is building at the start of a semester, and where to get support in Texas.",
+    eyebrow: "Young adults",
+    heading: "How can college students cope with stress?",
+    intro:
+      "A new semester brings new classes, deadlines, money worries, and sometimes a new city. Feeling stressed is common. What helps most is noticing early when stress starts affecting sleep, focus, or friendships, and getting support before it piles up.",
+    takeaways: [
+      "In the 2024–2025 Healthy Minds Study, 37% of college students reported moderate to severe depression symptoms and 32% reported moderate to severe anxiety.",
+      "About 1 in 4 students said they felt isolated from others.",
+      "Those numbers have improved for three years in a row, but many students are still struggling.",
+      "Campus counseling centers are a good first step, and many refer students to local counselors for ongoing support.",
+      "Sleep, movement, and staying connected help, and so does talking to someone early.",
+    ],
+    blocks: [
+      {
+        heading: "How common is stress and anxiety in college?",
+        paragraphs: [
+          "In the Healthy Minds Study 2024–2025 Data Report, 37% of students reported moderate to severe depressive symptoms, 32% reported moderate to severe anxiety, and about 1 in 4 felt isolated from others ([Healthy Minds Study, 2025](https://healthpolicy.ucla.edu/our-work/publications/healthy-minds-study-2024-2025-data-report)).",
+          "The report notes these rates have improved for the third year in a row ([Healthy Minds Study, 2025](https://healthpolicy.ucla.edu/our-work/publications/healthy-minds-study-2024-2025-data-report)). That’s good news, and it also means a lot of students are still carrying a heavy load.",
+        ],
+      },
+      {
+        heading: "Signs stress is building",
+        list: [
+          "Trouble falling or staying asleep",
+          "Putting off work you used to manage, or freezing when you sit down to start",
+          "Skipping classes, meals, or plans with friends",
+          "Constant worry about grades, money, or what comes after graduation",
+          "Feeling far from home or like you don’t fit in",
+        ],
+      },
+      {
+        heading: "What helps at the start of a semester",
+        list: [
+          "Write every major deadline from your syllabi in one calendar the first week",
+          "Break big assignments into 25-minute steps",
+          "Keep a regular sleep time, even on weekends",
+          "Get outside or move your body most days",
+          "Join one group, class, or study session where you’ll see the same people each week",
+          "Use [grounding](/resources/grounding-techniques-for-anxiety/) or [box breathing](/resources/box-breathing/) before exams",
+        ],
+      },
+      {
+        heading: "Where can college students get counseling?",
+        paragraphs: [
+          "Start with your campus counseling center. Many offer short-term sessions at no extra cost and can refer you to a local counselor if you want ongoing support.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, works with [young adults](/young-adult-counseling/) on anxiety, low mood, focus, and life changes. Sessions are walk and talk in Dallas–Fort Worth or [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it normal to feel anxious at the start of a semester?",
+        a: "Yes. New classes, deadlines, and routines are stressful. It’s worth getting support if anxiety keeps you from sleeping, studying, or going to class.",
+      },
+      {
+        q: "How many college students have anxiety?",
+        a: "In the 2024–2025 Healthy Minds Study, 32% of students reported moderate to severe anxiety and 37% reported moderate to severe depression symptoms.",
+      },
+      {
+        q: "Can I see a counselor off campus as a student?",
+        a: "Yes. Many students see a local counselor, especially for ongoing support. Your campus center can often share names, or you can contact a counselor directly.",
       },
     ],
   },
@@ -7594,7 +7793,7 @@ export const ARTICLES: ContentPage[] = [
     ],
     title: title("What Is Codependency?"),
     description:
-      "What codependency means in a relationship: common signs, where it comes from, how it feels in the body, small steps toward balance, and when counseling helps.",
+      "What codependency means: common signs, where it comes from, how it feels in the body, small steps toward balance and when counseling helps.",
     eyebrow: "Relationships",
     heading: "What is codependency in a relationship?",
     intro:
@@ -7935,6 +8134,123 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I have a healthy relationship with anxious attachment?",
         a: "Yes, many people do. Honest talks, steady follow-through from both people, and time for your own friends and interests can all support a healthy relationship.",
+      },
+    ],
+  },
+  {
+    path: "resources/adhd-paralysis",
+    published: "2026-12-14",
+    related: [
+      LINK.adhdTherapy,
+      LINK.adhdBurnout,
+      LINK.adhdAnxiety,
+      LINK.regulation,
+      LINK.screening,
+    ],
+    title: title("ADHD Paralysis: What Helps"),
+    description:
+      "What ADHD paralysis means, why adults with ADHD can freeze before a task, what research says, and simple body-based ways to get unstuck.",
+    eyebrow: "ADHD",
+    heading: "What is ADHD paralysis, and how do you get unstuck?",
+    intro:
+      "ADHD paralysis is a name many adults use for feeling frozen in front of a task: you know what needs doing, you may even want to do it, but you can’t make yourself start. It isn’t a formal diagnosis, and getting unstuck usually comes from smaller first steps, a calmer body, and outside structure rather than more willpower.",
+    takeaways: [
+      "ADHD paralysis is an informal term for getting stuck before starting, choosing, or finishing a task. It isn’t a diagnosis.",
+      "It often shows up when a task feels too big, too boring, too unclear, or when there are too many choices at once.",
+      "In a small 2014 study of 54 undergraduates, inattention symptoms, not impulsivity, were linked to general procrastination.",
+      "Tiny first steps, short timers, body doubling, and a minute of movement are practical ways many people get going.",
+      "If feeling stuck comes with low mood or hopelessness, or lasts for weeks, talk to a doctor or counselor.",
+    ],
+    blocks: [
+      {
+        heading: "What does ADHD paralysis mean?",
+        paragraphs: [
+          "ADHD paralysis isn’t a medical term. People use it to describe a freeze that can happen when your brain can’t sort out where to begin. You might stare at a to-do list, scroll your phone, or bounce between small jobs while the important one sits untouched.",
+          "It isn’t laziness. Many adults with ADHD describe a gap between knowing what to do and being able to do it, and that gap can bring a lot of shame. Understanding the freeze is often the first step to easing it.",
+        ],
+      },
+      {
+        heading: "What does ADHD paralysis feel like?",
+        paragraphs: ["Everyone’s experience is different. People often describe:"],
+        list: [
+          "Knowing exactly what to do but not being able to start",
+          "Freezing when there are too many tasks or choices, and doing none of them",
+          "Getting stuck on the first step of something you care about, like an email or a form",
+          "Waiting for the “right” mood, time, or energy before starting",
+          "Feeling tense, restless, or heavy in your body when you think about the task",
+          "A wave of guilt or self-criticism afterward",
+        ],
+      },
+      {
+        heading: "Why do people with ADHD get stuck?",
+        paragraphs: [
+          "There’s no single cause, and research on “ADHD paralysis” as its own idea is limited. Studies on procrastination give some clues. In a 2014 study of 54 undergraduate students, inattention symptoms were linked to general procrastination, while impulsivity was not ([Niermann and Scheres, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC6878228/)). The authors called their findings preliminary, and the students were screened with a questionnaire rather than diagnosed.",
+          "Many people notice they freeze more when a task is unclear, has no deadline, feels boring, or carries a fear of getting it wrong. Stress plays a part too. When your body is on high alert, it can be harder to think through the next step.",
+        ],
+      },
+      {
+        heading: "How do you get out of ADHD paralysis?",
+        paragraphs: [
+          "The aim is to make starting easier, not to push yourself harder. These are gentle ideas to try, not a treatment plan:",
+        ],
+        list: [
+          "Shrink the first step until it feels almost too easy, like opening the document or writing one sentence",
+          "Set a timer for 5 or 10 minutes and give yourself permission to stop when it rings",
+          "Pick one task and hide the rest of the list for now",
+          "Try body doubling: work alongside someone, in person or on a video call",
+          "Change your setting: a different room, a library, or a bench outside",
+          "Write the very next step on a sticky note where you can see it",
+          "Notice the harsh inner voice and answer it the way you’d talk to a friend",
+        ],
+      },
+      {
+        heading: "Can movement and breathing help you get unstuck?",
+        paragraphs: [
+          "For many people, the freeze shows up in the body as much as in the mind. A short reset can help: a few slow breaths with a longer exhale, a quick walk, a stretch, or shaking out your hands before you begin.",
+          "Research on movement is encouraging but early. A 2025 review of small randomized trials found that physical activity improved inhibitory control, the ability to pause and hold back an automatic response, in adults with ADHD ([Yang et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11907377/)). Many of the studies were small and didn’t report blinding, so it’s a hopeful sign rather than proof that exercise ends ADHD paralysis.",
+          "For more body-based ideas, see [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/), [box breathing](/resources/box-breathing/), and [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/).",
+        ],
+      },
+      {
+        heading: "Is ADHD paralysis the same as depression or anxiety?",
+        paragraphs: [
+          "Not necessarily, though they can look alike and can happen together. Getting stuck on certain tasks is different from losing interest in most things, feeling hopeless, or feeling low most days, which can be signs of depression.",
+          "Anxiety can freeze people too, especially when there’s a fear of making mistakes. [ADHD and anxiety](/resources/adhd-and-anxiety/) explains how the two can overlap. A doctor or mental health professional can help sort out what’s going on.",
+          "If you’ve never had an ADHD evaluation and wonder whether ADHD is part of the picture, the free ASRS v1.1 screener on the [screening tools page](/screening-tools/) is a starting point to bring to a doctor, psychiatrist, or psychologist. It isn’t a diagnosis.",
+        ],
+      },
+      {
+        heading: "When should I talk to someone about feeling stuck?",
+        paragraphs: [
+          "It may help to reach out if getting stuck is costing you at work, school, or home, if you’re avoiding important things like bills or medical care, or if it comes with low mood or hopelessness.",
+          "The National Institute of Mental Health notes that therapy may not treat the core symptoms of ADHD, but adding therapy to a treatment plan can help some people better cope with daily challenges and gain confidence ([NIMH](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)).",
+          "Counseling isn’t a crisis service. If you’re thinking about harming yourself, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+      {
+        heading: "Where can I get support for ADHD paralysis in Dallas?",
+        paragraphs: [
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers [adult ADHD counseling](/adhd-therapy/) through walk and talk sessions in Dallas–Fort Worth or by [telehealth anywhere in Texas](/telehealth-counseling-texas/).",
+          "I don’t diagnose ADHD or prescribe medication. In counseling, we can look at where you get stuck, practice ways to settle your body before a task, and build simple routines that fit your life. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a low-pressure way to see if it’s a fit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ADHD paralysis a real thing?",
+        a: "It’s an informal term, not a diagnosis. Many adults with ADHD describe this kind of freeze, and it’s worth taking seriously. A doctor or counselor can help you understand what’s behind it.",
+      },
+      {
+        q: "What’s the difference between ADHD paralysis and procrastination?",
+        a: "They overlap. Procrastination usually means putting something off. People use ADHD paralysis for the stuck feeling of wanting to start and not being able to, often with stress or overwhelm underneath.",
+      },
+      {
+        q: "How do I get out of ADHD paralysis fast?",
+        a: "Pick the smallest possible first step, set a short timer, and move your body for a minute before you begin. It won’t work every time, and that’s okay. Starting again later still counts.",
+      },
+      {
+        q: "Can counseling help with ADHD paralysis?",
+        a: "Counseling can give you a steady place to understand where you get stuck and try practical changes. Results differ from person to person and there’s no guarantee. Sarah Ateia, LPC Associate, offers talk therapy only and doesn’t diagnose ADHD or prescribe.",
       },
     ],
   },
