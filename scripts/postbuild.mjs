@@ -93,14 +93,14 @@ const PAGES = [
     graph: crumbs(["Privacy policy", `${SITE}/privacy/`]),
     title: "Website Privacy Policy | Sarah Ateia, LPC Associate",
     description:
-      "What sarahateia.com collects and why: the call-back form, Calendly booking, Stripe payments, and Google Analytics only if you accept. No health details, no selling.",
+      "What sarahateia.com collects: call-back form, Calendly booking, Stripe payments, and Google Analytics only if you accept. No health details, no selling.",
   },
   {
     path: "terms",
     graph: crumbs(["Terms of use", `${SITE}/terms/`]),
     title: "Website Terms of Use | Sarah Ateia, LPC Associate",
     description:
-      "Terms for using sarahateia.com: not for emergencies, education rather than counseling, Texas-only telehealth, fees and cancellations, accessibility, and Texas law.",
+      "Terms for using sarahateia.com: not for emergencies, education not counseling, Texas-only telehealth, fees and cancellations, accessibility and Texas law.",
   },
   {
     path: "screening-tools",

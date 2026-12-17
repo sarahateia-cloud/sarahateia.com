@@ -275,7 +275,14 @@ const LINK = {
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
-const title = (keyword: string) => `${keyword} | Sarah Ateia, LPC Associate`;
+// Keep titles under 60 characters so Google doesn't cut them off. Long keywords
+// get a shorter ending; the supervisor disclosure stays in the page itself.
+const title = (keyword: string) => {
+  const full = `${keyword} | Sarah Ateia, LPC Associate`;
+  if (full.length <= 60) return full;
+  const short = `${keyword} | Sarah Ateia`;
+  return short.length <= 60 ? short : keyword;
+};
 const PUBLISHED = "2026-11-05";
 
 export const TOPICS: ContentPage[] = [
@@ -2189,7 +2196,7 @@ export const CITY_PAGES: ContentPage[] = [
     related: [LINK.holisticCounseling, LINK.depression, LINK.arabic, LINK.telehealth],
     title: title("Sliding Scale Counseling in Farmers Branch, TX"),
     description:
-      "Sliding scale counseling for Farmers Branch, TX: online sessions from home or walk and talk in nearby Irving, for anxiety, depression and stress. Free 15-min call.",
+      "Sliding scale counseling in Farmers Branch, TX. Online from home or walk and talk in nearby Irving, for anxiety, depression and stress. Free 15-min call.",
     eyebrow: "Farmers Branch, TX",
     heading: "Counseling in Farmers Branch, TX.",
     intro:
@@ -7381,7 +7388,7 @@ export const ARTICLES: ContentPage[] = [
     ],
     title: title("What Is Codependency?"),
     description:
-      "What codependency means in a relationship: common signs, where it comes from, how it feels in the body, small steps toward balance, and when counseling helps.",
+      "What codependency means: common signs, where it comes from, how it feels in the body, small steps toward balance and when counseling helps.",
     eyebrow: "Relationships",
     heading: "What is codependency in a relationship?",
     intro:
