@@ -233,6 +233,14 @@ const LINK = {
     label: "What is seasonal depression?",
     href: "/resources/seasonal-depression/",
   },
+  newYear: {
+    label: "Mental health New Year’s resolutions that stick",
+    href: "/resources/new-year-mental-health-resolutions/",
+  },
+  collegeStress: {
+    label: "College student stress and counseling",
+    href: "/resources/college-student-stress/",
+  },
   holidayStress: { label: "How to cope with holiday stress", href: "/resources/holiday-stress/" },
   highFunctioning: {
     label: "What is high-functioning anxiety?",
@@ -617,6 +625,7 @@ export const TOPICS: ContentPage[] = [
       LINK.familyBoundaries,
       LINK.lifeTransitions,
       LINK.menTherapy,
+      LINK.collegeStress,
     ],
     title: "Therapist for Young Adults in Dallas, TX",
     description:
@@ -4159,7 +4168,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/therapy-for-young-adults",
     published: "2026-11-19",
-    related: [LINK.youngAdult, LINK.anxiety, LINK.depression, LINK.consultation],
+    related: [
+      LINK.youngAdult,
+      LINK.anxiety,
+      LINK.depression,
+      LINK.consultation,
+      LINK.collegeStress,
+    ],
     title: title("Therapy for Young Adults"),
     description:
       "Is therapy right for your young adult? Signs it may help, how to bring it up, privacy after 18, and when therapy alone isn’t enough.",
@@ -5898,6 +5913,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.adhdAnxiety,
       LINK.regulation,
       LINK.adhdParalysis,
+      LINK.collegeStress,
     ],
     title: title("ADHD Burnout: Signs & Recovery"),
     description:
@@ -6008,6 +6024,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.anxietyOrStress,
       LINK.holidayStress,
       LINK.overthinking,
+      LINK.newYear,
     ],
     title: title("Stress Management in Dallas"),
     description:
@@ -6521,7 +6538,14 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/seasonal-depression",
     published: "2026-11-27",
-    related: [LINK.depression, LINK.holidayStress, LINK.outdoor, LINK.burnout, LINK.selfCare],
+    related: [
+      LINK.depression,
+      LINK.holidayStress,
+      LINK.outdoor,
+      LINK.burnout,
+      LINK.selfCare,
+      LINK.newYear,
+    ],
     title: title("Seasonal Depression in Texas"),
     description:
       "Seasonal depression (SAD) explained: signs, how it differs from the winter blues, what research says helps, and support in Dallas or online in Texas.",
@@ -6610,7 +6634,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/holiday-stress",
     published: "2026-11-27",
-    related: [LINK.stress, LINK.familyBoundaries, LINK.seasonalDepression, LINK.boxBreathing],
+    related: [
+      LINK.stress,
+      LINK.familyBoundaries,
+      LINK.seasonalDepression,
+      LINK.boxBreathing,
+      LINK.newYear,
+    ],
     title: title("Holiday Stress: Coping Tips"),
     description:
       "Why the holidays feel stressful, what a national survey found, and calm, practical ways to cope with money, family, and grief over the season.",
@@ -6688,6 +6718,156 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What’s the difference between holiday stress and seasonal depression?",
         a: "Holiday stress is tied to the events of the season and usually eases afterward. Seasonal depression is linked to shorter daylight and tends to last for months and return each year. A health care provider can help you tell them apart.",
+      },
+    ],
+  },
+  {
+    path: "resources/new-year-mental-health-resolutions",
+    published: "2026-12-17",
+    related: [
+      LINK.stress,
+      LINK.burnout,
+      LINK.overthinking,
+      LINK.seasonalDepression,
+      LINK.holidayStress,
+    ],
+    title: title("Mental Health Resolutions"),
+    description:
+      "How many people plan a mental health resolution, why big goals fade by February, and small, realistic ways to look after your mind this year.",
+    eyebrow: "Stress",
+    heading: "How do you make a mental health New Year’s resolution that sticks?",
+    intro:
+      "A new year can feel like a fresh start, and also like pressure to fix everything at once. Mental health goals tend to last when they’re small, specific, and kind to you, rather than a big promise to “be less anxious.”",
+    takeaways: [
+      "In a December 2025 poll for the American Psychiatric Association, 38% of U.S. adults planned a mental health resolution for 2026, up 5% from the year before.",
+      "Younger adults were most likely: 58% of people ages 18 to 34 planned one.",
+      "Money (59%) and uncertainty about the year ahead (53%) were the most common worries going into 2026.",
+      "Small, specific habits are easier to keep than big promises.",
+      "A missed day isn’t failure. Starting again is part of the plan.",
+    ],
+    blocks: [
+      {
+        heading: "How common are mental health resolutions?",
+        paragraphs: [
+          "In a Morning Consult poll of 2,208 adults for the American Psychiatric Association (Dec. 2–3, 2025), 38% said they planned a mental health resolution for 2026, up 5% from the year before. That put mental health just behind physical fitness (44%) and financial goals (42%) ([American Psychiatric Association, 2026](https://psychiatry.org/news-room/news-releases/more-americans-plan-mental-health-resolutions-2026)).",
+          "The same poll found the top worries heading into the year were personal finances (59%), uncertainty about the next year (53%), and current events (49%) ([American Psychiatric Association, 2026](https://psychiatry.org/news-room/news-releases/more-americans-plan-mental-health-resolutions-2026)).",
+        ],
+      },
+      {
+        heading: "Why do big resolutions fade?",
+        paragraphs: [
+          "Goals like “stop worrying” or “be happier” are hard to act on because there’s no clear first step. When the goal is vague, one rough week can make it feel like you already failed.",
+          "It usually works better to pick one small action you can do on a hard day, not just a good one.",
+        ],
+      },
+      {
+        heading: "Small mental health goals that are easier to keep",
+        list: [
+          "Take a 10-minute walk outside three days a week",
+          "Keep the same wake-up time most days",
+          "Practice [box breathing](/resources/box-breathing/) for one minute before work",
+          "Set a short daily “worry time” instead of worrying all day ([how to stop overthinking](/resources/how-to-stop-overthinking/))",
+          "Text one friend each week",
+          "Put your phone in another room for the first 30 minutes after waking",
+        ],
+      },
+      {
+        heading: "What if I fall off track?",
+        paragraphs: [
+          "Most people do. Instead of starting over in a year, start again the next day. Notice what got in the way, like a busy week or poor sleep, and make the step smaller.",
+          "If you’re worn out before the year even starts, read [burnout vs. depression](/resources/burnout-vs-depression/). If low mood comes back every winter, it may be [seasonal depression](/resources/seasonal-depression/).",
+        ],
+      },
+      {
+        heading: "Is starting counseling a good New Year’s goal?",
+        paragraphs: [
+          "It can be. Counseling gives you a set time each week to work on what matters to you, with someone helping you stay on track.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers walk and talk sessions in Dallas–Fort Worth and [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. You can start with a [free 15-minute consultation](/resources/free-counseling-consultation/). Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a good mental health New Year’s resolution?",
+        a: "One that’s small and specific, like a 10-minute walk three times a week or a set bedtime, rather than a broad goal like “be less stressed.”",
+      },
+      {
+        q: "How many people make mental health resolutions?",
+        a: "In a December 2025 American Psychiatric Association poll, 38% of U.S. adults planned a mental health resolution for 2026, including 58% of adults ages 18 to 34.",
+      },
+      {
+        q: "What should I do if I break my resolution?",
+        a: "Start again the next day with a smaller step. A missed day is normal and doesn’t undo your progress.",
+      },
+    ],
+  },
+  {
+    path: "resources/college-student-stress",
+    published: "2026-12-17",
+    related: [LINK.youngAdult, LINK.anxiety, LINK.adhdBurnout, LINK.overthinking, LINK.newYear],
+    title: title("College Student Stress"),
+    description:
+      "How common anxiety and depression are among college students, signs stress is building at the start of a semester, and where to get support in Texas.",
+    eyebrow: "Young adults",
+    heading: "How can college students cope with stress?",
+    intro:
+      "A new semester brings new classes, deadlines, money worries, and sometimes a new city. Feeling stressed is common. What helps most is noticing early when stress starts affecting sleep, focus, or friendships, and getting support before it piles up.",
+    takeaways: [
+      "In the 2024–2025 Healthy Minds Study, 37% of college students reported moderate to severe depression symptoms and 32% reported moderate to severe anxiety.",
+      "About 1 in 4 students said they felt isolated from others.",
+      "Those numbers have improved for three years in a row, but many students are still struggling.",
+      "Campus counseling centers are a good first step, and many refer students to local counselors for ongoing support.",
+      "Sleep, movement, and staying connected help, and so does talking to someone early.",
+    ],
+    blocks: [
+      {
+        heading: "How common is stress and anxiety in college?",
+        paragraphs: [
+          "In the Healthy Minds Study 2024–2025 Data Report, 37% of students reported moderate to severe depressive symptoms, 32% reported moderate to severe anxiety, and about 1 in 4 felt isolated from others ([Healthy Minds Study, 2025](https://healthpolicy.ucla.edu/our-work/publications/healthy-minds-study-2024-2025-data-report)).",
+          "The report notes these rates have improved for the third year in a row ([Healthy Minds Study, 2025](https://healthpolicy.ucla.edu/our-work/publications/healthy-minds-study-2024-2025-data-report)). That’s good news, and it also means a lot of students are still carrying a heavy load.",
+        ],
+      },
+      {
+        heading: "Signs stress is building",
+        list: [
+          "Trouble falling or staying asleep",
+          "Putting off work you used to manage, or freezing when you sit down to start",
+          "Skipping classes, meals, or plans with friends",
+          "Constant worry about grades, money, or what comes after graduation",
+          "Feeling far from home or like you don’t fit in",
+        ],
+      },
+      {
+        heading: "What helps at the start of a semester",
+        list: [
+          "Write every major deadline from your syllabi in one calendar the first week",
+          "Break big assignments into 25-minute steps",
+          "Keep a regular sleep time, even on weekends",
+          "Get outside or move your body most days",
+          "Join one group, class, or study session where you’ll see the same people each week",
+          "Use [grounding](/resources/grounding-techniques-for-anxiety/) or [box breathing](/resources/box-breathing/) before exams",
+        ],
+      },
+      {
+        heading: "Where can college students get counseling?",
+        paragraphs: [
+          "Start with your campus counseling center. Many offer short-term sessions at no extra cost and can refer you to a local counselor if you want ongoing support.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, works with [young adults](/young-adult-counseling/) on anxiety, low mood, focus, and life changes. Sessions are walk and talk in Dallas–Fort Worth or [telehealth anywhere in Texas](/telehealth-counseling-texas/), in English or Arabic. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it normal to feel anxious at the start of a semester?",
+        a: "Yes. New classes, deadlines, and routines are stressful. It’s worth getting support if anxiety keeps you from sleeping, studying, or going to class.",
+      },
+      {
+        q: "How many college students have anxiety?",
+        a: "In the 2024–2025 Healthy Minds Study, 32% of students reported moderate to severe anxiety and 37% reported moderate to severe depression symptoms.",
+      },
+      {
+        q: "Can I see a counselor off campus as a student?",
+        a: "Yes. Many students see a local counselor, especially for ongoing support. Your campus center can often share names, or you can contact a counselor directly.",
       },
     ],
   },
