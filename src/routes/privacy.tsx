@@ -102,6 +102,13 @@ function Privacy() {
                 The site saves your Accept or Reject choice in your browser so it doesn’t ask again.
                 That stays on your device and isn’t sent to me.
               </p>
+              <p>
+                If you arrive through a referral link from a doctor’s office (a link ending in
+                “?ref=” and the office’s name), your browser keeps that office’s name only until you
+                close the tab. If you then request a consultation, the office name is sent with your
+                request so I know who pointed you my way. I don’t share anything back with the
+                office.
+              </p>
             </>
           ),
         },
