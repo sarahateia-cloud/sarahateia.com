@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { makeReferralCode, referralLink } from "@/lib/referral-code";
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { Phone } from "lucide-react";
@@ -299,6 +300,8 @@ const CHOICE_CLASS =
  */
 function ReferralForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [partnerLink, setPartnerLink] = useState("");
+  const [copied, setCopied] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [fieldError, setFieldError] = useState<{ field: string; message: string } | null>(null);
@@ -358,6 +361,9 @@ function ReferralForm() {
       return;
     }
 
+    // The partner's own link code, made from their practice name (or their name if blank).
+    const code = makeReferralCode(organization || name);
+
     setSubmitting(true);
     setError(null);
     try {
@@ -376,6 +382,7 @@ function ReferralForm() {
             "Referral partner",
             profession && `Profession: ${profession}`,
             organization && `Practice or clinic: ${organization}`,
+            code && `Referral link code: ${code}`,
           ]
             .filter(Boolean)
             .join(". "),
@@ -385,6 +392,7 @@ function ReferralForm() {
       });
       const result = await res.json().catch(() => ({}));
       if (!res.ok || !result.ok) throw new Error(result.error ?? "Submission failed.");
+      setPartnerLink(code ? referralLink(code) : "");
       setSubmitted(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
@@ -401,6 +409,38 @@ function ReferralForm() {
         <p className="mt-2 text-base text-muted-foreground">
           I’ll call you at the time you suggested, usually within one business day.
         </p>
+        {partnerLink && (
+          <div className="mt-5 text-left">
+            <p className="text-base text-foreground">
+              Your office’s link to share with anyone who’d like to reach me:
+            </p>
+            <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+              <input
+                readOnly
+                value={partnerLink}
+                aria-label="Your referral link"
+                onFocus={(e) => e.currentTarget.select()}
+                className="min-h-12 w-full rounded-xl border border-input bg-card px-3 text-[1rem] text-foreground"
+              />
+              <button
+                type="button"
+                onClick={() => {
+                  navigator.clipboard
+                    ?.writeText(partnerLink)
+                    .then(() => setCopied(true))
+                    .catch(() => setCopied(false));
+                }}
+                className="min-h-12 shrink-0 rounded-xl border border-input bg-card px-4 text-base font-semibold text-foreground hover:border-foreground"
+              >
+                {copied ? "Copied" : "Copy link"}
+              </button>
+            </div>
+            <p className="mt-2 text-sm text-muted-foreground">
+              The person reaches out to me themselves. Please don’t send me their name or contact
+              details.
+            </p>
+          </div>
+        )}
       </div>
     );
   }

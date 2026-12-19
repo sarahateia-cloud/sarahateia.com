@@ -1,5 +1,7 @@
 import { Outlet, Link, createRootRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
 import { Analytics } from "@/components/analytics";
+import { captureReferralCode } from "@/lib/referral-code";
 
 function NotFoundComponent() {
   return (
@@ -29,6 +31,11 @@ export const Route = createRootRoute({
 });
 
 function RootComponent() {
+  // Keeps a referral partner's ?ref= code for this tab, so a consultation request can carry it.
+  useEffect(() => {
+    captureReferralCode();
+  }, []);
+
   return (
     <>
       <a

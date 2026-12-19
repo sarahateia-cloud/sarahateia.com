@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
+import { getReferralCode } from "@/lib/referral-code";
 import type { ReactNode } from "react";
 import {
   Dialog,
@@ -109,8 +110,15 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
     const heardOther = String(formData.get("heard_about_other") ?? "").trim();
     const heardChoiceValue = String(formData.get("heard_about") ?? "");
     // "Other" carries the visitor's short note, so the Sheet's one column shows the whole answer.
+    // A provider referral carries the office name, so Sarah can see which offices send people.
+    const referredBy = String(formData.get("referred_by") ?? "").trim();
     const heardAbout =
-      heardChoiceValue === "Other" && heardOther ? `Other: ${heardOther}` : heardChoiceValue;
+      heardChoiceValue === "Other" && heardOther
+        ? `Other: ${heardOther}`
+        : heardChoiceValue === "Doctor or provider referral" && referredBy
+          ? `Provider referral: ${referredBy}`
+          : heardChoiceValue;
+    const referralCode = getReferralCode();
     setPhoneError(null);
     setEmailError(null);
     setMethodError(null);
@@ -173,12 +181,15 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
           session_type: sessionType,
           best_time: formData.get("best_time"),
           heard_about: heardAbout,
+          // The partner link this visitor arrived through, if any (a practice-name code).
+          referral_code: referralCode,
           // The Sheet's old "reason" column gets the two choices, so they show up even before
           // the script saves contact_method and session_type in columns of their own.
           reason: [
             `Reach by: ${contactMethod}`,
             sessionType && `Session type: ${sessionType}`,
             heardAbout && `Heard about me: ${heardAbout}`,
+            referralCode && `Referral link: ${referralCode}`,
           ]
             .filter(Boolean)
             .join(". "),
@@ -393,6 +404,17 @@ export function ConsultationForm({ onSent }: { onSent?: () => void }) {
             type="text"
             maxLength={60}
             placeholder="A podcast, a flyer, a coworker…"
+            className={INPUT_CLASS}
+          />
+        </Field>
+      )}
+      {heardChoice === "Doctor or provider referral" && (
+        <Field label="Which office or provider?" optional>
+          <input
+            name="referred_by"
+            type="text"
+            maxLength={80}
+            placeholder="Office or doctor's name"
             className={INPUT_CLASS}
           />
         </Field>
