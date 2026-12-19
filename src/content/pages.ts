@@ -447,7 +447,7 @@ export const TOPICS: ContentPage[] = [
     ],
     title: "Walk and Talk Therapy in Dallas | Outdoor Therapy",
     description:
-      "Walk and talk therapy for Dallas and outdoor therapy on a trail in Irving, TX. How sessions, privacy, weather, and getting started work.",
+      "Walk and talk therapy in Dallas: nature-based counseling outdoors in Irving, TX, for anxiety, stress, and relationship issues. How sessions work.",
     eyebrow: "Walk and talk therapy",
     heading: "Walk and talk therapy in Dallas.",
     intro:
@@ -464,6 +464,7 @@ export const TOPICS: ContentPage[] = [
         heading: "Who is walk and talk therapy for?",
         paragraphs: [
           "Walk and talk therapy is for adults who want counseling in a setting that feels less formal than an office, and you don’t need to be fit or sporty to try it.",
+          "People often choose it when they’re dealing with current anxiety and stress, or with relationship issues: a partner, family, friends, or a breakup. These are individual sessions, not couples counseling, and we talk about what’s going on in your relationships while we walk.",
           "Sessions are open to adults across Dallas–Fort Worth, including Irving, Las Colinas, Dallas, Fort Worth, Arlington, Grand Prairie, Carrollton, Coppell, and Plano. The pace is gentle, and we can sit the whole time.",
           "Not sure the outdoors suits you? Read [is outdoor counseling right for you?](/resources/is-outdoor-counseling-right-for-you/)",
         ],
@@ -487,6 +488,22 @@ export const TOPICS: ContentPage[] = [
       {
         q: "What is walk and talk therapy?",
         a: "Walk and talk therapy is counseling while walking side by side outdoors, instead of sitting across from each other in an office. If walking isn’t comfortable, we sit on a bench or blanket instead. It’s the same counseling, just outside.",
+      },
+      {
+        q: "Is walk and talk therapy the same as nature therapy?",
+        a: "Walk and talk therapy is one kind of nature-based counseling: regular talk therapy held outdoors, on a trail or in a park, instead of in an office. Some people call it nature therapy, outdoor therapy, or ecotherapy. My sessions are talk therapy outside, not a separate wilderness or adventure program.",
+      },
+      {
+        q: "Is walk and talk therapy good for anxiety?",
+        a: "Walk and talk therapy can be a good fit for current anxiety and stress, because some people find it easier to talk while moving side by side than while sitting face to face. A [large review](https://doi.org/10.1136/bjsports-2022-106195) found physical activity was linked with lower anxiety symptoms, though results vary from person to person and nothing is guaranteed. See [anxiety therapy in Dallas](/anxiety-therapy-dallas/).",
+      },
+      {
+        q: "Can walk and talk therapy help with relationship issues?",
+        a: "Yes, you can work on relationship issues in walk and talk therapy. Sessions are individual, so we focus on your side of things: patterns with a partner, family, or friends, boundaries, a breakup, or feeling stuck in the same arguments. Read [how attachment styles affect relationships](/resources/attachment-styles-in-relationships/).",
+      },
+      {
+        q: "Who offers walk and talk therapy in Irving, TX?",
+        a: "I’m Sarah Ateia, an LPC Associate supervised by Don Zablosky, LPC-S, and I offer walk and talk therapy in Irving, TX, usually at Sam Houston Trail Park, in English or Arabic. Sessions are $100, self-pay, and start with a free 15-minute call. See [counseling in Irving](/counseling-irving-tx/).",
       },
       {
         q: "Where do in-person sessions take place?",
@@ -1775,7 +1792,8 @@ export const CITY_PAGES: ContentPage[] = [
           "[Depression and low mood](/depression-counseling-dallas/)",
           "[Adult ADHD](/adhd-therapy/)",
           "[Young adult transitions](/young-adult-counseling/)",
-          "Burnout, relationship patterns, and self-esteem",
+          "Relationship issues with a partner, family, or friends ([attachment styles in relationships](/resources/attachment-styles-in-relationships/))",
+          "Burnout and self-esteem",
         ],
       },
       {
@@ -1808,6 +1826,10 @@ export const CITY_PAGES: ContentPage[] = [
       },
     ],
     faqs: [
+      {
+        q: "Who is a walk and talk therapist in Irving, TX?",
+        a: "I’m Sarah Ateia, an LPC Associate supervised by Don Zablosky, LPC-S, and I offer walk and talk therapy in Irving, TX: counseling outdoors on a trail, usually at Sam Houston Trail Park, for adults dealing with anxiety, stress, or relationship issues. Sessions are in English or Arabic, $100 self-pay, and start with a free 15-minute call. See [walk and talk therapy in Dallas](/walk-and-talk-therapy-dallas/).",
+      },
       {
         q: "Where do in-person sessions in Irving take place?",
         a: "In-person sessions in Irving usually take place at Sam Houston Trail Park. If another quiet park is easier for you, we can choose one together. I don’t see clients in an office.",
