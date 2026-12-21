@@ -11,17 +11,19 @@ export const SITE_ORIGIN = "https://www.sarahateia.com";
 
 /** "Center for Integrative Psychiatry, PLLC" -> "center-for-integrative-psychiatry" */
 export function makeReferralCode(name: string) {
-  return name
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    // Drop business suffixes so links stay short: "Smith Family Medicine, PLLC" -> "smith-family-medicine".
-    .replace(/[,.]?\s+(pllc|llc|pa|p\.a\.|inc|md|pc|ltd)\.?\s*$/i, "")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 40)
-    .replace(/-+$/g, "");
+  return (
+    name
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/&/g, " and ")
+      // Drop business suffixes so links stay short: "Smith Family Medicine, PLLC" -> "smith-family-medicine".
+      .replace(/[,.]?\s+(pllc|llc|pa|p\.a\.|inc|md|pc|ltd)\.?\s*$/i, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "")
+      .slice(0, 40)
+      .replace(/-+$/g, "")
+  );
 }
 
 export function referralLink(code: string) {

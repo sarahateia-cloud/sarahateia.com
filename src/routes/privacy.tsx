@@ -69,8 +69,9 @@ function Privacy() {
           body: (
             <>
               <p>
-                Booking buttons open Calendly, which collects your name, email, and phone number to
-                schedule a time. Calendly has its own{" "}
+                Free-call requests go through the form on this site. Session booking links for
+                existing clients may open Calendly, which collects your name, email, and phone
+                number to schedule a time. Calendly has its own{" "}
                 <A href="https://calendly.com/privacy">privacy policy</A>.
               </p>
               <p>

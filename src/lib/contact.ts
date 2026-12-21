@@ -1,11 +1,12 @@
 export const PHONE_DISPLAY = "(972) 482-9526";
 export const PHONE_HREF = "tel:+19724829526";
-// Free 15-minute phone consultation on Calendly. Change days and hours in Calendly, not here.
+// Free 15-minute consultation on Calendly. No longer linked from the site (12/2026): new
+// inquiries use the request form so they all land in one sheet. Kept for reference.
 export const BOOKING_URL = "https://calendly.com/attya-llc/consultation";
 
-// Shown under the free-call buttons. Open times live in Calendly; other times are by text.
+// Shown under the free-call buttons. New inquiries go through the request form, not Calendly.
 export const CONSULT_HOURS =
-  "Book instantly online, or text (972) 482-9526 if you need a different time.";
+  "Send a quick request and I'll reach out to set a time. You can also text (972) 482-9526.";
 
 // 50-minute existing-client session on Calendly. Change days and hours in Calendly, not here.
 // Empty string shows "Text to book" instead.

@@ -102,7 +102,7 @@ const FEES = [
 const STEPS = [
   {
     title: "Reach out",
-    body: `Pick a time online, call ${PHONE_DISPLAY}, or leave your details and I’ll call you back.`,
+    body: `Send a quick request online or call ${PHONE_DISPLAY}, and I’ll reach out to set a time.`,
   },
   {
     title: "Free 15-minute consultation",

@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { CalendarDays, MessageSquare, Phone } from "lucide-react";
 import { ConsultationButton } from "@/components/consultation-dialog";
 import {
-  BOOKING_URL,
   CONSULT_HOURS,
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -14,14 +13,12 @@ import {
 } from "@/lib/contact";
 import { BUTTON } from "@/components/ds/buttons";
 
-/** Opens the free consultation booking page on Calendly in a new tab. */
+/**
+ * Opens the free-call request form. Requests land in Sarah's sheet and she reaches out to set a
+ * time, so every new inquiry is in one place instead of split across Calendly.
+ */
 export function BookCallLink({ className, children }: { className: string; children: ReactNode }) {
-  return (
-    <a href={BOOKING_URL} target="_blank" rel="noopener" className={className}>
-      {children}
-      <span className="sr-only"> (opens Calendly in a new tab)</span>
-    </a>
-  );
+  return <ConsultationButton className={className}>{children}</ConsultationButton>;
 }
 
 const QUIET_LINK =
@@ -51,12 +48,10 @@ export function BookingActions({
         </a>
       </div>
       <p className="text-sm text-muted-foreground">{CONSULT_HOURS}</p>
-      {requestHref ? (
-        <a href={requestHref} className={BUTTON.cta} data-booking="">
-          Request a Call
+      {requestHref && (
+        <a href={requestHref} className={QUIET_LINK} data-booking="">
+          Or fill out the form below
         </a>
-      ) : (
-        <ConsultationButton className={QUIET_LINK}>Or ask me to call you</ConsultationButton>
       )}
     </div>
   );

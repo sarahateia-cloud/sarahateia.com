@@ -41,7 +41,6 @@ export const AR_UI = {
   draftBanner: "مسودة: النص العربي بانتظار مراجعة سارة قبل النشر.",
   draftBannerEn: "DRAFT: Arabic text pending Sarah’s review.",
   book: "حجز مكالمة مجانية",
-  bookSr: "(يفتح موقع Calendly في نافذة جديدة)",
   call: "اتصال",
   english: "English",
   home: "الرئيسية",
