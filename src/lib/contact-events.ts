@@ -1,6 +1,6 @@
 // Vercel Web Analytics plus two contact counts (phone and email taps). Only an event's name is ever
 // sent: never what someone typed, which number or address they tapped, or anything else about them.
-// Booking is never counted: no event for "Book a Free Call" or for sending the call-request form,
+// Booking is never counted: no event for "Request a Free Call" or for sending the call-request form,
 // so nothing records that a visitor started booking with a counselor.
 //
 // It runs only when the site is built on Vercel (previews today). The live site is on GitHub

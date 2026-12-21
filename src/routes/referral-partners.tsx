@@ -50,7 +50,7 @@ const AUDIENCES = [
 const STEPS = [
   {
     title: "Your patient reaches out",
-    body: `The simplest way: give them my number, ${PHONE_DISPLAY}, or this website. They book a free 15-minute call themselves, so they stay in control of what they share and when.`,
+    body: `The simplest way: give them my number, ${PHONE_DISPLAY}, or this website. They request a free 15-minute call themselves, so they stay in control of what they share and when.`,
   },
   {
     title: "Free 15-minute consultation",

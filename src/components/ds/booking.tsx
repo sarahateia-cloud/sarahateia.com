@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { CalendarDays, MessageSquare, Phone } from "lucide-react";
 import { ConsultationButton } from "@/components/consultation-dialog";
 import {
-  BOOKING_URL,
   CONSULT_HOURS,
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -14,23 +13,32 @@ import {
 } from "@/lib/contact";
 import { BUTTON } from "@/components/ds/buttons";
 
-/** Opens the free consultation booking page on Calendly in a new tab. */
-export function BookCallLink({ className, children }: { className: string; children: ReactNode }) {
-  return (
-    <a href={BOOKING_URL} target="_blank" rel="noopener" className={className}>
-      {children}
-      <span className="sr-only"> (opens Calendly in a new tab)</span>
-    </a>
-  );
+/**
+ * Opens the free-call request form. With `href` it jumps to a form already on the page;
+ * otherwise it opens the pop-up form. Either way the request lands in the Call Requests sheet.
+ */
+export function BookCallLink({
+  className,
+  children,
+  href,
+}: {
+  className: string;
+  children: ReactNode;
+  href?: string;
+}) {
+  if (href) {
+    return (
+      <a href={href} className={className} data-booking="">
+        {children}
+      </a>
+    );
+  }
+  return <ConsultationButton className={className}>{children}</ConsultationButton>;
 }
 
-const QUIET_LINK =
-  "inline-flex min-h-11 items-center text-sm text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground";
-
 /**
- * The ways to book: pick a time for the free call, or call now, with a quieter option to ask for
- * a call-back. `requestHref` jumps to a form on the page; without it, the call-back opens the
- * pop-up form.
+ * The ways to reach out: request the free call, or call now. `requestHref` jumps to a form on the
+ * page; without it, the request opens the pop-up form.
  */
 export function BookingActions({
   requestHref,
@@ -44,20 +52,15 @@ export function BookingActions({
   return (
     <div className={`flex flex-col gap-2 ${center ? "items-center" : "items-start"} ${className}`}>
       <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-        <BookCallLink className={BUTTON.cta}>Book a Free Call</BookCallLink>
+        <BookCallLink href={requestHref} className={BUTTON.cta}>
+          Request a Free Call
+        </BookCallLink>
         <a href={PHONE_HREF} className={BUTTON.secondary}>
           <Phone className="h-4 w-4" aria-hidden />
           Call {PHONE_DISPLAY}
         </a>
       </div>
       <p className="text-sm text-muted-foreground">{CONSULT_HOURS}</p>
-      {requestHref ? (
-        <a href={requestHref} className={BUTTON.cta} data-booking="">
-          Request a Call
-        </a>
-      ) : (
-        <ConsultationButton className={QUIET_LINK}>Or ask me to call you</ConsultationButton>
-      )}
     </div>
   );
 }
@@ -96,7 +99,7 @@ export function SectionHeading({
  * Phone-only bar with the two booking actions. It appears after the hero scrolls away and
  * hides again while a booking form or the booking section is on screen.
  */
-export function StickyCallBar({ bookLabel = "Book a Free Call" }: { bookLabel?: string }) {
+export function StickyCallBar({ bookLabel = "Request a Free Call" }: { bookLabel?: string }) {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
@@ -143,7 +146,8 @@ export function StickyCallBar({ bookLabel = "Book a Free Call" }: { bookLabel?: 
 }
 
 /**
- * Booking for existing clients: a 50-minute session on Calendly. While Calendly can't take
+ * Booking for existing clients: a 50-minute session, online if SESSION_BOOKING_URL is set,
+ * otherwise by text or call. While the scheduler can't take
  * payment (SESSION_PAYMENT_AT_BOOKING false), clients pay through the Stripe links below it.
  */
 export function SessionBooking({
@@ -181,7 +185,7 @@ export function SessionBooking({
         )}{" "}
         New here?{" "}
         <BookCallLink className="underline underline-offset-4 hover:text-foreground">
-          Start with a free 15-minute call
+          Start by requesting a free 15-minute call
         </BookCallLink>
         .
       </p>

@@ -4,7 +4,8 @@ import { BUTTON } from "@/components/ds/buttons";
 import { LogoMark } from "@/components/logo";
 import { LanguageToggle } from "@/components/language-toggle";
 import { SiteFooter } from "@/components/site-header";
-import { BOOKING_URL, PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact";
+import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact";
+import { ConsultationButton } from "@/components/consultation-dialog";
 import { AR_DRAFT, AR_UI, SUPERVISION_AR, SUPERVISION_EN, type ArabicPage } from "@/content/arabic";
 
 function DraftBanner() {
@@ -156,10 +157,7 @@ function BookingRow({ center = false, className = "" }: { center?: boolean; clas
     <div
       className={`flex flex-col gap-3 sm:flex-row ${center ? "sm:justify-center" : ""} ${className}`}
     >
-      <a href={BOOKING_URL} target="_blank" rel="noopener" className={BUTTON.cta}>
-        {AR_UI.book}
-        <span className="sr-only"> {AR_UI.bookSr}</span>
-      </a>
+      <ConsultationButton className={BUTTON.cta}>{AR_UI.book}</ConsultationButton>
       <a href={PHONE_HREF} className={BUTTON.secondary}>
         <Phone className="h-4 w-4" aria-hidden />
         {AR_UI.call} <bdi dir="ltr">{PHONE_DISPLAY}</bdi>

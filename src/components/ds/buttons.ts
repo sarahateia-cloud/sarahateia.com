@@ -3,7 +3,7 @@ const BASE =
   "inline-flex items-center justify-center gap-2.5 rounded-full font-semibold tracking-[0.005em] transition-[color,background-color,border-color,transform] duration-200 ease-[var(--ease-out)] active:scale-[0.97] motion-reduce:active:scale-100";
 
 export const BUTTON = {
-  /** The booking color. Only for "Book a Free Call" and other booking actions. */
+  /** The booking color. Only for "Request a Free Call" and other booking actions. */
   cta: `${BASE} min-h-12 px-7 text-base bg-cta text-cta-foreground hover:bg-cta-hover`,
   /** Quieter partner to the booking button, such as "Call (972) 482-9526". */
   secondary: `${BASE} min-h-12 px-7 text-base border border-input/70 bg-card text-foreground shadow-[var(--edge-light)] hover:border-foreground hover:bg-background`,

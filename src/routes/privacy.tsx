@@ -8,7 +8,7 @@ export const Route = createFileRoute("/privacy")({
 
 // Plain description of what this website actually does with information. Keep it matching the
 // code: the call-back form (src/components/consultation-dialog.tsx), analytics
-// (src/components/analytics.tsx), Calendly and Stripe links. Not legal advice; have an attorney
+// (src/components/analytics.tsx), call-request form and Stripe links. Not legal advice; have an attorney
 // review before relying on it. Client records are covered by the Notice of Privacy Practices.
 const PRIVACY_UPDATED = "December 12, 2026";
 
@@ -69,9 +69,9 @@ function Privacy() {
           body: (
             <>
               <p>
-                Booking buttons open Calendly, which collects your name, email, and phone number to
-                schedule a time. Calendly has its own{" "}
-                <A href="https://calendly.com/privacy">privacy policy</A>.
+                “Request a Free Call” buttons open the same call-request form described above. I
+                reach out to set up a time. If I ever send you an online scheduling link, that
+                scheduler collects your name and contact details under its own privacy policy.
               </p>
               <p>
                 Payment links open Stripe’s secure checkout. Stripe, and Klarna or Affirm if you

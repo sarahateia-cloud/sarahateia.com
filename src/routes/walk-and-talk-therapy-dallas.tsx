@@ -247,7 +247,7 @@ function WalkAndTalkPage() {
         </div>
       </main>
       <SiteFooter />
-      <StickyCallBar bookLabel="Book a walk" />
+      <StickyCallBar bookLabel="Request a walk" />
     </div>
   );
 }

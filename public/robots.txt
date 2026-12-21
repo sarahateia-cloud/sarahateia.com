@@ -1,8 +1,7 @@
 # robots.txt for www.sarahateia.com
 #
 # This is a static site with no client data on it: no logins, no stored forms, no client
-# records. The call-request form sends to Google Apps Script and booking runs on Calendly, both
-# off this domain. robots.txt is public and only asks crawlers to stay out; it isn't a lock.
+# records. The call-request form sends to Google Apps Script, off this domain. robots.txt is public and only asks crawlers to stay out; it isn't a lock.
 #
 # Blocked below: admin, API and Vercel-internal paths. None exist on the live site today; they're
 # listed so nothing added later gets crawled by accident. Vercel preview deployments are kept out
