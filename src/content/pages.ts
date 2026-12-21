@@ -292,6 +292,10 @@ const LINK = {
     label: "What is avoidant attachment, and can it change?",
     href: "/resources/what-is-avoidant-attachment/",
   },
+  anxiousAvoidant: {
+    label: "Can an anxious-avoidant relationship work?",
+    href: "/resources/anxious-avoidant-relationship/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -8021,6 +8025,7 @@ export const ARTICLES: ContentPage[] = [
     related: [
       LINK.attachment,
       LINK.avoidantAttachment,
+      LINK.anxiousAvoidant,
       LINK.overthinking,
       LINK.peoplePleasing,
       LINK.anxiety,
@@ -8268,7 +8273,13 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/what-is-avoidant-attachment",
     published: "2026-12-17",
-    related: [LINK.attachment, LINK.anxiousAttachment, LINK.regulation, LINK.menTherapy],
+    related: [
+      LINK.attachment,
+      LINK.anxiousAttachment,
+      LINK.anxiousAvoidant,
+      LINK.regulation,
+      LINK.menTherapy,
+    ],
     title: title("What Is Avoidant Attachment?"),
     description:
       "What avoidant attachment means, common signs in adults, why people pull away when things get close, small steps toward closeness, and when counseling helps.",
@@ -8394,6 +8405,136 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can I have a healthy relationship with avoidant attachment?",
         a: "Yes, many people do. Honest talks about how much space each person needs, steady follow-through, and a plan for reconnecting after time apart can all support a healthy relationship.",
+      },
+    ],
+  },
+  {
+    path: "resources/anxious-avoidant-relationship",
+    published: "2026-12-21",
+    related: [LINK.anxiousAttachment, LINK.avoidantAttachment, LINK.attachment, LINK.regulation],
+    title: title("Can an Anxious-Avoidant Relationship Work?"),
+    description:
+      "What the anxious-avoidant cycle is, why the pursue-withdraw loop keeps repeating, how to calm it in the moment, and when counseling can help.",
+    eyebrow: "Relationships",
+    heading: "Can an anxious-avoidant relationship work?",
+    intro:
+      "Yes, an anxious-avoidant relationship can work when both people notice the cycle and take steps to slow it down. The pattern of one person reaching for closeness while the other pulls back is common and can change, but it rarely fades on its own if neither partner looks at it.",
+    takeaways: [
+      "In an anxious-avoidant relationship, one partner tends to reach for closeness and reassurance while the other tends to need space.",
+      "Each person’s way of coping can set off the other’s, so the loop keeps repeating. The cycle is the problem, not either person.",
+      "Researchers have studied a similar loop, called demand-withdraw, for years and link it with more conflict and less satisfaction.",
+      "Attachment patterns can shift over time. Calming your body, naming needs clearly, and agreeing on how to take breaks can help.",
+      "Space and distance aren’t the same as control or fear. If you feel unsafe, your safety comes first.",
+    ],
+    blocks: [
+      {
+        heading: "What is an anxious-avoidant relationship?",
+        paragraphs: [
+          "An anxious-avoidant relationship is one where one partner leans toward an anxious attachment pattern and the other leans toward an avoidant one. The anxious partner often wants more contact and reassurance. The avoidant partner often wants more room and independence.",
+          "Neither pattern is a diagnosis or a flaw. They’re common ways people learn to feel safe in relationships. You can read more about each one in [what is anxious attachment](/resources/what-is-anxious-attachment/) and [what is avoidant attachment](/resources/what-is-avoidant-attachment/), or see all four styles in [how attachment styles affect relationships](/resources/attachment-styles-in-relationships/).",
+        ],
+      },
+      {
+        heading: "What is the anxious-avoidant cycle?",
+        paragraphs: [
+          "The anxious-avoidant cycle is a loop where each partner’s way of coping sets off the other’s. It often looks something like this:",
+        ],
+        list: [
+          "Something feels off, like a slow reply, a short answer, or a tense evening.",
+          "The anxious partner feels uneasy and reaches out more, asks questions, or wants to talk it through now.",
+          "The avoidant partner feels pressure and pulls back, goes quiet, or needs space.",
+          "The anxious partner reads the distance as a sign they don’t matter and reaches harder.",
+          "The avoidant partner feels even more crowded and withdraws further. Both end up hurt and alone.",
+        ],
+        ordered: true,
+      },
+      {
+        heading: "What does research say about the pursue-withdraw pattern?",
+        paragraphs: [
+          "Researchers have studied a closely related loop for years. They call it demand-withdraw: one partner presses for change or connection while the other avoids the conversation. One long-term study described it as one of the most stubborn and harmful patterns in marriage and noted early research linking it with lower satisfaction ([Holley et al., 2013](https://doi.org/10.1111/jomf.12051)).",
+          "A study of couples’ conflicts at home found that demand-withdraw went along with more negative feelings and less resolution of the conflict ([Papp et al., 2009](https://doi.org/10.1111/j.1475-6811.2009.01223.x)). These studies don’t measure attachment styles directly. They do show why the loop is worth taking seriously.",
+        ],
+      },
+      {
+        heading: "Why do anxious and avoidant partners attract each other?",
+        paragraphs: [
+          "There isn’t one clear answer. Many people describe the early pull as feeling familiar. An avoidant partner’s calm can look steady and safe to someone who worries. An anxious partner’s warmth and effort can feel welcoming to someone who struggles to reach out first.",
+          "Familiar doesn’t always mean healthy, though. It can help to notice whether a relationship feels steady over time, not just exciting at the start.",
+        ],
+      },
+      {
+        heading: "How does the cycle feel in the body?",
+        paragraphs: [
+          "For the anxious partner, the cycle often shows up as a racing heart, a tight chest, or a hard time focusing until things feel settled. For the avoidant partner, it can feel like tension, restlessness, a strong urge to leave the room, or going blank mid-conversation.",
+          "Both are stress responses. When your body is on alert, it’s hard to listen well or say what you mean. Calming down first often makes the conversation go better. A research review linked slow breathing with feeling more relaxed and less anxious ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). [Box breathing](/resources/box-breathing/), these [grounding techniques](/resources/grounding-techniques-for-anxiety/), and these [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/) are simple ones to try.",
+        ],
+      },
+      {
+        heading: "How do you break the anxious-avoidant cycle?",
+        paragraphs: [
+          "Breaking the cycle usually starts with seeing it as a shared problem instead of blaming each other. Small, repeatable steps tend to help more than one big talk. A few ideas both partners can try:",
+        ],
+        list: [
+          "Name the loop out loud when you notice it: “I think we’re in our cycle again.”",
+          "Agree on a pause plan ahead of time, like 20 to 30 minutes apart with a set time to come back.",
+          "Calm your body during the pause with a walk, slow breathing, or time outside.",
+          "Ask for one clear thing instead of everything at once: “Can you text me when you’re heading home?”",
+          "Follow through on small promises, which builds trust for both people.",
+          "Talk about how much space and contact each of you needs when things are calm, not mid-argument.",
+          "Take care of the basics, like sleep and movement, so stress has less of a grip on both of you.",
+        ],
+      },
+      {
+        heading: "What can the anxious partner do?",
+        paragraphs: [
+          "If you’re the one who reaches for closeness, try to notice the first wave of worry and soothe yourself before you reach out. A short walk, a few slow breaths, or writing down what you feel can take the edge off. Then share the feeling in a calm, specific way, like “I felt uneasy when we didn’t talk today. Can we check in tonight?” Building a life with friends, interests, and routines of your own can also make distance feel less scary.",
+        ],
+      },
+      {
+        heading: "What can the avoidant partner do?",
+        paragraphs: [
+          "If you’re the one who needs space, try asking for a break instead of going silent: “I need some time to think, and I’ll come back to this at 8.” Then come back when you said you would. Sharing one small feeling, even a simple “I’m stressed and I care about this,” can help your partner feel less shut out. Needing space is okay. Explaining it is what makes it feel safe for the other person.",
+        ],
+      },
+      {
+        heading: "Can attachment styles change in a relationship?",
+        paragraphs: [
+          "Yes. Attachment styles describe tendencies, not fixed traits. Research suggests that people’s sense of security in a relationship rises and falls over time ([Girme et al., 2018](https://doi.org/10.1037/pspi0000115)), and Cleveland Clinic notes that attachment styles can change in response to life events and steady, supportive relationships ([Cleveland Clinic](https://health.clevelandclinic.org/attachment-theory-and-attachment-styles)).",
+          "Change usually takes time and effort from both people. One partner can start, and that alone sometimes softens the loop, but it tends to go better when both are willing.",
+        ],
+      },
+      {
+        heading: "When is it not just an attachment cycle?",
+        paragraphs: [
+          "Needing space and wanting reassurance are normal. Control and fear are different. If a partner uses silence, threats, jealousy, or isolation to control you, checks your phone, or you feel afraid of them, that isn’t an attachment style to work around. Your safety comes first.",
+          "In an emergency, call 911. The National Domestic Violence Hotline is open 24/7 at 1-800-799-7233, or text START to 88788. If someone might check your phone or computer, use a device they can’t get to. This guide on [healing after an abusive relationship](/resources/healing-after-an-abusive-relationship/) has more on safety and recovery.",
+        ],
+      },
+      {
+        heading: "Can counseling help with an anxious-avoidant relationship?",
+        paragraphs: [
+          "Counseling can give you a calm place to understand your side of the cycle, notice what sets it off, and practice new ways to respond. It may be worth reaching out if the same fight keeps repeating, you feel anxious or shut down most of the time, or you’re unsure whether to stay. Results differ from person to person.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers individual counseling, not couples sessions. Her approach is person-centered and practical, and it pays attention to both thoughts and the body. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth](/telehealth-counseling-texas/) if you’re in Texas at the time of the session, in English or Arabic. If privacy at home is a concern, it’s worth talking through which setting feels safest for you. You set the pace and the goals. If you and your partner want to work on the cycle together, a couples therapist can be a good fit alongside or instead. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a simple first step.",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can an anxious and an avoidant partner have a healthy relationship?",
+        a: "Yes, many do. It tends to go better when both people understand the cycle, agree on how to take breaks and reconnect, and follow through on small promises.",
+      },
+      {
+        q: "Is the anxious-avoidant trap a real thing?",
+        a: "“Anxious-avoidant trap” is a popular name, not a clinical term. It describes the pursue-withdraw loop that researchers have studied for years under the name demand-withdraw.",
+      },
+      {
+        q: "Should I leave an anxious-avoidant relationship?",
+        a: "Only you can decide that. It can help to look at whether both people are willing to work on the cycle and whether you feel safe and respected. If you feel afraid of your partner, reach out to the National Domestic Violence Hotline at 1-800-799-7233.",
+      },
+      {
+        q: "What if both partners are a mix of anxious and avoidant?",
+        a: "That’s common. Most people don’t fit neatly into one style, and roles can switch depending on the topic or how stressed each person is. Noticing the loop matters more than labeling each person.",
       },
     ],
   },
