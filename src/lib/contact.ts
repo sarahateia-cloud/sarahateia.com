@@ -1,15 +1,14 @@
 export const PHONE_DISPLAY = "(972) 482-9526";
 export const PHONE_HREF = "tel:+19724829526";
-// Free 15-minute phone consultation on Calendly. Change days and hours in Calendly, not here.
-export const BOOKING_URL = "https://calendly.com/attya-llc/consultation";
-
-// Shown under the free-call buttons. Open times live in Calendly; other times are by text.
+// New people don't pick a time online. Every "Request a Free Call" button opens the call-request
+// form, which lands in Sarah's Call Requests sheet, and she reaches out to set up the call.
+// Shown under the free-call buttons.
 export const CONSULT_HOURS =
-  "Book instantly online, or text (972) 482-9526 if you need a different time.";
+  "Leave a way to reach you and I’ll get back to you for a free 15-minute consultation.";
 
-// 50-minute existing-client session on Calendly. Change days and hours in Calendly, not here.
-// Empty string shows "Text to book" instead.
-export const SESSION_BOOKING_URL = "https://calendly.com/attya-llc/existing-client-session-50-min";
+// Online booking link for existing clients' 50-minute sessions. Empty string shows
+// "Text to book" instead (current setting: Sarah books sessions herself).
+export const SESSION_BOOKING_URL = "";
 // Set to true once Calendly collects the $100 by Stripe at booking (needs a paid Calendly plan).
 // While false, the booking box points clients to the Stripe payment links on the same page.
 export const SESSION_PAYMENT_AT_BOOKING = false;

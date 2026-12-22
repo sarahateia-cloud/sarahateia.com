@@ -148,7 +148,7 @@ export function SiteHeader({
             </a>
           ))}
           {arabicHref && <LanguageToggle href={arabicHref} to="ar" />}
-          <BookCallLink className={BUTTON.ctaSmall}>Book a Free Call</BookCallLink>
+          <BookCallLink className={BUTTON.ctaSmall}>Request a Free Call</BookCallLink>
         </div>
         <div className="flex items-center gap-2 xl:hidden">
           {arabicHref && <LanguageToggle href={arabicHref} to="ar" compact />}
@@ -225,7 +225,7 @@ export function SiteHeader({
             ))}
           </div>
           <div className="space-y-3 px-10 pb-12">
-            <BookCallLink className={BUTTON.cta}>Book a Free Call</BookCallLink>
+            <BookCallLink className={BUTTON.cta}>Request a Free Call</BookCallLink>
             <a
               href={PHONE_HREF}
               className="flex min-h-11 items-center gap-2.5 text-sm font-medium text-foreground"
@@ -386,16 +386,9 @@ export function SiteFooter() {
         <NoticeToClients className="text-xs" />
         <VisitStatisticsNote className="mt-4 max-w-2xl text-xs leading-relaxed text-muted-foreground" />
         <p className="mt-4 max-w-2xl text-xs leading-relaxed text-muted-foreground">
-          <span className="font-medium text-foreground">Booking:</span> “Book a Free Call” opens
-          Calendly, which collects your name, email and phone number to schedule the call and has
-          its own{" "}
-          <a
-            href="https://calendly.com/privacy"
-            className="underline underline-offset-4 hover:text-foreground"
-          >
-            privacy policy
-          </a>
-          . Please don’t include health details when booking.
+          <span className="font-medium text-foreground">Requesting a call:</span> “Request a Free
+          Call” opens a short form for your name and a phone number or email so I can reach you.
+          Please don’t include health details.
         </p>
       </div>
     </footer>

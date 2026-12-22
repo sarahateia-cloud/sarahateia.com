@@ -51,7 +51,7 @@ function ToolSection({
 
       {/* Each tool ends the same way: a way to talk to someone, and the crisis line. */}
       <div className="mt-6 flex flex-col gap-4 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
-        <BookCallLink className={BUTTON.cta}>Book a free 15-minute call</BookCallLink>
+        <BookCallLink className={BUTTON.cta}>Request a free 15-minute call</BookCallLink>
         <p className="text-sm text-muted-foreground">
           In crisis? Call or text{" "}
           <a href="tel:988" className="font-semibold text-foreground underline underline-offset-4">

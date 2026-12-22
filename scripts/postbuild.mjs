@@ -93,7 +93,7 @@ const PAGES = [
     graph: crumbs(["Privacy policy", `${SITE}/privacy/`]),
     title: "Website Privacy Policy | Sarah Ateia, LPC Associate",
     description:
-      "What sarahateia.com collects: call-back form, Calendly booking, Stripe payments, and Google Analytics only if you accept. No health details, no selling.",
+      "What sarahateia.com collects: call-request form, Stripe payments, and Google Analytics only if you accept. No health details, no selling.",
   },
   {
     path: "terms",
