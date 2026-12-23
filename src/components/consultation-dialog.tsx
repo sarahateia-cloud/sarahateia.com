@@ -33,6 +33,7 @@ const CONTACT_METHODS = ["Call", "Text", "Email"] as const;
 const SESSION_TYPES = ["In person", "Telehealth", "Walk and talk"] as const;
 // Where people found Sarah, so she can see which outreach actually brings inquiries.
 const HEARD_ABOUT = [
+  "TikTok",
   "Social media (Facebook or Instagram)",
   "Google search or my website",
   "Google Maps",
