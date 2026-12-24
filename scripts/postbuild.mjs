@@ -3,7 +3,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
-const { render, SITE_PAGES, ARABIC_PAGES, AR_DRAFT, AD_LANDING_PAGES } = await import(
+const { render, SITE_PAGES, ARABIC_PAGES, AR_DRAFT, AD_LANDING_PAGES, LINKS_PAGE } = await import(
   pathToFileURL("dist-ssr/entry-prerender.js").href
 );
 
@@ -431,6 +431,13 @@ for (const page of AR_BUILT) {
 // Ad landing pages: built so ads have a short, focused page to open, but noindex and kept out
 // of the sitemap so they never compete in search with the full pages they summarize.
 for (const page of AD_LANDING_PAGES) {
+  mkdirSync(`dist/${page.path}`, { recursive: true });
+  const doc = setAttribute(setMeta(html, page), 'name="robots"', "noindex, follow");
+  if (!doc.includes('content="noindex, follow"')) throw new Error(`noindex missing: ${page.path}`);
+  writeFileSync(`dist/${page.path}/index.html`, await prerender(doc, `/${page.path}`));
+}
+// Link-in-bio page for social profiles: noindex and out of the sitemap, like the ad pages.
+for (const page of [LINKS_PAGE]) {
   mkdirSync(`dist/${page.path}`, { recursive: true });
   const doc = setAttribute(setMeta(html, page), 'name="robots"', "noindex, follow");
   if (!doc.includes('content="noindex, follow"')) throw new Error(`noindex missing: ${page.path}`);

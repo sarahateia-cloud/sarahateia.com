@@ -23,6 +23,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as NewClientsRouteImport } from './routes/new-clients'
 import { Route as NarcissisticAbuseRecoveryRouteImport } from './routes/narcissistic-abuse-recovery'
 import { Route as MentalHealthWorkshopsDallasRouteImport } from './routes/mental-health-workshops-dallas'
+import { Route as LinksRouteImport } from './routes/links'
 import { Route as HolisticCounselingRouteImport } from './routes/holistic-counseling'
 import { Route as GlossaryRouteImport } from './routes/glossary'
 import { Route as FaqRouteImport } from './routes/faq'
@@ -129,6 +130,11 @@ const MentalHealthWorkshopsDallasRoute =
     path: '/mental-health-workshops-dallas',
     getParentRoute: () => rootRouteImport,
   } as any)
+const LinksRoute = LinksRouteImport.update({
+  id: '/links',
+  path: '/links',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HolisticCounselingRoute = HolisticCounselingRouteImport.update({
   id: '/holistic-counseling',
   path: '/holistic-counseling',
@@ -310,6 +316,7 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/links': typeof LinksRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
@@ -357,6 +364,7 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/links': typeof LinksRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
@@ -405,6 +413,7 @@ export interface FileRoutesById {
   '/faq': typeof FaqRoute
   '/glossary': typeof GlossaryRoute
   '/holistic-counseling': typeof HolisticCounselingRoute
+  '/links': typeof LinksRoute
   '/mental-health-workshops-dallas': typeof MentalHealthWorkshopsDallasRoute
   '/narcissistic-abuse-recovery': typeof NarcissisticAbuseRecoveryRoute
   '/new-clients': typeof NewClientsRoute
@@ -454,6 +463,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/glossary'
     | '/holistic-counseling'
+    | '/links'
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
@@ -501,6 +511,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/glossary'
     | '/holistic-counseling'
+    | '/links'
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
@@ -548,6 +559,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/glossary'
     | '/holistic-counseling'
+    | '/links'
     | '/mental-health-workshops-dallas'
     | '/narcissistic-abuse-recovery'
     | '/new-clients'
@@ -596,6 +608,7 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRoute
   GlossaryRoute: typeof GlossaryRoute
   HolisticCounselingRoute: typeof HolisticCounselingRoute
+  LinksRoute: typeof LinksRoute
   MentalHealthWorkshopsDallasRoute: typeof MentalHealthWorkshopsDallasRoute
   NarcissisticAbuseRecoveryRoute: typeof NarcissisticAbuseRecoveryRoute
   NewClientsRoute: typeof NewClientsRoute
@@ -722,6 +735,13 @@ declare module '@tanstack/react-router' {
       path: '/mental-health-workshops-dallas'
       fullPath: '/mental-health-workshops-dallas'
       preLoaderRoute: typeof MentalHealthWorkshopsDallasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/links': {
+      id: '/links'
+      path: '/links'
+      fullPath: '/links'
+      preLoaderRoute: typeof LinksRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/holistic-counseling': {
@@ -964,6 +984,7 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRoute,
   GlossaryRoute: GlossaryRoute,
   HolisticCounselingRoute: HolisticCounselingRoute,
+  LinksRoute: LinksRoute,
   MentalHealthWorkshopsDallasRoute: MentalHealthWorkshopsDallasRoute,
   NarcissisticAbuseRecoveryRoute: NarcissisticAbuseRecoveryRoute,
   NewClientsRoute: NewClientsRoute,
