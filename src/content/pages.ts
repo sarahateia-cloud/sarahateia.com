@@ -296,6 +296,10 @@ const LINK = {
     label: "Can an anxious-avoidant relationship work?",
     href: "/resources/anxious-avoidant-relationship/",
   },
+  trustYourself: {
+    label: "How do you trust yourself again after emotional abuse?",
+    href: "/resources/how-to-trust-yourself-again/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -1435,6 +1439,7 @@ export const TOPICS: ContentPage[] = [
       LINK.anxiety,
       LINK.crisis,
       LINK.traumaBond,
+      LINK.trustYourself,
     ],
     title: "Narcissistic Abuse Recovery Counseling | Dallas, TX",
     description:
@@ -3143,6 +3148,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.trauma,
       LINK.narcissisticAbuse,
       LINK.traumaBond,
+      LINK.trustYourself,
     ],
     title: title("Healing After Abuse"),
     description:
@@ -8557,6 +8563,117 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What if both partners are a mix of anxious and avoidant?",
         a: "That’s common. Most people don’t fit neatly into one style, and roles can switch depending on the topic or how stressed each person is. Noticing the loop matters more than labeling each person.",
+      },
+    ],
+  },
+  {
+    path: "resources/how-to-trust-yourself-again",
+    published: "2026-12-24",
+    related: [LINK.abuseRecovery, LINK.narcissisticAbuse, LINK.grounding, LINK.crisis],
+    title: title("How to Trust Yourself Again After Abuse"),
+    description:
+      "Why emotional abuse and gaslighting leave you doubting yourself, and small, practical steps to rebuild trust in your memory, feelings and choices.",
+    eyebrow: "Healing",
+    heading: "How do you trust yourself again after emotional abuse?",
+    intro:
+      "You trust yourself again after emotional abuse by starting small: noticing what you feel, checking your memory against simple records, and keeping little promises to yourself. Self-doubt after being put down or gaslit is a common reaction, not a flaw, and trust in yourself usually comes back step by step rather than all at once.",
+    takeaways: [
+      "If you’re in danger right now, call 911. The National Domestic Violence Hotline is open 24/7 at 1-800-799-7233, or text START to 88788.",
+      "Gaslighting and constant criticism are forms of emotional abuse that can make you question your memory, feelings and judgment.",
+      "Doubting yourself afterward is a common response to that pattern. It isn’t proof that you were wrong.",
+      "Self-trust tends to grow from small, repeated steps, like writing things down, listening to your body and keeping small promises to yourself.",
+      "There’s no set timeline. Setbacks are a normal part of healing.",
+    ],
+    blocks: [
+      {
+        heading: "What should I do if I’m not safe right now?",
+        paragraphs: [
+          "If you’re in danger right now, call 911. The [National Domestic Violence Hotline](https://www.thehotline.org/) is available 24/7 at 1-800-799-7233, or text START to 88788. Advocates can help you think through safety, whether or not you’ve left.",
+          "For a mental health crisis, call or text 988. Local Dallas–Fort Worth options are on my [crisis resources page](/crisis/). If someone checks your phone or computer, look for help from a device they can’t get to.",
+        ],
+      },
+      {
+        heading: "Why do I doubt myself after emotional abuse?",
+        paragraphs: [
+          "Many people doubt themselves after emotional abuse because the abuse targeted their sense of what’s real. The National Domestic Violence Hotline describes gaslighting as a form of emotional abuse that “causes a victim to question their own feelings, instincts, and sanity” ([The Hotline](https://www.thehotline.org/resources/what-is-gaslighting/)).",
+          "When someone keeps telling you that you remember things wrong, that you’re too sensitive, or that your needs don’t matter, it makes sense that you start checking with them before trusting yourself. That habit can stay for a while after the relationship ends. The Hotline lists tactics like these:",
+        ],
+        list: [
+          "Questioning your memory of events, even when you remember them accurately",
+          "Changing the subject or questioning your thoughts when you raise a concern",
+          "Making your needs or feelings seem unimportant",
+          "Pretending not to understand, or refusing to listen",
+          "Denying that something happened or that they promised something",
+        ],
+      },
+      {
+        heading: "What does losing trust in yourself feel like?",
+        paragraphs: [
+          "Losing trust in yourself often shows up in everyday moments, not just big decisions. These are common reactions, and they often ease with time, safety and support. Some things people notice:",
+        ],
+        list: [
+          "Replaying conversations to figure out who was “right”",
+          "Asking others to confirm your memory or your choices",
+          "Struggling with small decisions, like what to eat or what to wear",
+          "Apologizing a lot, or bracing for criticism",
+          "Brushing off your own feelings before you’ve had a chance to feel them",
+        ],
+      },
+      {
+        heading: "How do you start rebuilding self-trust?",
+        paragraphs: [
+          "Rebuilding self-trust usually starts with small, low-stakes steps you can repeat. Each one is a chance to notice that your perceptions are worth listening to. Cleveland Clinic suggests journaling, reminding yourself that the abuse wasn’t your fault, and asking for help as part of healing from emotional abuse ([Cleveland Clinic](https://health.clevelandclinic.org/how-to-heal-from-emotional-abuse/)). A few ideas to try at your own pace:",
+        ],
+        list: [
+          "Write things down. Short notes about what happened and how you felt can help you check your memory later.",
+          "Name your feelings without judging them, like “I feel tense” or “I feel sad.”",
+          "Make small choices on your own, like picking a meal or a route, and notice how they turn out.",
+          "Keep small promises to yourself, like a five-minute walk or going to bed on time.",
+          "Spend time with people who respond to you in steady, respectful ways.",
+          "Notice the critical voice, and ask whether it sounds like you or like the person who hurt you.",
+        ],
+      },
+      {
+        heading: "How can your body help you trust yourself again?",
+        paragraphs: [
+          "Your body often notices things before your mind puts words to them, like a tight stomach around someone who feels unsafe or easier breathing around someone kind. Learning to notice those signals again, gently, is part of trusting yourself.",
+          "Simple habits support this: steady sleep, regular meals, gentle movement and time outside. When you feel on edge, slow breathing or [grounding techniques](/resources/grounding-techniques-for-anxiety/), like feeling your feet on the floor or naming what you can see, can help you settle enough to think clearly. These [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/) have more ideas.",
+          "Go gently. The [National Center for Complementary and Integrative Health](https://www.nccih.nih.gov/health/providers/digest/mind-and-body-approaches-for-stress-science) notes rare reports that some relaxation techniques might cause or worsen symptoms in people with a history of abuse or trauma. If a practice makes you feel worse, stop, and try keeping your eyes open, moving, or focusing on sounds around you instead.",
+        ],
+      },
+      {
+        heading: "How long does it take to trust yourself again?",
+        paragraphs: [
+          "There’s no set timeline. It often depends on how long the abuse went on, whether you’re still in contact with the person, and how much support you have now. Many people find that trust comes back in layers: first in small daily choices, later in bigger decisions and relationships.",
+          "Setbacks are normal. A hard day or a moment of old self-doubt doesn’t erase your progress. If you’d like more on the wider recovery process, see [how do you heal after an abusive relationship?](/resources/healing-after-an-abusive-relationship/)",
+        ],
+      },
+      {
+        heading: "Can counseling help you trust yourself again?",
+        paragraphs: [
+          "Counseling can give you a steady place to sort through what happened, notice your own reactions, and practice listening to yourself, without pressure to share more than you’re ready to. Results differ from person to person.",
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers talk therapy that is person-centered, so you set the pace and the goals, and mind-body informed, paying attention to sleep, stress and the body alongside thoughts and feelings. Sessions are available as walk and talk in Dallas–Fort Worth, usually at Sam Houston Trail Park in Irving, or by [telehealth](/telehealth-counseling-texas/) if you’re in Texas at the time of the session, in English or Arabic. You can also read about [narcissistic abuse recovery counseling](/narcissistic-abuse-recovery/).",
+          "If you still live with or near the person, think about privacy first: telehealth only works if no one can overhear you, and outdoor sessions happen in public parks where complete privacy can’t be guaranteed. We can talk through what feels safest in a [free 15-minute consultation](/resources/free-counseling-consultation/).",
+          "Sarah offers talk therapy only and doesn’t diagnose or prescribe. Counseling isn’t a crisis service. If you’re in crisis, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it normal to doubt myself after leaving an emotionally abusive relationship?",
+        a: "Yes, it’s a common reaction. When someone repeatedly questions your memory or feelings, self-doubt can stay for a while after the relationship ends. It often eases with time, safety and support.",
+      },
+      {
+        q: "How do I know if I was gaslit or if I’m just remembering wrong?",
+        a: "Everyone misremembers sometimes. Gaslighting is different: it’s a repeated pattern of someone denying, twisting or dismissing your experience. Writing things down and talking with people you trust can help you sort it out. Advocates at the National Domestic Violence Hotline (1-800-799-7233) can talk it through with you too.",
+      },
+      {
+        q: "Can I trust my judgment in new relationships?",
+        a: "You can rebuild it. Many people start by going slowly, noticing how they feel around someone over time, and paying attention to whether that person respects small boundaries.",
+      },
+      {
+        q: "What if I still have contact with the person?",
+        a: "Rebuilding self-trust can be harder when contact continues, and your safety comes first. Keeping your own notes, limiting what you share, and leaning on supportive people can help. Hotline advocates can help you make a safety plan.",
       },
     ],
   },
