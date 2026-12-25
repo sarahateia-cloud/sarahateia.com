@@ -3,6 +3,7 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import { RouterProvider } from "@tanstack/react-router";
 import { getRouter } from "./router";
 import { captureEarlyInput } from "./lib/early-input";
+import { takeAddressExtras } from "./lib/address-extras";
 // Fonts are served from this site, not Google, so pages load faster and visitors aren't sent to a third party.
 // Fraunces (soft axis) for headings, Atkinson Hyperlegible Next for reading, Noto Naskh for Arabic.
 import "@fontsource-variable/fraunces/soft.css";
@@ -15,6 +16,9 @@ import "./styles.css";
 
 const rootEl = document.getElementById("root");
 if (!rootEl) throw new Error("Root element #root not found");
+
+// Before the router reads the address. See the note in address-extras.ts.
+takeAddressExtras();
 
 const router = getRouter();
 const app = (
