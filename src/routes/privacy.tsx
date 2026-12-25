@@ -86,10 +86,11 @@ function Privacy() {
             <>
               <p>
                 This site uses Google Analytics only if you choose Accept on the cookie notice. Then
-                Google receives the pages you view, how far you scroll and how long you stay, your
-                device, browser, screen size and language, and your approximate location, and sets a
-                cookie to recognize your browser on later visits. Advertising features are off, and
-                Google’s link to your Google account is turned off.
+                Google receives the pages you view, the website or app that linked you here (such as
+                Google or ChatGPT, never the full address you came from), how far you scroll and how
+                long you stay, your device, browser, screen size and language, and your approximate
+                location, and sets a cookie to recognize your browser on later visits. Advertising
+                features are off, and Google’s link to your Google account is turned off.
               </p>
               <p>
                 Visits to the crisis, New Clients, Screening Tools, and Calming Tools pages are

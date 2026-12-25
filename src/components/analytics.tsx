@@ -15,7 +15,7 @@ const PRIVATE_PATHS = ["/crisis", "/new-clients", "/screening-tools", "/forms", 
 
 // What visitors are told. Keep these matching what the code below actually allows through.
 const COLLECTED =
-  "the pages you view, how far you scroll and how long you stay, your device, browser, screen size and language setting, and your approximate location, which Google works out from your internet connection";
+  "the pages you view, the website or app that linked you here (such as Google or ChatGPT), how far you scroll and how long you stay, your device, browser, screen size and language setting, and your approximate location, which Google works out from your internet connection";
 
 const CONSENT_TEXT = `With your permission, I’d use Google Analytics to count visits and see which pages are useful. If you accept, Google receives ${COLLECTED}. It also sets a cookie so it can recognize your browser on later visits. Google Analytics collects nothing unless you accept, and the site works the same either way.`;
 // The one-line version shown first; the full text above is one tap away under “What’s shared”.
@@ -59,18 +59,36 @@ function safeReferrer() {
   }
 }
 
+// Campaign tags that only say where a visit came from, never who it is. ChatGPT, Perplexity,
+// Copilot and other AI tools add utm_source (e.g. "chatgpt.com") to links they give out, and
+// their apps often send no referrer, so without these tags AI visits show up as "direct".
+const SOURCE_TAGS = ["utm_source", "utm_medium", "utm_campaign"];
+const SAFE_TAG_VALUE = /^[A-Za-z0-9._-]{1,64}$/;
+
+/** Only the campaign tags above, and only with short plain values. Anything else is dropped. */
+function sourceTagsOnly(url: URL) {
+  const kept = new URLSearchParams();
+  for (const name of SOURCE_TAGS) {
+    const value = url.searchParams.get(name);
+    if (value && SAFE_TAG_VALUE.test(value)) kept.set(name, value);
+  }
+  const query = kept.toString();
+  return query ? `?${query}` : "";
+}
+
 const hasUnsafeExtras = (url: URL) =>
-  url.search !== "" || (url.hash !== "" && !SECTION_HASH.test(url.hash));
+  url.search !== sourceTagsOnly(url) || (url.hash !== "" && !SECTION_HASH.test(url.hash));
 
 /**
- * Removes anything after "?" (and any "#" part that isn't a section link) from the address
- * bar, before Google's script exists, so it can only ever read the plain page address.
+ * Removes anything after "?" except the source tags above (and any "#" part that isn't a
+ * section link) from the address bar, before Google's script exists, so it can only ever read
+ * the plain page address plus where the visit came from.
  */
 function cleanAddress() {
   const here = new URL(window.location.href);
   if (!hasUnsafeExtras(here)) return;
   const hash = SECTION_HASH.test(here.hash) ? here.hash : "";
-  history.replaceState(history.state, "", here.pathname + hash);
+  history.replaceState(history.state, "", here.pathname + sourceTagsOnly(here) + hash);
 }
 
 // Google's documented off switch for an already loaded tag.
