@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { sourceTagsOnly } from "@/lib/address-extras";
 import { startVercelAnalytics } from "@/lib/contact-events";
 
 // Google Analytics measurement ID, like "G-XXXXXXXXXX". Nothing loads or shows while this is empty.
@@ -59,28 +60,11 @@ function safeReferrer() {
   }
 }
 
-// Campaign tags that only say where a visit came from, never who it is. ChatGPT, Perplexity,
-// Copilot and other AI tools add utm_source (e.g. "chatgpt.com") to links they give out, and
-// their apps often send no referrer, so without these tags AI visits show up as "direct".
-const SOURCE_TAGS = ["utm_source", "utm_medium", "utm_campaign"];
-const SAFE_TAG_VALUE = /^[A-Za-z0-9._-]{1,64}$/;
-
-/** Only the campaign tags above, and only with short plain values. Anything else is dropped. */
-function sourceTagsOnly(url: URL) {
-  const kept = new URLSearchParams();
-  for (const name of SOURCE_TAGS) {
-    const value = url.searchParams.get(name);
-    if (value && SAFE_TAG_VALUE.test(value)) kept.set(name, value);
-  }
-  const query = kept.toString();
-  return query ? `?${query}` : "";
-}
-
 const hasUnsafeExtras = (url: URL) =>
   url.search !== sourceTagsOnly(url) || (url.hash !== "" && !SECTION_HASH.test(url.hash));
 
 /**
- * Removes anything after "?" except the source tags above (and any "#" part that isn't a
+ * Removes anything after "?" except the source tags (see address-extras.ts) (and any "#" part that isn't a
  * section link) from the address bar, before Google's script exists, so it can only ever read
  * the plain page address plus where the visit came from.
  */
