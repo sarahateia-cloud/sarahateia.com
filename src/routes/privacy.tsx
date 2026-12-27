@@ -108,6 +108,11 @@ function Privacy() {
                 request so I know who pointed you my way. I don’t share anything back with the
                 office.
               </p>
+              <p>
+                Links in my own ads work the same way. The link ends in “?ref=” and a short name for
+                the ad, never anything about you. If you request a consultation, that name is sent
+                with your request so I know which ad you saw. I don’t send it to the ad company.
+              </p>
             </>
           ),
         },
