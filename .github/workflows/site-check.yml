@@ -1,0 +1,33 @@
+# Checks that the live site, call form and client portal still work. See scripts/site-check.mjs.
+# It sends no call requests and changes nothing.
+name: Site check
+
+on:
+  schedule:
+    - cron: "23 11,23 * * *" # 5:23 AM and 5:23 PM Central (an hour later in summer)
+  workflow_run: # right after each publish
+    workflows: [Deploy to GitHub Pages]
+    types: [completed]
+  pull_request:
+    paths:
+      - scripts/site-check.mjs
+      - .github/workflows/site-check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Installed outside the repo so the site's own packages aren't needed or changed.
+      - run: npm install --no-save --no-package-lock --prefix "$RUNNER_TEMP/check" playwright-core@1.63.0
+      - run: |
+          cp scripts/site-check.mjs "$RUNNER_TEMP/check/"
+          node "$RUNNER_TEMP/check/site-check.mjs"

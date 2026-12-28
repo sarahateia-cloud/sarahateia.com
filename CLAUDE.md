@@ -33,6 +33,9 @@ anxious and reading on a phone, so pages should feel calm, plain and trustworthy
 - After deploy, `scripts/indexnow-submit.mjs` submits every sitemap URL to IndexNow (key file
   `public/c988a80ba70cec0303b4474c0fda959d.txt`). Keep `public/sitemap.xml` lastmod accurate when a
   page's content changes. Never use a future date.
+- `.github/workflows/site-check.yml` runs `scripts/site-check.mjs` twice a day and after each publish:
+  every page, the call form (filled in with the send caught in the test browser, so no request is
+  saved), portal, certificate and domain. Update its page lists if `/links/` or `/start/` pages change.
 
 ## Compliance (every page, existing and new)
 
