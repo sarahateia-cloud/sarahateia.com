@@ -300,6 +300,10 @@ const LINK = {
     label: "How do you trust yourself again after emotional abuse?",
     href: "/resources/how-to-trust-yourself-again/",
   },
+  adhdTimeBlindness: {
+    label: "What is time blindness in ADHD, and what helps?",
+    href: "/resources/adhd-time-blindness/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -2904,6 +2908,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.selfCare,
       LINK.adhdWomen,
       LINK.adhdParalysis,
+      LINK.adhdTimeBlindness,
     ],
     title: title("ADHD Strategies for Adults"),
     description:
@@ -8190,6 +8195,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.adhdAnxiety,
       LINK.regulation,
       LINK.screening,
+      LINK.adhdTimeBlindness,
     ],
     title: title("ADHD Paralysis: What Helps"),
     description:
@@ -8674,6 +8680,116 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "What if I still have contact with the person?",
         a: "Rebuilding self-trust can be harder when contact continues, and your safety comes first. Keeping your own notes, limiting what you share, and leaning on supportive people can help. Hotline advocates can help you make a safety plan.",
+      },
+    ],
+  },
+  {
+    path: "resources/adhd-time-blindness",
+    published: "2026-12-28",
+    related: [LINK.adhdTherapy, LINK.adhdParalysis, LINK.adhd, LINK.regulation, LINK.screening],
+    title: title("ADHD Time Blindness Explained"),
+    description:
+      "What ADHD time blindness means, why adults with ADHD lose track of time, what research says, and simple ways to make time easier to see.",
+    eyebrow: "ADHD",
+    heading: "What is time blindness in ADHD, and what helps?",
+    intro:
+      "Time blindness is an informal name for losing track of time or struggling to judge how long things take, and many adults with ADHD say it fits them. It isn’t a diagnosis, and what usually helps is making time visible, planning in buffers, and building outside cues rather than relying on willpower.",
+    takeaways: [
+      "Time blindness is an everyday term, not a diagnosis or a formal symptom.",
+      "It can look like running late, underestimating tasks, missing deadlines, or losing hours to something absorbing.",
+      "A 2023 review of nine studies found that time perception seems affected in adult ADHD, but results were mixed and more research is needed.",
+      "Visible clocks, timers, time buffers, and timing your common tasks are practical ways many people cope.",
+      "If losing track of time comes with low mood, constant stress, or problems at work or home, talk to a doctor or counselor.",
+    ],
+    blocks: [
+      {
+        heading: "What does time blindness mean?",
+        paragraphs: [
+          "Cleveland Clinic describes time blindness as “the inability to recognize when time has passed or to estimate how long something will take,” and notes that it isn’t a diagnosis or a specific symptom ([Cleveland Clinic](https://health.clevelandclinic.org/time-blindness)). It’s a plain way to talk about losing track of time.",
+          "It isn’t carelessness or a lack of respect for other people’s time. Many adults with ADHD care a lot about being on time and still find that the clock slips away from them. That gap often brings guilt, and understanding it can take some of the shame out.",
+        ],
+      },
+      {
+        heading: "What does time blindness look like in daily life?",
+        paragraphs: ["It looks different for everyone. People often describe:"],
+        list: [
+          "Running late even when you started getting ready early",
+          "Thinking a task will take 10 minutes when it takes an hour",
+          "Looking up and realizing hours have passed while you were absorbed in something",
+          "Waiting until a deadline feels close before you can start",
+          "Trouble switching from one task to the next",
+          "Feeling like there are only two times: “now” and “not now”",
+        ],
+      },
+      {
+        heading: "Why do people with ADHD lose track of time?",
+        paragraphs: [
+          "There’s no single answer, and research is still growing. A 2023 review of nine studies on adults with ADHD concluded that “time perception is impaired in adult ADHD,” but it also found that some studies couldn’t show a clear link with time estimation, and it called for more research ([Mette, 2023](https://doi.org/10.3390/ijerph20043098)). A 2021 study found that adults with ADHD had more trouble reproducing time intervals than adults without ADHD ([Taş Dölek et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33779502/)).",
+          "Everyday factors matter too. Stress, poor sleep, and a busy schedule make it harder for anyone to keep track of time. When something feels interesting, time can seem to vanish. When it feels boring, it can drag.",
+        ],
+      },
+      {
+        heading: "How do you cope with time blindness?",
+        paragraphs: [
+          "The goal is to move time out of your head and into the world around you. These are ideas to try, not a treatment plan:",
+        ],
+        list: [
+          "Put an analog clock where you can see it in the rooms where you tend to lose time",
+          "Use a visual timer that shows time shrinking, not just a number",
+          "Set two alarms for appointments: one to start getting ready and one to leave",
+          "Time a few tasks you do often, like showering or the drive to work, and plan from real numbers",
+          "Add a buffer of 10 to 15 minutes to anything with a start time",
+          "Save absorbing activities for times when you don’t have to leave soon",
+          "Try “if-then” plans, like “if I finish this email, then I check the clock”",
+        ],
+      },
+      {
+        heading: "Can your body help you notice time?",
+        paragraphs: [
+          "Some people find that body cues work better than reminders on a screen. Getting up to stretch or refill your water when a timer goes off gives you a natural check-in with the clock. A few slow breaths before switching tasks can help you shift gears instead of rushing.",
+          "Sleep matters as well. Being short on sleep can make it harder to focus and plan for anyone, so protecting a steady bedtime may make the day feel more manageable.",
+          "For more ideas, see [nervous system regulation techniques](/resources/nervous-system-regulation-techniques/), [creative strategies for adults with ADHD](/resources/adhd-creative-strategies/), and [ADHD paralysis](/resources/adhd-paralysis/).",
+        ],
+      },
+      {
+        heading: "Is time blindness always a sign of ADHD?",
+        paragraphs: [
+          "No. Losing track of time can happen with stress, depression, anxiety, poor sleep, or simply a very full life. Only a qualified professional can tell you whether ADHD is part of the picture.",
+          "If you wonder about ADHD, the free ASRS v1.1 screener on the [screening tools page](/screening-tools/) is a starting point to bring to a doctor, psychiatrist, or psychologist. It isn’t a diagnosis.",
+        ],
+      },
+      {
+        heading: "When should I talk to someone about time blindness?",
+        paragraphs: [
+          "It may help to reach out if losing track of time is hurting your work, school, or relationships, or if it comes with constant stress, low mood, or shame.",
+          "The National Institute of Mental Health notes that therapy may not treat the core symptoms of ADHD, but adding therapy to a treatment plan can help some people better cope with daily challenges and gain confidence ([NIMH](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)).",
+          "Counseling isn’t a crisis service. If you’re thinking about harming yourself, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+      {
+        heading: "Where can I get support for ADHD time blindness in Dallas?",
+        paragraphs: [
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers [adult ADHD counseling](/adhd-therapy/) through walk and talk sessions in Dallas–Fort Worth or by [telehealth anywhere in Texas](/telehealth-counseling-texas/).",
+          "I don’t diagnose ADHD or prescribe medication. In counseling, we can look at where time slips away for you, try simple routines and cues that fit your life, and work on the stress and self-criticism that often come with running late. You set the pace and the goals. A [free 15-minute consultation](/resources/free-counseling-consultation/) is a low-pressure way to see if it’s a fit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is time blindness a real thing?",
+        a: "It’s an informal term, not a diagnosis. Many adults with ADHD describe it, and some research suggests time perception can be affected in adult ADHD, though results are mixed.",
+      },
+      {
+        q: "Is time blindness the same as being lazy or rude?",
+        a: "No. People with time blindness often care a lot about being on time. The struggle is with sensing and judging time, not with caring about other people.",
+      },
+      {
+        q: "What is the fastest way to deal with time blindness?",
+        a: "Make time visible. A clock you can see, a timer for each task, and an extra buffer before appointments are simple places to start. Some tools will work better for you than others.",
+      },
+      {
+        q: "Can counseling help with time blindness?",
+        a: "Counseling can give you a steady place to understand where time slips away and try practical changes. Results differ from person to person and there’s no guarantee. Sarah Ateia, LPC Associate, offers talk therapy only and doesn’t diagnose ADHD or prescribe.",
       },
     ],
   },
