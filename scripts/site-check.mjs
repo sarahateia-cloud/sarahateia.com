@@ -36,9 +36,13 @@ const PORTAL = "https://sarahateia.sessionshealth.com/";
 const TURNSTILE = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// The Accept line asks for a page like a browser does. Without it, the client portal answers 404.
 const get = (url) =>
   fetch(url, {
-    headers: { "User-Agent": "Mozilla/5.0 (compatible; site-check/1.0)" },
+    headers: {
+      "User-Agent": "Mozilla/5.0 (compatible; site-check/1.0)",
+      Accept: "text/html,application/xhtml+xml,*/*;q=0.8",
+    },
     signal: AbortSignal.timeout(20_000),
   });
 
@@ -178,9 +182,12 @@ async function checkFormReceiver() {
   return `answered from ${at}`;
 }
 
-async function checkAnswers(url) {
+async function checkAnswers(url, mustContain = "") {
   const res = await get(url);
-  if (res.status !== 200) throw new Error(`answered ${res.status}`);
+  if (res.status !== 200) throw new Error(`${url} answered ${res.status}`);
+  if (!(await res.text()).includes(mustContain)) {
+    throw new Error(`${url} opened without "${mustContain}"`);
+  }
 }
 
 function certificateDaysLeft() {
@@ -236,7 +243,7 @@ await Promise.all([
     ? []
     : [
         check("Spam check on the form", () => checkAnswers(TURNSTILE)),
-        check("Client portal", () => checkAnswers(PORTAL)),
+        check("Client portal", () => checkAnswers(PORTAL, "/clients/sign_in")),
         check("Security certificate", checkCertificate),
         check("Domain name", checkDomain),
       ]),
