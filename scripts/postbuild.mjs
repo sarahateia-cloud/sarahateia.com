@@ -41,7 +41,7 @@ const PAGES = [
         name: "About Sarah Ateia, LPC Associate",
         about: { "@id": `${SITE}/#sarah` },
         mainEntity: { "@id": `${SITE}/#sarah` },
-        dateModified: "2026-11-22",
+        dateModified: "2026-12-15",
       },
       ...crumbs(["About", `${SITE}/about/`]),
     ],
@@ -221,6 +221,10 @@ const AR_BUILT = ARABIC_PAGES.map((page) => ({
 }));
 const INDEXED_AR = AR_DRAFT ? [] : AR_BUILT;
 
+// Google wants label dates to carry a time and time zone, so a plain YYYY-MM-DD becomes midnight
+// Central (standard time all year, which keeps the same calendar day in summer too).
+const withTime = (date) => (/^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00-06:00` : date);
+
 // The home page's FAQ labels only describe the home page, so each other page gets its own labels.
 const setLabels = (doc, graph = []) =>
   doc.replace(
@@ -228,7 +232,9 @@ const setLabels = (doc, graph = []) =>
     (_, open, json, close) => {
       const data = JSON.parse(json);
       data["@graph"] = [...data["@graph"].filter((item) => item["@type"] !== "FAQPage"), ...graph];
-      return `${open}${JSON.stringify(data)}${close}`;
+      const addTimes = (key, value) =>
+        key === "datePublished" || key === "dateModified" ? withTime(value) : value;
+      return `${open}${JSON.stringify(data, addTimes)}${close}`;
     },
   );
 
@@ -305,8 +311,8 @@ const setArticleMeta = (doc, graph = []) => {
   const article = graph.find((item) => ["Article", "BlogPosting"].includes(item["@type"]));
   if (!article?.datePublished) return doc;
   const tags = [
-    `<meta property="article:published_time" content="${article.datePublished}" />`,
-    `<meta property="article:modified_time" content="${article.dateModified ?? article.datePublished}" />`,
+    `<meta property="article:published_time" content="${withTime(article.datePublished)}" />`,
+    `<meta property="article:modified_time" content="${withTime(article.dateModified ?? article.datePublished)}" />`,
     `<meta property="article:author" content="${SITE}/about/" />`,
   ].join("");
   return setAttribute(doc, 'property="og:type"', "article").replace(
@@ -485,6 +491,7 @@ if (!notFound.includes('content="noindex') || notFound.includes('rel="canonical"
 // Stop the build if any page's search labels break the rules: every page must have valid JSON-LD
 // with exactly one ProfessionalService (no street address), nothing may carry reviews or
 // ratings, and every article needs an Article label with a real, past publish date.
+const DATE_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/;
 const today = new Date().toISOString().slice(0, 10);
 const articlePaths = new Set(
   SITE_PAGES.filter((page) => /^resources\/.+/.test(page.path)).map((page) => `${page.path}/`),
@@ -505,6 +512,11 @@ for (const url of builtUrls) {
   const types = [];
   walk(graph, (node) => {
     if (node["@type"]) types.push(node["@type"]);
+    for (const key of ["datePublished", "dateModified"]) {
+      if (key in node && !DATE_TIME.test(node[key])) {
+        throw new Error(`${key} "${node[key]}" on ${url} needs a time and time zone`);
+      }
+    }
     if ("review" in node || "aggregateRating" in node || "streetAddress" in node) {
       throw new Error(`Reviews, ratings or a street address in the labels on ${url}`);
     }
@@ -517,7 +529,7 @@ for (const url of builtUrls) {
   }
   if (articlePaths.has(path)) {
     const article = graph.find((item) => item["@type"] === "Article");
-    const date = article?.datePublished ?? "";
+    const date = (article?.datePublished ?? "").slice(0, 10);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date > today) {
       throw new Error(`Article on ${url} needs a datePublished that isn't in the future`);
     }
