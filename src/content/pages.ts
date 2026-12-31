@@ -304,6 +304,10 @@ const LINK = {
     label: "What is time blindness in ADHD, and what helps?",
     href: "/resources/adhd-time-blindness/",
   },
+  adhdEmotions: {
+    label: "What is emotional dysregulation in ADHD?",
+    href: "/resources/adhd-emotional-dysregulation/",
+  },
 };
 
 // Titles stay under 60 characters: keyword first, then this ending.
@@ -1050,6 +1054,7 @@ export const TOPICS: ContentPage[] = [
       LINK.adhdBurnout,
       LINK.adhdRelationships,
       LINK.trauma,
+      LINK.adhdEmotions,
     ],
     title: "Counseling for Focus & Attention Struggles | Dallas",
     description:
@@ -5888,6 +5893,7 @@ export const ARTICLES: ContentPage[] = [
       LINK.regulation,
       LINK.adhdAnxiety,
       LINK.adhdRelationships,
+      LINK.adhdEmotions,
     ],
     title: title("Rejection Sensitive Dysphoria"),
     description:
@@ -8790,6 +8796,124 @@ export const ARTICLES: ContentPage[] = [
       {
         q: "Can counseling help with time blindness?",
         a: "Counseling can give you a steady place to understand where time slips away and try practical changes. Results differ from person to person and there’s no guarantee. Sarah Ateia, LPC Associate, offers talk therapy only and doesn’t diagnose ADHD or prescribe.",
+      },
+    ],
+  },
+  {
+    path: "resources/adhd-emotional-dysregulation",
+    published: "2026-12-31",
+    related: [LINK.adhdTherapy, LINK.rsd, LINK.regulation, LINK.adhdRelationships, LINK.screening],
+    title: title("ADHD Emotional Dysregulation"),
+    description:
+      "What emotional dysregulation in ADHD means, why feelings can hit so hard, what research says, and calm, practical ways to handle big emotions.",
+    eyebrow: "ADHD",
+    heading: "What is emotional dysregulation in ADHD?",
+    intro:
+      "Emotional dysregulation in ADHD means feelings come on fast, hit hard, and take a while to settle, like quick frustration, sudden anger, or being knocked off course by a small setback. It isn’t one of the official ADHD criteria, but research shows it’s common in adults with ADHD, and calming the body first, then building steady habits and skills, can help.",
+    takeaways: [
+      "Emotional dysregulation means emotions that rise fast, feel big, and are slow to settle.",
+      "It isn’t an official ADHD criterion, but a 2020 meta-analysis found adults with ADHD report much more of it than adults without ADHD.",
+      "Estimates vary widely. One major review put it at roughly 30% to 70% of adults with ADHD.",
+      "Body-first skills, like slowing your breath or taking a short walk, can help in the moment. Sleep, movement and routine help over time.",
+      "A free screener like the ASRS v1.1 is a starting point, not a diagnosis.",
+    ],
+    blocks: [
+      {
+        heading: "What does ADHD emotional dysregulation look like?",
+        paragraphs: [
+          "It often looks like going from zero to a hundred, then feeling drained or embarrassed once the wave passes.",
+          "Everyone’s experience is different. Some common experiences include:",
+        ],
+        list: [
+          "Getting frustrated fast when something goes wrong or takes too long",
+          "Snapping at people you love, then feeling guilty later",
+          "Mood shifts that feel sudden, even when you can name what set them off",
+          "Feeling flooded, so it’s hard to think clearly until you calm down",
+          "Staying stuck in a bad feeling for hours after a small setback",
+          "Big excitement that turns into big disappointment when plans change",
+          "Physical signs, like a hot face, a racing heart, or tense shoulders",
+        ],
+      },
+      {
+        heading: "Is emotional dysregulation part of ADHD?",
+        paragraphs: [
+          "Emotional dysregulation isn’t one of the official criteria for ADHD, but researchers increasingly see it as a common and important part of the experience. CHADD notes that emotional problems were described with ADHD in earlier versions of the diagnostic manual, and that several experts think they should be included again ([CHADD](https://chadd.org/adhd-news/adhd-news-adults/emotions-feel-like-too-much-it-could-be-a-symptom-of-adhd/)).",
+          "A major review estimated that significant emotion dysregulation shows up in roughly 30% to 70% of adults with ADHD ([Shaw et al., 2014](https://doi.org/10.1176/appi.ajp.2013.13070966)). The American Psychological Association points out that estimates vary widely ([APA Monitor, 2024](https://www.apa.org/monitor/2024/04/adhd-managing-emotion-dysregulation)).",
+          "A 2020 meta-analysis of 13 studies with 2,535 people found that adults with ADHD reported much more emotional dysregulation than adults without ADHD, especially quick mood changes and strong negative reactions. People with more ADHD symptoms also tended to report more emotional difficulty ([Beheshti et al., 2020](https://doi.org/10.1186/s12888-020-2442-7)).",
+          "A 2023 systematic review of 22 studies found that adults with ADHD more often used less helpful ways of handling emotions. The authors noted that the studies were few and varied a lot, so there’s still more to learn ([Soler-Gutiérrez et al., 2023](https://doi.org/10.1371/journal.pone.0280131)).",
+        ],
+      },
+      {
+        heading: "Why does ADHD make emotions feel so big?",
+        paragraphs: [
+          "Researchers don’t fully agree on why. CHADD describes several possible explanations for how ADHD and emotions connect, and the researchers it reports on didn’t settle on one ([CHADD](https://chadd.org/adhd-news/adhd-news-adults/emotions-feel-like-too-much-it-could-be-a-symptom-of-adhd/)).",
+          "A simple way to think about it: ADHD can make it harder to pause. The same pause that helps you stop before acting also helps you stop before reacting. Everyday strain, like short sleep, skipped meals, stress, or years of feeling criticized, can make that pause even harder for anyone.",
+        ],
+      },
+      {
+        heading: "Could it be something other than ADHD?",
+        paragraphs: [
+          "Yes. Big or fast-changing emotions can also come with anxiety, depression, trauma, stress, or other conditions, and these often overlap with ADHD. That’s why it isn’t something to sort out on your own.",
+          "A doctor, psychiatrist, or psychologist can evaluate what’s going on. If you’re wondering about the overlap with worry and nerves, read [is it ADHD, anxiety, or both?](/resources/adhd-and-anxiety/)",
+        ],
+      },
+      {
+        heading: "How can I calm a big emotion in the moment?",
+        paragraphs: [
+          "When a feeling spikes, it often helps to calm your body first and deal with the problem second. These ideas are gentle starting points, not a treatment plan:",
+        ],
+        list: [
+          "Notice your early body signals, like heat in your face or a clenched jaw",
+          "Step away for a few minutes if you can, and say so: “I need a minute.”",
+          "Slow your breathing, for example with [box breathing](/resources/box-breathing/)",
+          "Ground yourself through your senses with [grounding techniques](/resources/grounding-techniques-for-anxiety/)",
+          "Move: a short walk outside can help your body come down",
+          "Name the feeling: “I’m frustrated,” or “I’m overwhelmed.”",
+          "Wait before you reply, decide, or hit send",
+          "Come back and repair if you said something you regret",
+        ],
+      },
+      {
+        heading: "What helps with ADHD emotions over time?",
+        paragraphs: [
+          "Over time, many people find it helps to know their patterns, plan for their hardest moments, and care for the basics that steady the nervous system.",
+          "The basics matter: sleep, movement, regular meals, time outdoors, and connection with people who feel safe. They’re part of a [holistic, mind-body approach](/holistic-counseling/). [Nervous system regulation techniques](/resources/nervous-system-regulation-techniques/) explains simple ways to practice calming your body before a hard moment arrives.",
+          "Professional treatment is still being studied for this part of ADHD. A 2022 review described ADHD medication, cognitive behavioral therapy, and skills for managing anger, frustration, and communication as approaches used, and also noted that research on treating emotional dysregulation in adults is limited ([Tavares et al., 2022](https://doi.org/10.1192/j.eurpsy.2022.1858)). Questions about medication belong with your doctor or a psychiatrist.",
+          "If you think you might have ADHD, you can start with a free screener, such as the ASRS v1.1 on the [screening tools page](/screening-tools/). It isn’t a diagnosis, but it can be useful to bring to a qualified professional.",
+        ],
+      },
+      {
+        heading: "When should I talk to someone about ADHD and emotions?",
+        paragraphs: [
+          "It may be time to reach out if big emotions are hurting your relationships, your work, or how you feel about yourself, or if you feel worn out from trying to hold it together.",
+          "Counseling isn’t a crisis service. If anger ever puts you or someone else in danger, call 911. If you’re thinking about harming yourself, call or text 988 or see these [crisis resources](/crisis/).",
+        ],
+      },
+      {
+        heading: "Where can I get support for ADHD and emotions in Dallas?",
+        paragraphs: [
+          "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers [adult ADHD counseling](/adhd-therapy/) through walk and talk sessions in Dallas–Fort Worth or by telehealth for adults located in Texas.",
+          "I don’t diagnose ADHD or prescribe medication. In counseling, you set the pace and the goals. We can look at what sets off your biggest reactions, practice calming your body, and work on clear, practical steps for the moments that hit hardest.",
+          "If rejection is what sets off the strongest feelings, read [what is rejection sensitive dysphoria in ADHD?](/resources/rejection-sensitive-dysphoria-adhd/)",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is emotional dysregulation a symptom of ADHD?",
+        a: "It isn’t one of the official ADHD criteria, but research shows it’s common in adults with ADHD. Many researchers see it as an important part of the experience, and some think it should be part of the criteria.",
+      },
+      {
+        q: "Can ADHD cause anger outbursts?",
+        a: "Quick frustration and anger are common experiences for many adults with ADHD, though strong anger can have many causes. A doctor, psychiatrist, or psychologist can help sort out what’s behind it. If anger ever puts anyone in danger, call 911.",
+      },
+      {
+        q: "Can a counselor diagnose ADHD or emotional dysregulation?",
+        a: "Sarah Ateia, LPC Associate, supervised by Don Zablosky, LPC-S, offers talk therapy only and doesn’t diagnose ADHD. A doctor, psychiatrist, or psychologist can evaluate for ADHD and related conditions. The free ASRS v1.1 screener is a starting point, not a diagnosis.",
+      },
+      {
+        q: "Does counseling help with ADHD emotions?",
+        a: "Counseling can give you a calm place to understand your reactions and practice new ways to respond. Results differ from person to person, and there’s no guarantee, so it helps to check in on what’s working as you go.",
       },
     ],
   },
