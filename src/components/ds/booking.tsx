@@ -21,9 +21,22 @@ export function BookCallLink({ className, children }: { className: string; child
   return <ConsultationButton className={className}>{children}</ConsultationButton>;
 }
 
+/** The one place the "accepting clients" wording lives. If the practice fills up, change it here. */
+export function AcceptingClients({ className = "" }: { className?: string }) {
+  return (
+    <p
+      className={`inline-flex items-center gap-2.5 rounded-full border border-cta bg-cta/10 px-5 py-2 text-base font-semibold text-foreground ${className}`}
+    >
+      <span className="h-2.5 w-2.5 rounded-full bg-cta" aria-hidden />
+      Now accepting new clients
+    </p>
+  );
+}
+
 /**
  * The ways to reach out: request a free call through the form, or call now. `requestHref` jumps
- * to a form on the page; without it, the button opens the pop-up form.
+ * to a form on the page; without it, the button opens the pop-up form. The first set of buttons on
+ * a page also says new clients are welcome; the homepage shows that at the top of its hero instead.
  */
 export function BookingActions({
   requestHref,
@@ -36,6 +49,7 @@ export function BookingActions({
 }) {
   return (
     <div className={`flex flex-col gap-2 ${center ? "items-center" : "items-start"} ${className}`}>
+      {!requestHref && !center && <AcceptingClients className="mb-2" />}
       <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
         {requestHref ? (
           <a href={requestHref} className={BUTTON.cta} data-booking="">

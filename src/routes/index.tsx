@@ -3,6 +3,7 @@ import { Download, Phone } from "lucide-react";
 import { BreathingExercise } from "@/components/breathing-exercise";
 import { ConsultationForm } from "@/components/consultation-dialog";
 import {
+  AcceptingClients,
   BookingActions,
   SectionHeading,
   SessionBooking,
@@ -185,10 +186,7 @@ function Index() {
         >
           <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-6 lg:grid-cols-12 lg:gap-x-12">
             <div className="lg:col-span-7 lg:pt-4">
-              <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-sm font-semibold text-muted-foreground">
-                <span className="h-1.5 w-1.5 rounded-full bg-cta" aria-hidden />
-                Now accepting new clients
-              </p>
+              <AcceptingClients className="mb-6" />
               {/* The page's one heading is Sarah's name, so searches for her name find this page.
                   The large line below keeps the same look as before. */}
               <h1 className="mb-4 font-sans text-sm font-medium tracking-normal text-foreground sm:text-base">
