@@ -1,5 +1,5 @@
 import { Outlet, Link, createRootRoute } from "@tanstack/react-router";
-import { Analytics } from "@/components/analytics";
+import { Analytics, VisitCount } from "@/components/analytics";
 
 function NotFoundComponent() {
   return (
@@ -50,6 +50,7 @@ function RootComponent() {
           pages (see startVercelAnalytics). Don't add Vercel's <Analytics /> component here: it
           loads before consent and on every page. */}
       <Analytics />
+      <VisitCount />
       <div className="relative">
         <Outlet />
       </div>
