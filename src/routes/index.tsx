@@ -11,6 +11,7 @@ import {
 } from "@/components/ds/booking";
 import { LogoMark } from "@/components/logo";
 import { Tilt, useScrollReveal } from "@/components/motion";
+import { TrailWalk } from "@/components/trail-walk";
 import { ScrollWords, useScrollScenes } from "@/components/scroll-scenes";
 import { PHONE_DISPLAY, PHONE_HREF, SiteFooter, SiteHeader } from "@/components/site-header";
 import sarahHeadshot from "@/assets/sarah-headshot.webp";
@@ -561,7 +562,7 @@ function Index() {
                 </p>
               </div>
             </div>
-            <figure className="mt-10 overflow-hidden rounded-[1.75rem] border border-border">
+            <TrailWalk className="mt-10 rounded-[1.75rem] border border-border">
               <img
                 src={sarahOverlook800}
                 srcSet={`${sarahOverlook800} 800w, ${sarahOverlook1200} 1200w, ${sarahOverlook} 1600w`}
@@ -571,9 +572,9 @@ function Index() {
                 alt="Sarah looking out over the city from an open-air terrace"
                 loading="lazy"
                 decoding="async"
-                className="aspect-[16/9] w-full object-cover object-[60%_50%] sm:aspect-[21/9]"
+                className="aspect-[4/5] w-full object-cover object-[64%_50%] sm:aspect-[16/9]"
               />
-            </figure>
+            </TrailWalk>
           </div>
         </section>
 
