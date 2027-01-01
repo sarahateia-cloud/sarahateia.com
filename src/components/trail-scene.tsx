@@ -5,13 +5,13 @@ import type { CSSProperties } from "react";
 // credit, it's light to load, and its colors follow light and dark mode. Each layer drifts at its
 // own speed while the page scrolls (CSS only, transform only, off for reduced motion).
 
-function seeded(seed: number) {
+export function seeded(seed: number) {
   let s = seed;
   return () => (s = (s * 16807) % 2147483647) / 2147483647;
 }
 
 /** A rolling hill line across the scene, filled down to the bottom. */
-function hill(seed: number, baseY: number, amp: number, period: number) {
+export function hill(seed: number, baseY: number, amp: number, period: number) {
   const y = (x: number) =>
     baseY + Math.sin(x / period + seed) * amp + Math.sin(x / (period / 3) + seed * 2) * (amp / 4);
   let d = `M0 ${y(0).toFixed(1)}`;
@@ -20,7 +20,7 @@ function hill(seed: number, baseY: number, amp: number, period: number) {
 }
 
 /** A live oak: short trunk, wide low crown built from overlapping rounded clumps. */
-function LiveOak({ x, y, s, seed }: { x: number; y: number; s: number; seed: number }) {
+export function LiveOak({ x, y, s, seed }: { x: number; y: number; s: number; seed: number }) {
   const rand = seeded(seed);
   const clumps = Array.from({ length: 9 }, (_, i) => {
     const t = i / 8;
@@ -54,7 +54,7 @@ function LiveOak({ x, y, s, seed }: { x: number; y: number; s: number; seed: num
   );
 }
 
-function grassBlades(seed: number, count: number, y0: number, y1: number) {
+export function grassBlades(seed: number, count: number, y0: number, y1: number) {
   const rand = seeded(seed);
   let d = "";
   for (let i = 0; i < count; i++) {
