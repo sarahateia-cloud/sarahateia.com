@@ -90,7 +90,7 @@ const LINK = {
     href: "/resources/choosing-a-counselor-language-culture/",
   },
   muslimFaith: {
-    label: "How do I find a therapist who respects my Muslim faith?",
+    label: "How do I find a Muslim therapist in Dallas?",
     href: "/resources/therapist-who-respects-muslim-faith/",
   },
   adhd: {
@@ -335,6 +335,7 @@ export const TOPICS: ContentPage[] = [
       LINK.consultation,
       LINK.arabicOnline,
       LINK.familyStigma,
+      LINK.muslimFaith,
       LINK.immigrantFamilies,
     ],
     title: "Arabic-Speaking Counselor in Dallas, TX",
@@ -1760,6 +1761,8 @@ export const CITY_PAGES: ContentPage[] = [
       LINK.outdoor,
       LINK.anxiety,
       LINK.arabic,
+      LINK.arabicOnline,
+      LINK.muslimFaith,
       LINK.telehealth,
       LINK.walkBenefits,
       LINK.coppell,
@@ -1972,6 +1975,8 @@ export const CITY_PAGES: ContentPage[] = [
       LINK.anxiety,
       LINK.depression,
       LINK.telehealth,
+      LINK.arabic,
+      LINK.muslimFaith,
       LINK.cost,
       LINK.lpcVs,
       LINK.choose,
@@ -2753,7 +2758,7 @@ export const ARTICLES: ContentPage[] = [
   {
     path: "resources/therapist-who-respects-muslim-faith",
     published: "2026-11-18",
-    updated: "2026-12-12",
+    updated: "2027-01-01",
     related: [
       LINK.familyStigma,
       LINK.arabic,
@@ -2765,13 +2770,13 @@ export const ARTICLES: ContentPage[] = [
       LINK.culture,
       LINK.consultation,
     ],
-    title: title("How to Find a Muslim Therapist"),
+    title: title("Muslim Therapist in Dallas: How to Find One"),
     description:
-      "How to find a therapist who respects your Muslim faith and culture, what holistic, mind-body counseling looks like, and what research says about it.",
+      "How to find a Muslim therapist in Dallas or online in Texas, or a counselor who respects your faith, and what to ask in a free consultation.",
     eyebrow: "Choosing a counselor",
-    heading: "How do I find a therapist who respects my Muslim faith?",
+    heading: "How do I find a Muslim therapist in Dallas?",
     intro:
-      "To find a therapist who respects your Muslim faith, start with a short consultation and ask how the counselor approaches faith, culture, and the whole person, including the body. You don’t need a counselor who shares your religion, but you deserve one who respects your values, stays curious, and lets you decide how much faith comes into your sessions.",
+      "To find a Muslim therapist in Dallas, or one who respects your Muslim faith, filter therapist directories by faith or language, then use a short consultation to ask how the counselor approaches faith, culture, and the whole person. You don’t need a counselor who shares your religion, but you deserve one who respects your values, stays curious, and lets you decide how much faith comes into your sessions.",
     takeaways: [
       "A short consultation is the easiest way to learn how a counselor approaches faith and culture.",
       "You don’t need a counselor who shares your religion. Respect and curiosity matter most.",
@@ -2781,18 +2786,18 @@ export const ARTICLES: ContentPage[] = [
     ],
     blocks: [
       {
+        heading: "Where can I look for a Muslim therapist or counselor near me?",
+        paragraphs: [
+          "To find a Muslim therapist or a faith-sensitive counselor near you in Dallas–Fort Worth, check therapist directories that let you filter by faith or language, ask your doctor or a community center for names, and consider telehealth, which opens up any counselor licensed in Texas. Then use a short consultation to check the fit.",
+          "Therapists, counselors, and psychiatrists do different things. Counselors and therapists offer talk therapy. Psychiatrists are medical doctors who can diagnose and prescribe medication. If you’re looking for a Muslim or Arabic-speaking psychiatrist, a primary care doctor can help with a referral.",
+        ],
+      },
+      {
         heading: "Do I need a Muslim therapist?",
         paragraphs: [
           "You don’t need a Muslim therapist to get counseling that respects your faith, though some people prefer one. What matters most is whether you feel respected and heard, and whether the counselor asks instead of assuming.",
           "Some people want a counselor who shares their faith or background. Others prefer someone outside their community, sometimes for privacy. Both are okay.",
           "For more on finding the right fit, see [choosing a counselor when language and culture matter](/resources/choosing-a-counselor-language-culture/).",
-        ],
-      },
-      {
-        heading: "How do I find a Muslim therapist or counselor near me in Dallas?",
-        paragraphs: [
-          "To find a Muslim therapist or a faith-sensitive counselor near you in Dallas, check therapist directories that let you filter by faith or language, ask your doctor or a community center for names, and consider telehealth, which opens up any counselor licensed in Texas. Then use a short consultation to check the fit.",
-          "Therapists, counselors, and psychiatrists do different things. Counselors and therapists offer talk therapy. Psychiatrists are medical doctors who can diagnose and prescribe medication. If you’re looking for a Muslim or Arabic-speaking psychiatrist, a primary care doctor can help with a referral.",
         ],
       },
       {
