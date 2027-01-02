@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { A, PolicyPage } from "@/components/policy-page";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact";
+import { GOATCOUNTER_CODE } from "@/lib/visit-count";
 
 export const Route = createFileRoute("/privacy")({
   component: Privacy,
@@ -8,7 +9,8 @@ export const Route = createFileRoute("/privacy")({
 
 // Plain description of what this website actually does with information. Keep it matching the
 // code: the call-back form (src/components/consultation-dialog.tsx), analytics
-// (src/components/analytics.tsx), Stripe links. Not legal advice; have an attorney
+// (src/components/analytics.tsx, src/lib/visit-count.ts), Stripe links. When GOATCOUNTER_CODE is
+// first set, change PRIVACY_UPDATED and the /privacy/ lastmod in public/sitemap.xml. Not legal advice; have an attorney
 // review before relying on it. Client records are covered by the Notice of Privacy Practices.
 const PRIVACY_UPDATED = "December 20, 2026";
 
@@ -98,6 +100,19 @@ function Privacy() {
                 can change your choice or withdraw consent at any time with the “Visit counting”
                 link at the bottom of every page. If you reject, no analytics cookie is set.
               </p>
+              {GOATCOUNTER_CODE && (
+                <p>
+                  Separately, every visit adds to a simple page count kept with GoatCounter, a
+                  privacy-focused counting service. It sets no cookie and saves nothing in your
+                  browser. For each page it receives the page address and, on the first page of a
+                  visit, the name of the site or app that linked you here (such as google.com or
+                  chatgpt.com). Like any website, GoatCounter’s server sees your internet address
+                  and browser when the count arrives. It records only your country and browser type
+                  from them, uses them briefly to tell visits apart, and doesn’t keep your internet
+                  address. The private pages listed above are never counted, and nothing is sent if
+                  your browser has Global Privacy Control turned on.
+                </p>
+              )}
               <p>
                 The site saves your Accept or Reject choice in your browser so it doesn’t ask again.
                 That stays on your device and isn’t sent to me.

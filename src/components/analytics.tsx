@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { sourceTagsOnly } from "@/lib/address-extras";
+import { useRouterState } from "@tanstack/react-router";
 import { startVercelAnalytics } from "@/lib/contact-events";
+import { GOATCOUNTER_CODE, countVisit } from "@/lib/visit-count";
 
 // Google Analytics measurement ID, like "G-XXXXXXXXXX". Nothing loads or shows while this is empty.
 const ANALYTICS_ID: string = "G-JTW95BFYPB";
@@ -20,14 +22,18 @@ const COLLECTED =
 
 const CONSENT_TEXT = `With your permission, I’d use Google Analytics to count visits and see which pages are useful. If you accept, Google receives ${COLLECTED}. It also sets a cookie so it can recognize your browser on later visits. Google Analytics collects nothing unless you accept, and the site works the same either way.`;
 // The one-line version shown first; the full text above is one tap away under “What’s shared”.
-const CONSENT_SUMMARY =
-  "I count visits with Google Analytics, which sets a cookie, but only if you accept. The site works the same either way.";
+// Said only while the cookie-free count (src/lib/visit-count.ts) is switched on.
+const SIMPLE_COUNT = GOATCOUNTER_CODE
+  ? " Separately, every visit adds to a simple cookie-free page count (the page, and the site or app that linked you here) that can’t identify you."
+  : "";
+
+const CONSENT_SUMMARY = `I count visits with Google Analytics, which sets a cookie, but only if you accept. The site works the same either way.${SIMPLE_COUNT}`;
 
 // Only pages that are live belong here. All four are excluded by PRIVATE_PATHS above.
 const NOT_COUNTED =
   "Visits to the crisis, New Clients, Screening Tools, and Calming Tools pages aren’t counted";
 
-const FOOTER_TEXT = `This site uses Google Analytics only if you accept. If you do, Google receives ${COLLECTED}, and a cookie lets it recognize your browser on later visits. Advertising features are turned off, and clicks on links to other sites aren’t counted. ${NOT_COUNTED}, and analytics isn’t set up to collect what you type into the booking form.`;
+const FOOTER_TEXT = `This site uses Google Analytics only if you accept. If you do, Google receives ${COLLECTED}, and a cookie lets it recognize your browser on later visits. Advertising features are turned off, and clicks on links to other sites aren’t counted. ${NOT_COUNTED}, and analytics isn’t set up to collect what you type into the booking form.${SIMPLE_COUNT}`;
 
 // The only kinds of counts allowed to leave the browser. Anything else Google's tag tries to
 // send, such as clicks on links to other sites, form use, downloads, or video, is dropped here.
@@ -311,6 +317,15 @@ export function Analytics() {
       </div>
     </div>
   );
+}
+
+/** The cookie-free page count: one count per page change, never on private pages. */
+export function VisitCount() {
+  const path = useRouterState({ select: (state) => state.location.pathname });
+  useEffect(() => {
+    countVisit(path, isPrivatePath);
+  }, [path]);
+  return null;
 }
 
 /** The footer notice on what's collected, with a way to withdraw or change the choice. */
